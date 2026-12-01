@@ -36,7 +36,27 @@ $$
 FMV_j = 0.6\left(\frac{TAV_j}{0.39}\right) + 0.4\left(\frac{TAV_j}{0.4}\right)
 $$
 
-With those total fair market values by county $FMV_j$ and the total tax levies $\sum_i L_i$ from above, we calculate the average effective property tax rate in each county $j$ using the equation for $\tau_{avg,eff,j}$.
+With those total fair market values by county $FMV_j$ and the total tax levies $\sum_i L_i$ from above, we calculated the average effective property tax rate in each county $j$ using the equation for $\tau_{avg,eff,j}$. This was our method before December 2026. The output file keeps it as the comparison column `old_homestead_adj_eff_rate`, but the web tool no longer uses it.
+
+## 20/80 data center rule
+DataCenterAtlas.org now treats a representative data center's market value as 20% real property (land, buildings, site improvements) and 80% tangible personal property (servers, networking, cooling, and electrical equipment). The county rate is the value-weighted average of the effective rates on the two classes, where each class rate is the assessment ratio $AR_{j,c}$ times the tax rate per dollar of assessed value $\tau_{j,c}$:
+
+$$
+\tau_{avg,eff,j} = 0.2 \times AR_{j,real} \times \tau_{j,real} + 0.8 \times AR_{j,pers} \times \tau_{j,pers}
+$$
+
+Georgia is **case 1**: both classes are taxed the same way. Georgia assesses all tangible property, real and business personal, at 40% of fair market value. See O.C.G.A. § 48-5-7(a) and the Georgia Department of Revenue's "[Property Tax Valuation](https://dor.georgia.gov/property-tax-valuation)" page, which states that "Equipment, machinery, and fixtures are assessed at 40 percent of fair market value" (accessed Dec. 1, 2026). Business personal property must be returned to the county each year at fair market value (O.C.G.A. § 48-5-6) and is taxed at the same millage as real property. See Georgia Department of Revenue, "[Property Tax - Real and Personal Property - FAQ](https://dor.georgia.gov/property-tax-real-and-personal-property-faq)." So $AR_{j,real} = AR_{j,pers} = 0.40$, and $\tau_{j,real} = \tau_{j,pers}$ is the county's average levy per dollar of net assessed value, total levies $\div$ "Total Assessed Value – M&O" (`avg_prop_tax_rate`):
+
+$$
+\tau_{avg,eff,j} = 0.40 \times \frac{\sum_i L_{i,j}}{TAV_j}
+$$
+
+A commercial property doesn't receive the homestead exemption, so we no longer lower the assessment ratio to 39% for an assumed residential share. This raises every county's rate by exactly 1.54% of its old value: by 0.017 percentage points at the median, and by at most 0.03 points (Muscogee, 2.05% → 2.08%). Fulton County goes from 1.51% to 1.53%.
+
+The output file includes the eight class columns (`assess_ratio_real`, `tax_rate_real`, `eff_rate_real`, `real_share`, `assess_ratio_pers`, `tax_rate_pers`, `eff_rate_pers`, `pers_share`) along with the original inputs.
+
+## County population and Statewide row
+The output also includes `county_fips` and `pop_county`, each county's July 1, 2025 resident population from U.S. Census Bureau, "[County Population Totals: 2020-2025](https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/counties/totals/co-est2025-alldata.csv)" (Vintage 2025, `POPESTIMATE2025`), saved as [`/data/all/co-est2025-alldata.csv`](https://github.com/OpenSourceEcon/DataCenterAtlas/blob/main/data/all/co-est2025-alldata.csv). The last row, with `county_name` equal to "Statewide" and `county_fips` equal to "13000", gives the population-weighted average of every numeric column across the 159 counties. Its `pop_county` is the state's total population (11,302,748). The population-weighted statewide data center rate is 1.29%, compared with a county median of 1.09%, because populous metro counties (DeKalb, Fulton, Muscogee, Henry) have higher rates than rural mountain counties. The shared code for the 20/80 rule, populations, and the Statewide row is [`/code/all/cnty_tools.py`](https://github.com/OpenSourceEcon/DataCenterAtlas/blob/main/code/all/cnty_tools.py).
 
 The average effective property tax rate data from this computation is stored as [`/data/GA/cnty_prop_tax_rates_ga_2025.csv`](https://github.com/OpenSourceEcon/DataCenterAtlas/blob/main/data/GA/cnty_prop_tax_rates_ga_2025.csv) in the open source GitHub repository for the DataCenterAtlas.org web tool. All the code that used the source data above to calculate the average effective property tax rates by county in Georgia is available as [`/code/GA/ga_analyses.py`](https://github.com/OpenSourceEcon/DataCenterAtlas/blob/main/code/GA/ga_analyses.py).
 

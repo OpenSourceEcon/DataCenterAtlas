@@ -1,0 +1,192 @@
+---
+name: county-prop-tax-rates
+description: Build a state's average effective property tax rates by county for DataCenterAtlas.org — the `data/XX/cnty_prop_tax_rates_xx_YYYY.csv` file, plus the raw source data, the `code/XX/xx_analyses.py` script that generates it, and the `data/XX/README.md` that documents it. Use when asked to add a new US state, finish a partially done state, or update a state to a newer data year.
+---
+
+# County average effective property tax rates for a US state
+
+DataCenterAtlas.org estimates the property tax revenue a new data center would generate in each US county. The key input is the **average effective property tax rate by county**: the tax liability per dollar of **fair market value (FMV)** that a commercial property, ideally a data center, pays in that county.
+
+$$
+\tau_{avg,eff,j} = \frac{\sum_i L_{i,j}}{\sum_i FMV_{i,j}}
+$$
+
+$L_{i,j}$ is the total tax levied on property $i$ in county $j$ by **every** overlapping jurisdiction: state levy (if any), county, municipal/town, school district, and special districts. $FMV_{i,j}$ is the property's market value, **not** its assessed or taxable value.
+
+### Rule for all states: a data center is 20% real property and 80% personal property
+
+In every state, treat a representative data center's market value as **20% real property** (land, buildings, site improvements) and **80% tangible personal property** (servers, networking, cooling, and electrical equipment). The county rate the web tool uses is the value-weighted average of the effective rates on the two classes:
+
+$$
+\tau_{avg,eff,i} = 0.2 \cdot \tau^{real}_{eff,i} + 0.8 \cdot \tau^{pers}_{eff,i}, \qquad \tau^{c}_{eff,i} = AR_{i,c} \cdot \tau_{i,c}
+$$
+
+$\tau^{c}_{eff,i}$ is the tax per dollar of market value on class $c$ in county $i$: the assessment ratio $AR_{i,c}$ (assessed ÷ market value) times the tax rate per dollar of assessed value $\tau_{i,c}$. Use whichever tier (Step 2) gives the best measure of each class rate. Three cases:
+
+1. **Both classes are taxed the same way** (same assessment ratio and same levy rate). Then $\tau^{real}_{eff,i} = \tau^{pers}_{eff,i}$ and the weights drop out. A single county rate is fine, but keep the `real_share`/`pers_share` columns and say in the README that the weights don't matter.
+2. **The classes differ in assessment ratio or rate** (OK: county real 11–13.5% vs. personal 10–15%; classified states such as HI or states with a separate business TPP or "computer equipment" rate such as VA). Compute each class rate separately and weight them 20/80.
+3. **The state exempts business TPP from property tax statewide** (or taxes it only through a separate state-level mechanism). Then $\tau^{pers}_{eff,i} = 0$ and $\tau_{avg,eff,i} = 0.2\,\tau^{real}_{eff,i}$. This is a *structural* feature of the state's tax base, so it goes into the rate. It is different from a data-center-specific exemption or abatement, which stays out of the rate (see Step 2).
+
+Implementation:
+- The shares are defined once, as `REAL_SHARE = 0.2` and `PERS_SHARE = 0.8` in [`code/all/cnty_tools.py`](../../../code/all/cnty_tools.py). Apply the rule with its `add_20_80_rates()` function; never hard-code 0.2/0.8 in a state script.
+- Output both class effective rates and both shares as intermediate columns (Step 5).
+- Don't weight the classes by the county's existing property base (for example, total commercial tax ÷ total commercial value). That base is mostly buildings in cities and often oil and gas equipment in rural counties, so it doesn't look like a data center. You may keep such a rate as a comparison column.
+- In the README, state the 20/80 assumption and note that equipment depreciates quickly, so the personal share of *taxable* value falls over a data center's life unless servers are refreshed.
+
+**Finished states.** In Dec. 2026 every finished state (CA, FL, GA, ID, ME, NC, NV, NY, OK, OR, TX, UT, WA) was redone under this rule, with the population column and Statewide row below. See [references/state-precedents.md](references/state-precedents.md) for each state's case.
+
+Each state needs five deliverables:
+
+| # | Deliverable | Path |
+|---|---|---|
+| 1 | Raw source file(s), saved unmodified | `data/XX/<original filename>` |
+| 2 | Analysis script that reads only the files in (1) (plus the shared Census population file) and writes (3) | `code/XX/xx_analyses.py` |
+| 3 | Output CSV, with `pop_county` and a final population-weighted "Statewide" row | `data/XX/cnty_prop_tax_rates_xx_YYYY.csv` |
+| 4 | Documentation | `data/XX/README.md` |
+| 5 | Updated cross-state statistics and outlier flags | `data/all/cnty_prop_tax_rate_stats.csv`, `data/all/cnty_prop_tax_rate_outliers.csv` |
+
+Shared tools every state uses:
+- [`code/all/cnty_tools.py`](../../../code/all/cnty_tools.py): `add_20_80_rates()` (the 20/80 rule), `add_pop_and_statewide()` (Census populations plus the Statewide row), `order_columns()` (standard column order), and `validate_cnty_df()` (standard checks). Import it with `sys.path.insert(0, os.path.join(proj_dir, "code", "all"))`.
+- [`code/all/cross_state_stats.py`](../../../code/all/cross_state_stats.py): the running cross-state statistics and outlier flags (Step 6).
+- `data/all/co-est2025-alldata.csv`: U.S. Census Bureau Vintage 2025 county population estimates (July 1, 2020–2025), saved unmodified from https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/counties/totals/co-est2025-alldata.csv. When a newer vintage is published, save it next to this one and point `POP_FILE` in `cnty_tools.py` at it.
+
+`XX` is the uppercase two-letter USPS abbreviation (folder names) and `xx` is lowercase (filenames).
+
+## Before you start
+
+1. Read [references/state-precedents.md](references/state-precedents.md). It summarizes how each finished state was done. The precedent closest to your state's data is usually the best template.
+2. Check the current status. Don't rely on memory or on the precedents file:
+   ```bash
+   ls data/*/cnty_prop_tax_rates_*.csv      # finished states
+   ls data/XX/ code/XX/ 2>/dev/null         # any partial work for your state
+   ```
+   If `data/XX/README.md` already exists, read it first. The user may already have chosen a source and method (for example, FL has a chosen source and README but no code or output yet). Build on that work; don't replace it without asking.
+3. Read at least two finished states end to end, README plus code. Pick one with a similar method; for most states that means GA or TX (levy ÷ value) and WA or OR (published rate).
+
+## Step 1: Research the state's property tax system
+
+Answer these before choosing a source. The answers go in the README.
+
+- **Assessment ratio.** What share of FMV is taxable for commercial/industrial property, and for residential? Is it uniform statewide or set locally? Examples: GA uses 40% for all property, NV uses 35% of "taxable value", NY's level of assessment varies by town, UT taxes commercial property at 100% and residential at 55%, and OK sets separate county ratios for real (11–13.5%) and personal (10–15%) property. Record the ratio for real property and for business personal property separately. The 20/80 rule above needs both.
+- **Value caps.** Are there caps on assessed value growth (CA Prop 13, OR Measures 5 and 50, TX homestead and circuit breaker caps)? Caps push assessed value below FMV, mostly for long-held residential property.
+- **Business tangible personal property (TPP).** Are servers, networking, cooling, and electrical equipment taxable? Equipment is 80% of a data center's value under the 20/80 rule, so this matters a lot. Find the assessment ratio and levy rate that apply to business TPP, or confirm that it's exempt statewide (case 3 of the rule). Say so explicitly in the README.
+- **State-level levy.** Is there a state property tax that must be added (for example VT, KS, AL, or WA's state school levy)?
+- **Residential relief.** Homestead exemptions, circuit breakers, and similar relief lower effective rates on homes but not on commercial property.
+- **Data center incentives.** Are there statewide data center property tax abatements or exemptions, or common local ones (NV abatements, OR Enterprise Zones, ME BETE and LD 713)? Describe them in the README; don't bake them into the rate.
+- **County count and equivalents.** How many counties or county-equivalents does the Census use? Watch for independent cities (VA, MD's Baltimore City, MO's St. Louis City, NV's Carson City), parishes (LA), boroughs and census areas (AK), consolidated city-counties (NYC's five boroughs), and states with no county government (CT, RI).
+
+Prefer **official sources**: state Department of Revenue or Taxation, Comptroller, Board of Equalization, State Tax Commission, or Office of the State Comptroller. Their annual property tax statistics reports usually hold the table you need. Record each URL and your access date.
+
+## Step 2: Choose a method (use the highest tier the data supports)
+
+| Tier | Method | When to use | Precedents |
+|---|---|---|---|
+| **A** | **Use a published county effective or full-value rate**: levies ÷ market value (or ÷ a value close to market) computed by the state | The state publishes it, and its denominator is at or near FMV | CA (avg tax rate on net taxable value), WA (levy ÷ value, Table 27), OR (rate on Measure 5 value, *not* net assessed value), NY (OSC full-value tax rate), ID (overall avg rate on levied amounts) |
+| **B** | **Compute Σ levies ÷ Σ value by county**, converting assessed value to FMV with the assessment ratio and exemption mix | The state publishes county levy totals and county taxable/assessed values separately | GA (levies ÷ 40%-assessed value, adjusted for residential homestead share), TX (sum of county + school + city + special district calculated levies ÷ county taxable value), OK (county effective millage × class assessment ratios, weighted 20% real / 80% personal), NV (Redbook projected revenue ÷ (AV + redevelopment increment) × 35%) |
+| **C** | **Total millage by county ÷ 1000** | The state publishes one combined (all-jurisdiction) millage per county and assessment is at 100% of FMV | FL |
+| **D** | **Equal-weighted average of combined statutory rates across tax areas in the county** | Only tax-area or municipality rate tables exist | UT (tax areas), NC (municipalities plus the unincorporated row, with fire/rescue/school special districts added; drop the duplicated cross-county rows; uses the *statutory* combined rate, because the effective-rate discount mostly reflects residential reassessment lag) |
+| **E** | **Third-party county effective rates** (Property Tax Explorer / Tax Foundation) | Last resort, only when no official source works; explain why in the README. These usually measure homeowners' bills and can understate the rate on new commercial property by half (NV before Dec. 2026) | none currently (NV used it until Dec. 2026) |
+
+Rules that come from the precedents:
+
+- **Denominator must be at or near market value.** If the source divides by assessed value, convert to FMV: `FMV = AssessedValue / assessment_ratio`, adjusted for exemptions (see GA). If a state publishes several bases, pick the one closest to real market value (OR: use the M5V-based rate, not the NAV-based one).
+- **Count every overlapping jurisdiction.** A county-government-only rate is far too low. School districts are often the biggest piece.
+- **Don't sum overlapping district rates without boundaries.** If you can't tell which rates stack and which are alternatives (GA millage PDF, TX total-rates file), don't use that file. Mention it in a "What we did not use" section.
+- **Pick a single taxable-value base per county when combining files.** TX divides by the county unit's taxable value; it does not sum taxable values across overlapping units.
+- **Make residential bias explicit.** Effective rates computed over all property usually *understate* the commercial rate (homestead exemptions, caps, slow reassessment). Prefer measures that strip out residential relief, and state the direction of bias in the README.
+- **Apply the 20/80 rule to every state.** Each tier produces class rates $\tau^{real}_{eff,i}$ and $\tau^{pers}_{eff,i}$, which you combine as 20% real and 80% personal (see the rule at the top). When a source gives only one all-property rate, check whether business TPP is taxed at the same ratio and rate. If so, use that rate for both classes (case 1). If not, find the TPP ratio or rate separately.
+- **Don't adjust for data-center-specific incentives.** The web tool has an exemption slider for that. Document the incentives instead.
+
+If no tier fits cleanly, or two tiers give materially different answers (more than about 20% apart for many counties), **stop and ask the user** which to use. Show a few sample counties under each method.
+
+## Step 3: Get the raw data
+
+- Save each source file **unmodified** in `data/XX/` under its original filename (spaces are fine; GA, ME, and OR do this). Prefer the Excel or CSV release over the PDF when both exist.
+- **PDF-only sources:** extract the table to a CSV in `data/XX/` named after the source (for example `EPB00129_12-04-2025.csv` for ID, or `county_tot_levies_ga_2025.csv`). Keep the PDF too. Check the extraction by comparing several rows and any printed totals against the PDF. Record in the README and the script header how you extracted it. For large, regular PDFs exported from Excel (OK's 344-page Stat Book), `pdftotext -layout` plus a regex parser is reliable. Assert 1 row per county and match every column sum to the printed TOTALS row. The project has no PDF library, so don't add one to `pyproject.toml`.
+- **Hard-coded numbers** are allowed only when the source is a web page with no downloadable file. Put the source URL and access date in a comment directly above the numbers.
+- Note the data year. **`YYYY` in the filename is the most recent tax year the data cover.** For a fiscal year spanning two calendar years (for example FY 2024-25), use the year it ends (OR uses `2025` for FY 2024-25). For "taxes due in YYYY" data (WA), use YYYY. Use the newest year published. If the newest year is incomplete or preliminary, ask the user.
+
+## Step 4: Write `code/XX/xx_analyses.py`
+
+Start from [templates/xx_analyses.py](templates/xx_analyses.py) and follow the conventions of the existing scripts:
+
+- A docstring header: `"""Code for replicating analyses for <State> (XX) in DataCenterAtlas.org"""`.
+- `# %%` cell separators, so the file runs as a script or interactively in VS Code.
+- Build paths from `Path(__file__).resolve().parent.parent.parent`. Never hard-code absolute paths.
+- Pass explicit `names=`, `usecols=`, `header=`/`skiprows=`, `nrows=`, `sheet_name=`, and `dtype=` to `pd.read_excel`/`pd.read_csv`. Comment why a given `nrows` drops trailing rows (statewide totals, prior years).
+- Fix county name typos with explicit `.replace()` calls, one per known problem (see GA).
+- `print()` diagnostic blocks (dtypes, keys, head, tail, describe) after each major DataFrame.
+- `assert` that merges are one-to-one and produce no NaNs.
+- Plain pandas/numpy only. Don't add dependencies to `pyproject.toml` without asking.
+- Set `STATE_FIPS` and `DATA_YEAR` near the top. After computing the rates, call `add_20_80_rates()`, then `add_pop_and_statewide(df, STATE_FIPS, DATA_YEAR)`, then `order_columns()`, then `validate_cnty_df()`. `code/OK/ok_analyses.py` is the reference implementation.
+
+Run it from the repo root:
+
+```bash
+uv run python code/XX/xx_analyses.py
+```
+
+## Step 5: Output CSV contract
+
+`data/XX/cnty_prop_tax_rates_xx_YYYY.csv`, written with `index=False`.
+
+**Columns, in this order:**
+
+1. `county_name` (string). Census county name **without** the "County"/"Parish"/"Borough" suffix, in Census capitalization (`DeKalb`, `McDuffie`, `St. Louis`, `Carson City`). Independent cities keep "city" where the Census name needs it to be unique (for example `Baltimore city` vs `Baltimore`).
+2. `county_fips` (string, 5 digits, zero-padded, e.g. `"06001"`). `add_pop_and_statewide()` adds it from the Census file when the source lacks it.
+3. `pop_county` (integer): the county's July 1 resident population for `DATA_YEAR` (capped at the newest year in the Census file), from `data/all/co-est2025-alldata.csv`. `add_pop_and_statewide()` adds it, matching on `county_fips` or, failing that, on normalized county names (pass `name_fixes` for anything it can't match).
+4. **Intermediate inputs** used to compute the rate, with descriptive snake_case names: levies, taxable/assessed values, FMV, mill rates, and so on (for example `tot_levies`, `tot_assess_val`, `fmv_prop_val`, `full_val_tax_rate_mills`). Keep them so the result can be audited. Under the 20/80 rule, always include `assess_ratio_real`, `tax_rate_real`, `eff_rate_real`, `real_share`, `assess_ratio_pers`, `tax_rate_pers`, `eff_rate_pers`, and `pers_share` (OK is the reference implementation).
+5. `avg_eff_prop_tax_rate`: decimal fraction (0.0123 = 1.23%).
+6. `avg_eff_prop_tax_pct`: percentage, exactly `avg_eff_prop_tax_rate * 100`.
+
+The last two columns are required and named exactly as shown, **with no year suffix**; the year is in the filename. Older states differ (`county`, `cnty_name`, `_2025` suffixes, TX's `avg_eff_prop_tax_rate_pct`). All finished states were converted to the standard names in Dec. 2026; don't reintroduce those variants. NC and UT also keep their older non-standard files (`avg_proptax_rate_by_cnty_*`), because `presentations/UT` reads the UT one.
+
+**Rows:** exactly one per county or county-equivalent, sorted alphabetically by `county_name`, **followed by one final row** whose `county_name` is `Statewide`. In that row:
+- `county_fips` is the state FIPS code followed by `000` (e.g. `"40000"`);
+- `pop_county` is the state's total population (the sum, not a weighted mean);
+- every other numeric column is the **population-weighted mean** of the county values above it, with `pop_county` as the weights;
+- other string columns are blank.
+
+`add_pop_and_statewide()` builds it. No other total, average, or blank rows. Anything that reads these files (the cross-state script, maps, presentations) must drop the `Statewide` row before treating rows as counties.
+
+## Step 6: Validate before reporting
+
+Write and run these checks (in the script or ad hoc):
+
+- [ ] Row count equals the state's Census county count plus one Statewide row, which is last, with no duplicate `county_name` values. `validate_cnty_df()` checks this and the next three items.
+- [ ] No NaN, zero, or negative rates.
+- [ ] `avg_eff_prop_tax_pct == avg_eff_prop_tax_rate * 100`.
+- [ ] Rates are plausible: nearly all US county effective rates fall between **0.2% and 3.5%**. Investigate anything outside that range and explain it if it's real.
+- [ ] Units are right: mills ÷ 1000, percent ÷ 100. A rate of 12.0 or 0.00012 is a units bug.
+- [ ] Print the 5 highest and 5 lowest counties. Check that the ranking makes sense (urban and high-service counties usually rank higher).
+- [ ] Compare the statewide median or mean with a published statewide figure (the state report, or the Tax Foundation's state effective rate). Explain any large gap.
+- [ ] Re-running the script from a clean checkout reproduces the CSV byte for byte.
+- [ ] Run the cross-state check and resolve or explain every flag for your state:
+  ```bash
+  uv run python code/all/cross_state_stats.py --state XX
+  ```
+  It reads the newest standard file for every state and rewrites `data/all/cnty_prop_tax_rate_stats.csv`. That file has one row per finished state, plus an "All finished states" row pooling every county, with: number of counties, simple mean, population-weighted mean, median, standard deviation, and min and max with county names. Each county and state is compared with all the *other* states:
+  - a county is flagged if its log rate lies outside the other states' pooled [Q1 − 2·IQR, Q3 + 2·IQR] fence on log rates (about 0.34%–4.1% as of Dec. 2026; log scale because rates are positive and right-skewed) or outside 0.2–3.5%;
+  - a state is flagged if its median county rate is more than 2 SD from the other states' medians.
+
+  Flagged counties go to `data/all/cnty_prop_tax_rate_outliers.csv`. Report the state's row and any flags to the user. A flag isn't automatically an error (case 3 states, which exempt business TPP, will sit low), but each one needs an explanation in the README or a fix.
+
+## Step 7: Write `data/XX/README.md`
+
+Follow [references/readme-template.md](references/readme-template.md). Minimum content:
+
+- The state's property tax structure (Step 1 answers), with cited links and access dates.
+- The exact source file(s): official URL **and** repo URL in the form `https://github.com/OpenSourceEcon/DataCenterAtlas/blob/main/data/XX/<file>` (URL-encode spaces as `%20`).
+- The method, with the tier and the equation(s) in `$$ ... $$` LaTeX, naming the specific variables, columns, or tables used.
+- Links to `code/XX/xx_analyses.py` and the output CSV.
+- The 20/80 real/personal assumption, the equation that combines the class rates, and which of the three cases the state falls under.
+- Caveats: direction of bias, weighting limitations, treatment of TPP, data center incentives.
+- A "What we did not use" or "Alternative method" section for sources you considered and rejected, with the reason.
+
+## Step 8: Report back to the user
+
+Summarize: the source and year, the tier and why, the 20/80 case, the county count, the min/median/max rate with county names, the population-weighted Statewide rate, the state's row and any flags from `cross_state_stats.py`, the statewide comparison, and any judgment calls or open questions. **Don't commit or push** unless the user asks. When they do, the repo convention is a feature branch per state (for example `git checkout -b ky`) and a PR to `main`.
+
+## Updating a finished state to a newer year
+
+Download the new source file next to the old one (don't overwrite it). Update the filename, `nrows`, and column letters in the script. Generate the new-year CSV and keep the old one. Update the README links, years, and access dates. Diff the old and new rates and flag any county that moved more than about 0.3 percentage points. If the state predates the 20/80 rule, report what applying it would do and ask the user whether to switch.

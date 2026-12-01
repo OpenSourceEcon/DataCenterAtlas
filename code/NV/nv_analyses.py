@@ -1,238 +1,135 @@
 """
-Code for replicating analyses for Nevada (NV) in DataCenterAtlas.org
+Code for replicating analyses for Nevada (NV) in DataCenterAtlas.org, using
+only official State of Nevada documents.
+
+Calculates average effective property tax rates by county for FY 2026-27
+from Nevada Department of Taxation, Division of Local Government Services,
+"Property Tax Rates for Nevada Local Governments, Fiscal Year 2026-2027"
+(the "Redbook"), certified by the Nevada Tax Commission June 25, 2026,
+https://tax.nv.gov/wp-content/uploads/2026/06/FY-2026-2027-Tax-Levied-Revised-page-iii.pdf,
+accessed Dec. 1, 2026, saved as
+data/NV/FY-2026-2027-Tax-Levied-Revised-page-iii.pdf.
+
+Method: Tier B with the 20/80 rule, case 1.
+- tau_i: the average combined (all-jurisdiction) tax rate per dollar of
+  assessed value in county i = total projected property tax revenue (schools,
+  county, cities, towns, special districts including redevelopment agencies,
+  and the State) / (total assessed value + redevelopment agency incremental
+  assessed value). This reproduces the Redbook's "Average Co. Wide Tax Rate"
+  to four decimals in 16 of 17 counties; Clark County's published figure
+  (2.9656) is below its components (3.0081) and is kept only for comparison.
+- AR = 0.35 for real and personal property alike: Nevada assesses all
+  property at 35% of taxable value (NRS 361.225). For a new data center,
+  taxable value is close to cost (land at full cash value, improvements at
+  replacement cost new, equipment at acquisition cost), so AR * tau is the
+  tax per dollar of market value.
+
+Inputs extracted from the Redbook PDF (pdftotext -layout plus a regex
+parser), checked against the PDF's printed totals:
+- FY-2026-2027-Tax-Levied_cnty_summary.csv: page II, "Property Tax
+  Distribution for FY 2026-2027" (assessed value, projected revenue by type,
+  and the published average county-wide tax rates)
+- FY-2026-2027-Tax-Levied_rda_incremental.csv: Section E, redevelopment
+  agency incremental assessed values and the county each is excluded from
+
+Output: data/NV/cnty_prop_tax_rates_nv_2027.csv. See data/NV/README.md.
 """
 # %%
 # Import packages
+import os
+import sys
+from pathlib import Path
 import numpy as np
 import pandas as pd
-import os
-from pathlib import Path
-import geopandas as gpd
-import matplotlib.pyplot as plt
 
 # %%
 # Set up some directory paths
 proj_dir = Path(__file__).resolve().parent.parent.parent
 data_dir = os.path.join(proj_dir, "data", "NV")
-images_dir = os.path.join(proj_dir, "images", "NV")
+sys.path.insert(0, os.path.join(proj_dir, "code", "all"))
+from cnty_tools import (  # noqa: E402
+    add_20_80_rates, add_pop_and_statewide, order_columns,
+    validate_cnty_df
+)
+
+DATA_YEAR = 2027  # FY 2026-27, labeled by the year it ends
+STATE_FIPS = 32
+N_COUNTIES = 17  # 16 counties plus Carson City
+ASSESS_RATIO = 0.35  # NRS 361.225: 35% of taxable value, all property
+OUT_FILE = f"cnty_prop_tax_rates_nv_{DATA_YEAR}.csv"
 
 # %%
-# Hard code the average effective property tax rates for Nevada's 17 counties
-# from Property Tax Explorer website: https://propertytaxexplorer.com/us/nevada
-# These look like the same rates that Tax Foundation used.
-pte_proptax_rates_df = pd.DataFrame({
-    "county_name": [
-        "Carson City",
-        "Churchill",
-        "Clark",
-        "Douglas",
-        "Elko",
-        "Esmeralda",
-        "Eureka",
-        "Humboldt",
-        "Lander",
-        "Lincoln",
-        "Lyon",
-        "Mineral",
-        "Nye",
-        "Pershing",
-        "Storey",
-        "Washoe",
-        "White Pine"
-    ],
-    "avg_eff_prop_tax_rate_2025": [
-        0.0046,
-        0.0052,
-        0.0052,
-        0.0045,
-        0.0056,
-        0.0052,
-        0.0034,
-        0.0056,
-        0.0073,
-        0.0054,
-        0.0050,
-        0.0073,
-        0.0051,
-        0.0068,
-        0.0042,
-        0.0046,
-        0.0055
-    ]
-}).astype({"avg_eff_prop_tax_rate_2025": np.float32})
-pte_proptax_rates_df["avg_eff_prop_tax_pct_2025"] = (
-    pte_proptax_rates_df["avg_eff_prop_tax_rate_2025"] * 100
+# Read the extracted Redbook tables
+sum_df = pd.read_csv(
+    os.path.join(data_dir, "FY-2026-2027-Tax-Levied_cnty_summary.csv"),
+    dtype={"county_name": str},
 )
-
-# Save this DataFrame as a csv file cnty_prop_tax_rates_nv_2025.csv in the
-# data/NV directory
-pte_proptax_rates_df.to_csv(
-    os.path.join(data_dir, "cnty_prop_tax_rates_nv_2025.csv"), index=False
+rda_df = pd.read_csv(
+    os.path.join(data_dir, "FY-2026-2027-Tax-Levied_rda_incremental.csv"),
+    dtype={"agency": str, "county_name": str},
 )
+assert len(sum_df) == N_COUNTIES
+# Printed totals on Redbook page II and in its footnote
+assert sum_df["tot_assess_val"].sum() == 222_121_132_050
+assert abs(sum_df["rev_total"].sum() - 7_199_930_417) <= 5  # rounding
+assert rda_df["incremental_assess_val"].sum() == 9_490_141_418
+rev_cols = ["rev_schools", "rev_counties", "rev_cities", "rev_towns",
+            "rev_spec_dist", "rev_state"]
+assert np.allclose(sum_df[rev_cols].sum(axis=1), sum_df["rev_total"],
+                   atol=5)
 
-print("DETAILS FOR pte_proptax_rates_df")
-print(pte_proptax_rates_df.dtypes)
-print(pte_proptax_rates_df.keys())
-print(pte_proptax_rates_df.head(10))
-print(pte_proptax_rates_df.tail(10))
-print(pte_proptax_rates_df.describe())
+print("DETAILS FOR sum_df")
+print(sum_df.dtypes)
+print(sum_df.describe())
 
 # %%
-# Read in FY 2026 after-exemptions assessment values from page A-1 and total
-# allowed revenues (column 30) from the county tables in
-# https://tax.nv.gov/wp-content/uploads/2025/03/Final-Revenue-Projections-FY25.26.pdf
-nv_prop_tax_df = pd.DataFrame({
-    "county_name": [
-        "Carson City",
-        "Churchill",
-        "Clark",
-        "Douglas",
-        "Elko",
-        "Esmeralda",
-        "Eureka",
-        "Humboldt",
-        "Lander",
-        "Lincoln",
-        "Lyon",
-        "Mineral",
-        "Nye",
-        "Pershing",
-        "Storey",
-        "Washoe",
-        "White Pine"
-    ],
-    "aft_exemp_prop_val": [
-        2_608_605_932,
-        1_224_164_907,
-        152_571_071_908,
-        4_886_575_182,
-        2_548_635_842,
-        277_879_990,
-        1_784_429_418,
-        2_089_861_660,
-        1_758_189_304,
-        422_824_219,
-        3_414_228_155,
-        318_895_304,
-        2_516_930_712,
-        515_342_611,
-        3_543_355_021,
-        31_982_957_867,
-        723_147_733
-    ],
-    "tot_allowed_rev": [
-        81_509_167,
-        53_143_317,
-        1_663_269_999,
-        67_052_397,
-        109_535_916,
-        47_983_748,
-        804_911_279,
-        72_144_573,
-        707_344_075,
-        24_613_799,
-        120_831_520,
-        32_925_783,
-        345_098_805,
-        159_412_949,
-        302_688_356,
-        1_236_841_840,
-        186_714_837
-    ],
-    "tot_comb_tax_rate": [
-        0.031246,
-        0.044650,
-        0.010902,
-        0.013722,
-        0.044507,
-
-    ]
-}).astype(
-    {
-        "aft_exemp_prop_val": np.float32,
-        "tot_allowed_rev": np.float32
-    }
+# Add each county's redevelopment agency incremental assessed value. The
+# Redbook excludes it from the county's assessed value but includes the
+# agencies' tax revenue in the special districts column.
+rda_cnty = (
+    rda_df.groupby("county_name", as_index=False)["incremental_assess_val"]
+    .sum().rename(columns={"incremental_assess_val": "rda_incr_assess_val"})
 )
+cnty_df = sum_df.merge(rda_cnty, on="county_name", how="left",
+                       validate="1:1")
+assert rda_cnty["county_name"].isin(sum_df["county_name"]).all()
+cnty_df["rda_incr_assess_val"] = cnty_df["rda_incr_assess_val"].fillna(0)
 
-# Calculated the before-exemptions / after-exemptions ratio of NV statewide
-# assessed valuations using two tables on page 72 of
-# https://tax.nv.gov/wp-content/uploads/2026/01/FY25_AnnualReport_FINAL.pdf
-exemp_ratio = 288_392_802_369 / 213_655_703_485
-print("Exemption ratio is:", exemp_ratio)
-assess_ratio = 0.35
-
-# Inflate the after-exemptions assessed property values to reflect the
-# exemption ratio and the assessment ratio in order to get fair market value
-nv_prop_tax_df["fmv_prop_val"] = (
-    exemp_ratio * nv_prop_tax_df["aft_exemp_prop_val"] / assess_ratio
+cnty_df["avg_cnty_wide_tax_rate"] = (
+    cnty_df["rev_total"] /
+    (cnty_df["tot_assess_val"] + cnty_df["rda_incr_assess_val"])
 )
-# Reorder variables
-nv_prop_tax_df = nv_prop_tax_df[
-    ["county_name", "aft_exemp_prop_val", "fmv_prop_val", "tot_allowed_rev"]
-]
-# Create average effective property tax rate
-nv_prop_tax_df["avg_eff_prop_tax_rate"] = (
-    nv_prop_tax_df["tot_allowed_rev"] / nv_prop_tax_df["fmv_prop_val"]
-)
-nv_prop_tax_df["avg_eff_prop_tax_pct"] = (
-    nv_prop_tax_df["avg_eff_prop_tax_rate"] * 100
-)
-
-
-# # Save this DataFrame as a csv file cnty_prop_tax_rates_nv_2026.csv in the
-# # data/NV directory
-# nv_prop_tax_df.to_csv(
-#     os.path.join(data_dir, "cnty_prop_tax_rates_nv_2026.csv"), index=False
-# )
-
-print("DETAILS FOR nv_prop_tax_df")
-print(nv_prop_tax_df.dtypes)
-print(nv_prop_tax_df.keys())
-print(nv_prop_tax_df.head(10))
-print(nv_prop_tax_df.tail(10))
-print(nv_prop_tax_df.describe())
+# Check against the published Redbook averages (percent per $ of AV)
+diff = (cnty_df["avg_cnty_wide_tax_rate"] * 100 -
+        cnty_df["avg_cnty_wide_tax_rate_2627"]).abs()
+print("Computed vs. published average county-wide rate (pct points):")
+print(cnty_df.assign(diff=diff)[
+    ["county_name", "avg_cnty_wide_tax_rate_2627", "diff"]
+].to_string())
+assert (diff[cnty_df["county_name"] != "Clark"] < 1e-4).all()
 
 # %%
-# Create dynamic data viz of Nevada county average effective property tax
-# rates
+# 20/80 rule, case 1: the same 35% assessment ratio and combined rates apply
+# to real and personal property, so the weights do not change the rate.
+cnty_df = add_20_80_rates(
+    cnty_df,
+    assess_ratio_real=ASSESS_RATIO, tax_rate_real="avg_cnty_wide_tax_rate",
+    assess_ratio_pers=ASSESS_RATIO, tax_rate_pers="avg_cnty_wide_tax_rate",
+)
 
-# # California county FIPS codes are the 2-digit state code "06" followed by 3-
-# # digit county codes that are the odd numbers "001", "003", "005", ..."113",
-# # "115" in alphabetical order: FIPS = 6000 + 2*i - 1 for i=1,2,...58.
-# rate_by_fips = {
-#     f"0{6000 + 2 * i + 1}": county_df[
-#         "avg_eff_prop_tax_pct"
-#     ].iloc[i] for i in range(58)
-# }
-# counties = gpd.read_file(os.path.join(data_dir,  "CA_Counties.geojson"))
-# counties["rate_pct"] = counties["FIPS"].map(rate_by_fips) * 100
+# %%
+# Populations, Statewide row, standard column order, validation
+cnty_df = add_pop_and_statewide(cnty_df, STATE_FIPS, DATA_YEAR)
+cnty_df = order_columns(cnty_df, inputs=[
+    "tot_assess_val", "rda_incr_assess_val"] + rev_cols + [
+    "rev_total", "avg_cnty_wide_tax_rate_2627", "avg_cnty_wide_tax_rate_2526",
+    "avg_cnty_wide_tax_rate",
+])
+validate_cnty_df(cnty_df, N_COUNTIES)
 
-# ax = counties.plot(
-#     column="rate_pct",
-#     cmap="YlOrRd",
-#     edgecolor="white",
-#     linewidth=0.3,
-#     legend=True,
-#     legend_kwds={"label": "Effective property tax rate (%)", "shrink": 0.6},
-#     figsize=(12, 11),
-# )
-# ax.set_axis_off()
-# ax.set_title(
-#     "Texas county property tax rates, 2025\n"
-#     "(all overlapping unit levies ÷ county taxable value)"
-# )
-
-# plt.savefig(
-#     os.path.join(images_dir, "tx_county_rates.png"),
-#     dpi=150, bbox_inches="tight"
-# )
-# print("Wrote images/TX/tx_county_rates.png")
-
-# for county_id, r in sorted(
-#     cnty_prop_tax_rates_tx_2025_df.set_index("county_id")[
-#         "avg_eff_prop_tax_rate"
-#     ].items(), key=lambda kv: -kv[1]
-# )[:5]:
-#     print(f"  highest: county id {county_id}  {r:.2%}")
+# %%
+# Save this DataFrame as a csv file in the data/NV directory
+cnty_df.to_csv(os.path.join(data_dir, OUT_FILE), index=False)
+print(f"Wrote data/NV/{OUT_FILE}")
 
 # %%
