@@ -11,7 +11,7 @@ How each state already in the repo was handled. Each state's `data/XX/README.md`
 | GA | 2025 | 1 (all property at 40%) | **+1.54% of each rate**: 0.40 × levies/net AV replaces the homestead-adjusted FMV; old rate kept as `old_homestead_adj_eff_rate` | — | 1.29% | none |
 | ID | 2025 | 1 ($250k business PP exemption is negligible) | none | `_2025` suffixes dropped; overall rate kept as `avg_all_prop_tax_pct` | 0.64% | Blaine (0.30%) below the log fence; real (resort county) |
 | ME | 2024 | 1 (LD 713, P.L. 2025 ch. 768, removes data centers starting operations on or after Aug. 1, 2026 from BETE) | new standard file | — | 1.10% | none |
-| NC | 2025 | 1 | none (new standard file; FY 2025-26 rates are on the Jan. 1, 2025 listing, so the label is 2025) | old `avg_proptax_rate_by_cnty_nc_2025_2026.csv` kept | 0.90% | none |
+| NC | 2025 | 1 | Dec. 2026: special district rates added (fire/rescue to the unincorporated row, school districts to the towns they serve) and 120 double-counted cross-county rows removed; median +0.01 pt, a few counties −0.08 to −0.135 or +0.04 to +0.11 | old `avg_proptax_rate_by_cnty_nc_2025_2026.csv` kept unchanged (original method) | 0.89% (was 0.90%) | none |
 | NV | 2027 | 1 (35% of taxable value for both) | **about 2× higher**: switched from third-party rates to the official Redbook (Dec. 2026; see the NV entry) | new file `cnty_prop_tax_rates_nv_2027.csv`; old 2025 file deleted | 1.09% (was 0.51%) | none (median z 0.33; was −1.08) |
 | NY | 2025 | **3** (RPTL § 300: no tax on personal property) | **every rate × 0.2**, and (Dec. 2026) the source was fixed from county-government-only to all local levies: upstate real property rates rose 3–11× | `cnty_name` → `county_name`; old county-only rate kept as `cnty_only_full_val_tax_rate` | 0.48% (was 0.26%) | 9 low-rate counties below the log fence (expected for case 3); no state flag (z = −1.8) |
 | OK | 2024 | 2 (real 11–13.5%, personal 10–15%) | none (built under the rule) | — | 1.27% | none |
@@ -58,6 +58,16 @@ How each state already in the repo was handled. Each state's `data/XX/README.md`
 - **Validation:** NYS DTF's "Overall full-value tax rates by county (all taxing purposes)" stops at 2021. Our 2025 rates average 77% of the 2021 rates (58%–88%), consistent with levies capped at ~2%/yr while full values rose quickly.
 - **History:** Until Dec. 2026 the County tab rate (county government levy only) was used for upstate counties, which understated rates 3–11×. **Lesson:** check that a published "county rate" covers every overlapping jurisdiction, and compare it with the state's all-purpose rate if one exists.
 - **Known gaps:** NYC and Nassau tax classes at different rates (RPTL Art. 18), so the all-property average understates commercial rates there. IDA PILOTs are common (exemption slider).
+
+### NC: Tier D (equal-weighted rows) with special districts
+- **Sources:** NC DOR FY 2025-26 `2025-2026_Tax_Rates_&_Effective_Tax_Rates.xlsx` (county and municipal rates) and the full workbook `2025-2026_tax_rates.xlsx` (same rates plus a "Special District Rates" sheet: ~1,300 fire, rescue, school, and other districts, rates per $100). Both are linked from the DOR's "County and Municipal Property Tax Rates and Year of Most Recent Reappraisal" page; a new year is posted each summer.
+- **Method:** equal-weighted mean over each county's "county only" row and municipality rows of (county + municipal + special district) rates. The county's average fire rate and average rescue/EMS rate go on the "county only" row. The 14 supplemental school districts are mapped by hand to the rows they serve (`SCHOOL_DIST_ROWS`; the script asserts the list is complete). Downtown, municipal service, beach, and other small-area districts are left out. Case 1, ÷100.
+- **Gotchas:**
+  - Keep only rows whose "Ratio / Appraisal County" equals the county group. Multi-county towns appear under every county they touch, each with the other county's rate, and all 120 are duplicates.
+  - DOR county and municipal rates exclude special districts (workbook note 1).
+  - Classify fire districts by name too: some are typed "Other Special Districts" (e.g., Davidson's FDs).
+  - The new-file label is the tax year (Jan. 1, 2025 listing → 2025), not the FY end year.
+- **Extra column:** `uninc_comb_rate_with_spec` (county + fire + rescue) is the rate where large sites usually are. Equal weighting gives the fire rate little weight in counties with many towns.
 
 ### OK: Tier B (millage × class assessment ratios, 20/80 data center weighting)
 - **Source:** OTC Ad Valorem Division, "Ad Valorem Statistics 2024" (`2024StatBook.pdf`, the "Stat Book"), the newest edition published as of Dec. 2026, so the output is `cnty_prop_tax_rates_ok_2024.csv`. Look for newer editions at `.../publications/ad-valorem/YYYYStatBook.pdf` on the OTC Publications page.
