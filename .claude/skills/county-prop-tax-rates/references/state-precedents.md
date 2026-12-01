@@ -1,6 +1,24 @@
 # State precedents
 
-How each state already in the repo was handled. Each state's `data/XX/README.md` and `code/XX/*.py` are the authoritative versions; this is a quick index for choosing a template. Status as of Nov. 2026. Re-check with `ls data/*/cnty_prop_tax_rates_*.csv`.
+How each state already in the repo was handled. Each state's `data/XX/README.md` and `code/XX/*.py` are the authoritative versions; this is a quick index for choosing a template. Status as of Dec. 2026. Re-check with `ls data/*/cnty_prop_tax_rates_*.csv`.
+
+**Dec. 2026 redo.** Every finished state was redone under the 20/80 rule (see SKILL.md). Each now has the standard columns, `county_fips`, `pop_county`, and a population-weighted Statewide row, all built with `code/all/cnty_tools.py`. OK is the reference implementation. The cross-state statistics live in `data/all/cnty_prop_tax_rate_stats.csv`.
+
+| State | Year | 20/80 case | Effect of the redo on county rates | Column renames | Pop-weighted statewide | Cross-state flags |
+|---|---|---|---|---|---|---|
+| CA | 2025 | 1 (unsecured roll taxed at full value at the secured rate, outside Prop 13) | none | `county` → `county_name`; published rate kept as `avg_tax_rate_pct` | 1.15% | none |
+| FL | 2025 | 1 (TPP at 100% of just value, $25k exemption) | new standard file | — | 1.67% | none |
+| GA | 2025 | 1 (all property at 40%) | **+1.54% of each rate**: 0.40 × levies/net AV replaces the homestead-adjusted FMV; old rate kept as `old_homestead_adj_eff_rate` | — | 1.29% | none |
+| ID | 2025 | 1 ($250k business PP exemption is negligible) | none | `_2025` suffixes dropped; overall rate kept as `avg_all_prop_tax_pct` | 0.64% | Blaine (0.30%) below the log fence; real (resort county) |
+| ME | 2024 | 1 (LD 713, P.L. 2025 ch. 768, removes data centers starting operations on or after Aug. 1, 2026 from BETE) | new standard file | — | 1.10% | none |
+| NC | 2025 | 1 | none (new standard file; FY 2025-26 rates are on the Jan. 1, 2025 listing, so the label is 2025) | old `avg_proptax_rate_by_cnty_nc_2025_2026.csv` kept | 0.90% | none |
+| NV | 2027 | 1 (35% of taxable value for both) | **about 2× higher**: switched from third-party rates to the official Redbook (Dec. 2026; see the NV entry) | new file `cnty_prop_tax_rates_nv_2027.csv`; old 2025 file deleted | 1.09% (was 0.51%) | none (median z 0.33; was −1.08) |
+| NY | 2025 | **3** (RPTL § 300: no tax on personal property) | **every rate × 0.2** | `cnty_name` → `county_name`; old rate kept as `full_val_tax_rate` | 0.26% | **state flag and 57 counties**: see the NY entry; the source is county-government levies only |
+| OK | 2024 | 2 (real 11–13.5%, personal 10–15%) | none (built under the rule) | — | 1.27% | none |
+| OR | 2025 | 1 | none (trailing spaces in four county names fixed) | `_2025` suffixes dropped | 0.90% | none |
+| TX | 2025 | 1 (BPP at 100% of market value) | none | `avg_eff_prop_tax_rate_pct` → `avg_eff_prop_tax_pct`; levy ratio kept as `levy_per_txbl_val` | 1.90% | state flag (median z = 2.2); Throckmorton 3.64%, Willacy 3.06%, Knox 3.00% |
+| UT | 2025 | 1 (≤$25k PP exemption only) | none (new standard file; script no longer rewrites its input) | old `avg_proptax_rate_by_cnty_ut_2025.csv` kept for `presentations/UT` | 0.98% | none |
+| WA | 2025 | 1 | none | `_2025` suffixes dropped; Table 27 rate kept as `eff_rate_tab27_pct` | 0.83% | none |
 
 ## Finished: `cnty_prop_tax_rates_xx_YYYY.csv` exists
 
@@ -21,16 +39,27 @@ How each state already in the repo was handled. Each state's `data/XX/README.md`
 - **Method:** Uses the overall (not urban or rural) average rate. Commercial property is assessed at 100% of market value; residential gets a homeowner's exemption (50%, capped at $125k).
 - **Output columns:** keeps the urban and rural rates as intermediate columns.
 
-### NV: Tier E (third-party rates; official route rejected)
-- **Source used:** Property Tax Explorer / Tax Foundation county effective rates, hard-coded in the script with the URL.
-- **Why:** Assessed value is 35% of "taxable value", which isn't FMV. Statewide data center abatements (up to 75% of personal property tax) and capped growth in assessed value make an official-data calculation unreliable.
-- **Alternative kept in the script but unused:** FY26 total allowed ad valorem revenue ÷ (assessed value after exemptions × statewide before/after-exemption ratio ÷ 0.35). It gave implausible rates.
-- **Lesson:** If the official computation gives implausible numbers, document the attempt and the fallback in the README.
+### NV: Tier B on official data (Redbook average combined rate × 35%)
+- **Source:** NV Department of Taxation, "Property Tax Rates for Nevada Local Governments, FY 2026-2027" (the "Redbook"), `FY-2026-2027-Tax-Levied-Revised-page-iii.pdf`, certified June 25, 2026. It's on the Department's Local Government Finance Publications page; a new edition is certified each June. FY 2026-27 is labeled 2027.
+- **Extraction:** Page II ("Property Tax Distribution") gives assessed value and projected revenue for schools, counties, cities, towns, special districts, and the State by county → `FY-2026-2027-Tax-Levied_cnty_summary.csv`. Section E gives redevelopment agency incremental AV and the county each is excluded from → `FY-2026-2027-Tax-Levied_rda_incremental.csv`. The script asserts the printed totals.
+- **Method:** τ = total projected revenue ÷ (AV + RDA incremental AV), because RDA revenue is in the special districts column but RDA value is excluded from county AV. Rate = 0.35 × τ for both classes (NRS 361.225; case 1). A new data center's taxable value ≈ cost, so this is the rate per dollar of market value. Sanity check: the maximum possible is 0.35 × 3.66% = 1.281% ($3.64 cap plus the 2-cent State levy outside it), which is Mineral County's rate.
+- **Gotchas:** The computed τ matches the Redbook's published "Average Co. Wide Tax Rate" in 16 of 17 counties. Clark's published 2.9656 is below its components (3.0081), so use the components. Use *projected* revenue, not revenue net of the 3%/8% tax-cap abatement (page iii), because a new facility's first-year bill isn't capped.
+- **History:** Until Dec. 2026, NV used Property Tax Explorer / Tax Foundation rates (Tier E). They were about half the official rates (0.51% vs. 1.09% statewide) because they reflect homeowners' bills (depreciated taxable value, 3% residential cap). An earlier official attempt (allowed revenue ÷ AV/0.35 × a statewide exemption ratio) gave implausible results and was dropped. **Lesson:** when official data look implausible, look for the state's own combined-rate publication (here the Redbook) before falling back to third-party rates.
 
 ### NY: Tier A (OSC full-value tax rate) plus a NYC special case
 - **Source:** NY Office of the State Comptroller, `2025-local-governments.xlsx`, "County" tab, full value tax rate (mills, adjusted for payments between counties and their local governments).
 - **Method:** mills ÷ 1000. The five NYC borough counties (Bronx, Kings, New York, Queens, Richmond) aren't on the County tab, so all five get the City of New York full-value rate from the "City" tab.
 - **Gotchas:** Strip the `"County of "` prefix. Level of assessment varies by town (0–100%), which is why a full-value (equalized) measure is required.
+- **Known problem (open, Dec. 2026):** the County tab's full value tax rate is the *county government* levy only (County Wide + County District levies ÷ county taxable full value). It leaves out towns, cities, villages, school districts, and fire and special districts. Upstate rates of 2–10 mills compare with all-purpose rates of 25–42 mills on NYS DTF's "Overall full-value tax rates by county" (2021). NYC's City-tab rate is all-purpose, so NYC and upstate are not comparable. With case 3 (× 0.2), upstate counties come out at 0.03–0.2% and fail the cross-state check. Proposed fix, awaiting user approval: sum the County, Town (plus fire and special districts), City, and Village levies from the workbook, add school district levies from a separate OSC or DTF file, and divide by county taxable full value.
+
+### OK: Tier B (millage × class assessment ratios, 20/80 data center weighting)
+- **Source:** OTC Ad Valorem Division, "Ad Valorem Statistics 2024" (`2024StatBook.pdf`, the "Stat Book"), the newest edition published as of Dec. 2026, so the output is `cnty_prop_tax_rates_ok_2024.csv`. Look for newer editions at `.../publications/ad-valorem/YYYYStatBook.pdf` on the OTC Publications page.
+- **Extraction:** The Stat Book is a 344-page PDF exported from Excel. Five tables were pulled with `pdftotext -layout` and a regex parser into `data/OK/2024StatBook_*.csv`: county effective millage rate (EMR), real and personal "Fractional Assessment Percentages Applied", gross commercial real property, gross commercial personal property, and net locally valued property. Every value column was checked against the PDF's printed TOTALS row. The parser itself isn't in the repo.
+- **Method (first state built with the 20/80 rule; the reference implementation):** Every levy applies to all assessed value, so the tax rate is the same for both classes, τ = EMR (published in $ per $ of assessed value, e.g. 0.119506). Real and personal assessment ratios differ by county (real 11–13.5%, personal 10–15%; Oklahoma County uses 13.75% for personal). The rate weights the two classes 20% real / 80% personal: `rate = 0.2·AR_real·τ + 0.8·AR_pers·τ`. The shares are `REAL_SHARE` and `PERS_SHARE` at the top of the script.
+- **Rejected:** The first version used commercial tax ÷ commercial fair cash value, which weights the classes by each county's existing commercial base (personal share 25–98%, often oil and gas equipment). The user replaced it with the fixed 20/80 data center mix. The old rate is kept as the comparison column `comm_wgt_eff_rate`, along with `all_net_eff_rate` (all property classes, net of exemptions).
+- **Checks:** The published assessment ratios equal commercial AV ÷ FCV, and commercial tax ÷ AV equals EMR in every county. The script asserts both.
+- **Gotchas:** The Stat Book spells Le Flore County "LeFlore". The OTC county numbers 01–77 follow Census FIPS order ("Mc" sorts before "Ma"), so FIPS = 40000 + 2·co_num − 1. Public service property, assessed at 22.85%, is excluded. The OTC "ADVAR" annual reports cover only manufacturing exemption reimbursements, not rates. OSU mill-levy PDFs sit behind a Cloudflare challenge that `curl` can't pass.
+- **Incentives documented, not applied:** The five-year exemption in 68 O.S. § 2902 covers NAICS 5182 firms with ≥80% out-of-state revenue, and since 2021 only their real property (Google's Mayes County campus is grandfathered for personal property through 2036). Local Development Act exemptions run up to 25 years for 518210 under 62 O.S. § 860 (Stillwater/Google). Data center sales tax exemptions are in § 1357.
 
 ### OR: Tier A (rate on the base closest to market value)
 - **Source:** OR DOR "FY 2024-25 Property Tax Statistics Detail Tables.xlsx", Table 1.6 (sheet `1.6`).
@@ -51,12 +80,10 @@ How each state already in the repo was handled. Each state's `data/XX/README.md`
 
 | State | What exists | What's missing / notes |
 |---|---|---|
-| **FL** | `README.md` chooses Tier C: DOR `millage_taxes_levied.xlsx`, "Millage Rates" sheet, total millage by county ÷ 1000. Assessment at 100% of FMV, TPP taxed. | `code/FL/fl_analyses.py` and the output CSV. |
-| **ME** | `ME_FullValuePropTaxRates_cnty_2024.csv` (full-value rates by county, with title and source rows above and below the data), the source `.xls`, README. No code. | Script producing `cnty_prop_tax_rates_me_2024.csv` in the standard format from the `.xls`. README discusses BETE and LD 713, which removed data centers from BETE in 2026. |
-| **NC** | `nc_analyses.py` → `avg_proptax_rate_by_cnty_nc_2025_2026.csv` (`cnty_name, rate_cnty_avg`), Tier D on combined statutory municipal rates. | Standard-format `cnty_prop_tax_rates_nc_YYYY.csv`. The equal weighting includes the county's unincorporated row. Ask the user before changing the method. |
-| **UT** | `ut_analyses.py` → `avg_proptax_rate_by_cnty_ut_2025.csv`, Tier D on tax areas (`rates_ut_2025.csv` extracted from the PDF). | Standard-format `cnty_prop_tax_rates_ut_2025.csv`. Note that the UT script **rewrites its own input CSV**; don't copy that pattern. |
 | **MT** | README stub only (no state levy for local purposes). | Everything. |
 | **LA** | README stub only (64 parishes). | Everything. Use parish names without the "Parish" suffix. |
+
+FL, ME, NC, and UT were finished in Dec. 2026; see the table at the top. FL is Tier C (total millage ÷ 1000; the script fixes "Dade" → Miami-Dade, "Saint Johns/Lucie" → St., and footnote digits such as "Orange1"). ME is Tier A (full value mill rates; it reads the extracted CSV because `xlrd` isn't installed). NC and UT are Tier D (equal-weighted averages, method unchanged).
 
 ## Non-county special cases in other states
 

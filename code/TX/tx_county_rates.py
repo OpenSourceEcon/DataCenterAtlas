@@ -13,10 +13,15 @@ Instead we compute the average effective rate actually paid in each county:
 
 This is the levy-weighted sum of each parcel's overlapping unit rates.
 Texas appraises at 100% of market value, so the result is an effective rate.
+
+20/80 data center rule, case 1: Texas taxes business tangible personal
+property at 100% of market value at the same rates as real property, so
+eff_rate_real = eff_rate_pers = levy_per_txbl_val. See data/TX/README.md.
 """
 # %%
 # Import packages
 import os
+import sys
 from pathlib import Path
 import pandas as pd
 import geopandas as gpd
@@ -27,6 +32,15 @@ import matplotlib.pyplot as plt
 proj_dir = Path(__file__).resolve().parent.parent.parent
 data_dir = os.path.join(proj_dir, "data", "TX")
 images_dir = os.path.join(proj_dir, "images", "TX")
+sys.path.insert(0, os.path.join(proj_dir, "code", "all"))
+from cnty_tools import (  # noqa: E402
+    add_20_80_rates, add_pop_and_statewide, order_columns, validate_cnty_df
+)
+
+DATA_YEAR = 2025
+STATE_FIPS = 48
+N_COUNTIES = 254  # Texas has 254 counties
+OUT_FILE = f"cnty_prop_tax_rates_tx_{DATA_YEAR}.csv"
 
 # %%
 # Import workbooks as Pandas DataFrames
@@ -326,14 +340,40 @@ cnty_prop_tax_rates_tx_2025_df["tot_calculated_levy"] = (
     cnty_prop_tax_rates_tx_2025_df["city_calculated_levy"] +
     cnty_prop_tax_rates_tx_2025_df["spec_calculated_levy"]
 )
-# Create avg_eff_prop_tax_rate variable as tot_calculated_levy divided by
-# cnty_txbl_val.
-cnty_prop_tax_rates_tx_2025_df["avg_eff_prop_tax_rate"] = (
+# Create levy_per_txbl_val as tot_calculated_levy divided by cnty_txbl_val.
+# This was avg_eff_prop_tax_rate before the 20/80 rule.
+cnty_prop_tax_rates_tx_2025_df["levy_per_txbl_val"] = (
     cnty_prop_tax_rates_tx_2025_df["tot_calculated_levy"] /
     cnty_prop_tax_rates_tx_2025_df["cnty_txbl_val"]
 )
-cnty_prop_tax_rates_tx_2025_df["avg_eff_prop_tax_rate_pct"] = (
-    cnty_prop_tax_rates_tx_2025_df["avg_eff_prop_tax_rate"] * 100
+
+# 20/80 rule, case 1: real and business personal property are both appraised
+# at 100% of market value and taxed at the same rates.
+cnty_prop_tax_rates_tx_2025_df = add_20_80_rates(
+    cnty_prop_tax_rates_tx_2025_df,
+    assess_ratio_real=1.0, tax_rate_real="levy_per_txbl_val",
+    assess_ratio_pers=1.0, tax_rate_pers="levy_per_txbl_val",
+)
+
+# County IDs are 1..254 in alphabetical order, and Texas FIPS codes are
+# exactly the odd numbers in alphabetical order: FIPS = 48000 + 2*id - 1.
+cnty_prop_tax_rates_tx_2025_df["county_fips"] = (
+    48000 + 2 * cnty_prop_tax_rates_tx_2025_df["county_id"].astype(int) - 1
+).astype(str)
+
+# Attach Census county populations (pop_county), order the columns, and add
+# the population-weighted "Statewide" row.
+cnty_prop_tax_rates_tx_2025_df = add_pop_and_statewide(
+    cnty_prop_tax_rates_tx_2025_df, STATE_FIPS, DATA_YEAR
+)
+cnty_prop_tax_rates_tx_2025_df = order_columns(
+    cnty_prop_tax_rates_tx_2025_df,
+    inputs=[
+        "county_id", "cnty_txbl_val", "cnty_calculated_levy", "schl_txbl_val",
+        "schl_calculated_levy", "city_txbl_val", "city_calculated_levy",
+        "spec_txbl_val", "spec_calculated_levy", "tot_calculated_levy",
+        "levy_per_txbl_val",
+    ],
 )
 
 print(cnty_prop_tax_rates_tx_2025_df.dtypes)
@@ -341,21 +381,24 @@ print(cnty_prop_tax_rates_tx_2025_df.keys())
 print(cnty_prop_tax_rates_tx_2025_df.head(10))
 print(cnty_prop_tax_rates_tx_2025_df.describe())
 
+# Validation checks
+validate_cnty_df(cnty_prop_tax_rates_tx_2025_df, N_COUNTIES)
+
 # Save this DataFrame as a csv file cnty_prop_tax_rates_tx_2025.csv in the
 # data/TX directory
 cnty_prop_tax_rates_tx_2025_df.to_csv(
-    os.path.join(data_dir, "cnty_prop_tax_rates_tx_2025.csv"), index=False
+    os.path.join(data_dir, OUT_FILE), index=False
 )
+print(f"Wrote data/TX/{OUT_FILE}")
 
 # %%
 # Create dynamic data viz of Texas county average effective property tax rates
 
-# County IDs are 1..254 in alphabetical order, and Texas FIPS codes are
-# exactly the odd numbers in alphabetical order: FIPS = 48000 + 2*id - 1.
-rate_by_fips = {
-    f"{48000 + 2 * int(county) - 1}": r for county, r in
-    cnty_prop_tax_rates_tx_2025_df.set_index("county_id")["avg_eff_prop_tax_rate"].items()
-}
+# Map the county rows only (drop the Statewide row).
+tx_cnty_df = cnty_prop_tax_rates_tx_2025_df.iloc[:-1]
+rate_by_fips = dict(
+    zip(tx_cnty_df["county_fips"], tx_cnty_df["avg_eff_prop_tax_rate"])
+)
 
 counties = gpd.read_file(os.path.join(data_dir,  "Texas_Counties.geojson"))
 counties["rate_pct"] = counties["FIPS"].map(rate_by_fips) * 100
@@ -382,7 +425,7 @@ plt.savefig(
 print("Wrote images/TX/tx_county_rates.png")
 
 for county_id, r in sorted(
-    cnty_prop_tax_rates_tx_2025_df.set_index("county_id")[
+    tx_cnty_df.set_index("county_id")[
         "avg_eff_prop_tax_rate"
     ].items(), key=lambda kv: -kv[1]
 )[:5]:

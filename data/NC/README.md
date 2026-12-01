@@ -8,3 +8,25 @@ Some municipalities in the North Carolina tax data showed no municipal property 
 A better approach would be to have weight values for each municipality in calculating the county average tax rate. But we could not find any good weights for each tax area. The ideal weighting data to get more accurate county averages would be total property tax revenue per municipality.
 
 North Carolina offers major sales-and-use tax exemptions for qualifying data centers, but not broad statewide property tax exemptions comparable to those found in states such as Virginia. Qualifying North Carolina data centers can receive exemptions on electricity and certain equipment purchases if investment and employment requirements are met. See the Economic Development Partnership of North Carolina page on “Data Centers Sales & Use Tax Exemptions” https://edpnc.com/incentives/data-centers-sales-use-tax-exemptions.
+
+## Data center rate (20/80 rule) and standard output file
+**Business personal property.** North Carolina taxes business tangible personal property. "All property, real and personal, within the jurisdiction of the State shall be subject to taxation unless it is" excluded or exempted by statute. See N.C. Gen. Stat. "[§ 105-274(a)](https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_105/GS_105-274.html)." All real and personal property "shall be assessed for taxation at its true value," and county and municipal taxes "shall be levied uniformly" on those assessments. See N.C. Gen. Stat. "[§ 105-284(a)](https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_105/GS_105-284.html)." Personal property is valued each year as of January 1. Real property is valued as of the county's most recent general reappraisal. See N.C. Gen. Stat. "[§ 105-285](https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_105/GS_105-285.html)."
+
+**20/80 rule.** For every state, DataCenterAtlas.org treats a representative data center's market value as 20% real property (land, buildings, site improvements) and 80% tangible personal property (servers, networking, cooling, and electrical equipment). The county rate is
+
+$$
+\tau_{avg,eff,i} = 0.2 \times AR_{i,real} \times \tau_{i,real} + 0.8 \times AR_{i,pers} \times \tau_{i,pers}
+$$
+
+North Carolina is **case 1**: both classes are assessed at 100% of true value ($AR_{i,real} = AR_{i,pers} = 1$) and taxed at the same county and municipal rates ($\tau_{i,real} = \tau_{i,pers}$ = the county average statutory combined rate described above, divided by 100). So the 20/80 weights do not change the county rates, which equal the original county averages exactly.
+
+**Standard output file.** The script now also writes [`/data/NC/cnty_prop_tax_rates_nc_2025.csv`](https://github.com/OpenSourceEcon/DataCenterAtlas/blob/main/data/NC/cnty_prop_tax_rates_nc_2025.csv), the standard DataCenterAtlas.org file. It has one row for each of the 100 counties and these columns:
+- `county_name`, `county_fips`, `pop_county`
+- `n_munis_averaged`: the number of rows averaged, i.e., municipalities plus the "county only" row
+- `rate_cnty_avg`
+- the 20/80 class columns: `assess_ratio_*`, `tax_rate_*`, `eff_rate_*`, `real_share`, `pers_share`
+- `avg_eff_prop_tax_rate` and `avg_eff_prop_tax_pct`
+
+The file is labeled 2025 because the DOR's fiscal year 2025-2026 rates are levied on property listed and valued as of January 1, 2025 (tax year 2025), the same convention as the Oklahoma file. `pop_county` is each county's July 1, 2025 resident population from U.S. Census Bureau, "[County Population Totals: 2020-2025](https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/counties/totals/co-est2025-alldata.csv)" (Vintage 2025), saved as [`/data/all/co-est2025-alldata.csv`](https://github.com/OpenSourceEcon/DataCenterAtlas/blob/main/data/all/co-est2025-alldata.csv). The last row, with `county_name` equal to "Statewide" and `county_fips` equal to "37000", gives the population-weighted average of every numeric column across the 100 counties. Its `pop_county` is the state's total population (11,197,968). The population-weighted statewide data center rate is 0.90%, compared with a county median of 0.92%. County rates range from 0.40% (Carteret) to 1.51% (Scotland).
+
+The original file [`/data/NC/avg_proptax_rate_by_cnty_nc_2025_2026.csv`](https://github.com/OpenSourceEcon/DataCenterAtlas/blob/main/data/NC/avg_proptax_rate_by_cnty_nc_2025_2026.csv) (`cnty_name`, `rate_cnty_avg`) is kept unchanged. Note that the DOR rates exclude special district rates (DOR workbook, "Notes" sheet, Note 1), so they somewhat understate the total rate in counties with fire, rescue, or other special district levies.

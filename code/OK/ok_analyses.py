@@ -7,26 +7,39 @@ Calculates average effective property tax rates by county for 2024 (the
 https://oklahoma.gov/content/dam/ok/en/tax/documents/resources/publications/ad-valorem/2024StatBook.pdf,
 accessed Nov. 30, 2026. This is the most recent edition the OTC has published.
 
-Method: Tier B. Sum of estimated tax dollars on gross commercial real and
-commercial personal property divided by the fair cash (market) value of that
-property, by county. See data/OK/README.md.
+Method: Tier B. The average effective tax rate on a representative data center
+in county i is a value-weighted average of the effective rates on its real
+property (j=1, land and buildings, 20% of market value) and its tangible
+personal property (j=2, servers and equipment, 80% of market value):
 
-The four input CSV files in data/OK/ were extracted from 2024StatBook.pdf
-(pdftotext -layout plus a regex parser) and checked against the TOTALS rows
-printed in the PDF:
+    avg_eff_prop_tax_rate_i = 0.2 * AR_{i,1} * tau_{i,1}
+                              + 0.8 * AR_{i,2} * tau_{i,2}
+
+AR_{i,j} is the county's fractional assessment ratio for property class j and
+tau_{i,j} is the tax rate per dollar of assessed value. In Oklahoma every
+taxing jurisdiction's millage applies to all assessed value, real and personal,
+so tau_{i,1} = tau_{i,2} = the OTC 2024 county effective millage rate.
+See data/OK/README.md.
+
+The input CSV files in data/OK/ were extracted from 2024StatBook.pdf
+(pdftotext -layout plus a regex parser) and checked against the PDF:
 - 2024StatBook_cnty_eff_millage_rate.csv: "2024 County Effective Millage Rate"
+- 2024StatBook_cnty_fract_assess_pct.csv: "2024 Real Property" and "2024
+  Personal Property" "Fractional Assessment Percentages Applied"
 - 2024StatBook_gross_comm_real_prop.csv: "2024 Locally Valued Property",
   Commercial Real Estate / Commercial Improvements / Gross Commercial
-  Properties
+  Properties (cross-check and comparison rate only)
 - 2024StatBook_gross_comm_pers_prop.csv: "2024 Gross Personal Property",
-  Gross Commercial Personal Property columns
+  Gross Commercial Personal Property columns (cross-check and comparison
+  rate only)
 - 2024StatBook_net_locally_valued_prop.csv: "2024 Locally Valued Property",
-  Net Personal and Net Real Property Subject to Tax (used only for an
-  all-property comparison rate)
+  Net Personal and Net Real Property Subject to Tax (county names, county
+  numbers, and an all-property comparison rate only)
 """
 # %%
 # Import packages
 import os
+import sys
 from pathlib import Path
 import numpy as np
 import pandas as pd
@@ -35,13 +48,20 @@ import pandas as pd
 # Set up some directory paths
 proj_dir = Path(__file__).resolve().parent.parent.parent
 data_dir = os.path.join(proj_dir, "data", "OK")
+sys.path.insert(0, os.path.join(proj_dir, "code", "all"))
+from cnty_tools import (  # noqa: E402
+    add_20_80_rates, add_pop_and_statewide, order_columns, validate_cnty_df
+)
 
 DATA_YEAR = 2024
+STATE_FIPS = 40
 N_COUNTIES = 77  # Oklahoma has 77 counties
 OUT_FILE = f"cnty_prop_tax_rates_ok_{DATA_YEAR}.csv"
+# The 20/80 real/personal data center shares (REAL_SHARE, PERS_SHARE) are
+# defined once in code/all/cnty_tools.py.
 
 # %%
-# Read the extracted StatBook tables. Each county table has exactly 77 rows,
+# Read the extracted StatBook tables. The county tables have exactly 77 rows,
 # one per county, keyed by the OTC county number (co_num 01-77). The OTC
 # numbers counties alphabetically with "Mc" names sorted before "Ma" names,
 # which is the same order as the Census county FIPS codes. So
@@ -51,6 +71,15 @@ emr_df = pd.read_csv(
     header=0,
     names=["county_name", "eff_millage_rate"],
     dtype={"county_name": str, "eff_millage_rate": np.float64},
+)
+fap_df = pd.read_csv(
+    os.path.join(data_dir, "2024StatBook_cnty_fract_assess_pct.csv"),
+    header=0,
+    names=["county_name", "fract_assess_pct_real", "fract_assess_pct_pers"],
+    dtype={
+        "county_name": str, "fract_assess_pct_real": np.float64,
+        "fract_assess_pct_pers": np.float64,
+    },
 )
 real_df = pd.read_csv(
     os.path.join(data_dir, "2024StatBook_gross_comm_real_prop.csv"),
@@ -74,8 +103,8 @@ pers_df = pd.read_csv(
         "comm_pers_av": np.float64, "comm_pers_est_tax": np.float64
     },
 )
-# The net locally valued table has county names in title case, which we use
-# as the county name source.
+# The net locally valued table has county numbers and county names in title
+# case, which we use as the county name source.
 net_df = pd.read_csv(
     os.path.join(data_dir, "2024StatBook_net_locally_valued_prop.csv"),
     header=0,
@@ -88,19 +117,27 @@ net_df = pd.read_csv(
 )
 for df in [real_df, pers_df, net_df]:
     assert len(df) == N_COUNTIES and df["co_num"].is_unique
-assert len(emr_df) == N_COUNTIES and emr_df["county_name"].is_unique
+for df in [emr_df, fap_df]:
+    assert len(df) == N_COUNTIES and df["county_name"].is_unique
 
 print("DETAILS FOR emr_df")
 print(emr_df.dtypes)
 print(emr_df.describe())
+print("DETAILS FOR fap_df")
+print(fap_df.dtypes)
+print(fap_df.describe())
 
 # %%
 # Merge the tables on the OTC county number, then attach the county effective
-# millage rate by county name (the EMR table has no county number).
+# millage rate and assessment percentages by county name (those tables have
+# no county number).
 cnty_df = net_df.merge(real_df, on="co_num", how="inner", validate="1:1")
 cnty_df = cnty_df.merge(pers_df, on="co_num", how="inner", validate="1:1")
 cnty_df = cnty_df.merge(
     emr_df, on="county_name", how="inner", validate="1:1"
+)
+cnty_df = cnty_df.merge(
+    fap_df, on="county_name", how="inner", validate="1:1"
 )
 assert len(cnty_df) == N_COUNTIES, "County merge dropped rows"
 assert not cnty_df.isna().any().any(), "NaNs after merge"
@@ -120,99 +157,68 @@ print(cnty_df.tail(10))
 print(cnty_df.describe())
 
 # %%
-# Compute the average effective property tax rate on commercial property.
-# The OTC estimates tax dollars as assessed value times the county effective
-# millage rate, so
-#   comm_est_tax / comm_fcv = eff_millage_rate * (comm_av / comm_fcv)
-# which is the county effective millage rate times the commercial
-# fractional assessment ratio, weighted by real vs. personal property value.
-cnty_df["comm_real_assess_ratio"] = (
-    cnty_df["comm_real_av"] / cnty_df["comm_real_fcv"]
+# Compute the average effective property tax rate on a representative data
+# center with the 20/80 rule (code/all/cnty_tools.py):
+#   avg_eff_prop_tax_rate_i = REAL_SHARE * AR_{i,1} * tau_{i,1}
+#                             + PERS_SHARE * AR_{i,2} * tau_{i,2}
+# The same county effective millage rate applies to real and personal
+# assessed value, so tau_{i,1} = tau_{i,2} = eff_millage_rate.
+cnty_df["fract_assess_ratio_real"] = cnty_df["fract_assess_pct_real"] / 100
+cnty_df["fract_assess_ratio_pers"] = cnty_df["fract_assess_pct_pers"] / 100
+cnty_df = add_20_80_rates(
+    cnty_df,
+    assess_ratio_real="fract_assess_ratio_real",
+    tax_rate_real="eff_millage_rate",
+    assess_ratio_pers="fract_assess_ratio_pers",
+    tax_rate_pers="eff_millage_rate",
 )
-cnty_df["comm_pers_assess_ratio"] = (
-    cnty_df["comm_pers_av"] / cnty_df["comm_pers_fcv"]
-)
-cnty_df["comm_fcv"] = cnty_df["comm_real_fcv"] + cnty_df["comm_pers_fcv"]
-cnty_df["comm_av"] = cnty_df["comm_real_av"] + cnty_df["comm_pers_av"]
-cnty_df["comm_est_tax"] = (
-    cnty_df["comm_real_est_tax"] + cnty_df["comm_pers_est_tax"]
-)
-cnty_df["avg_eff_prop_tax_rate"] = (
-    cnty_df["comm_est_tax"] / cnty_df["comm_fcv"]
-)
-cnty_df["avg_eff_prop_tax_pct"] = cnty_df["avg_eff_prop_tax_rate"] * 100
 
-# Comparison only: effective rate on all net (after exemptions) locally
-# valued real and personal property, all classes. Not used by the web tool.
+# Cross-check: the published assessment percentages should equal commercial
+# assessed value / commercial fair cash value in each county, and commercial
+# estimated tax / commercial assessed value should equal the county effective
+# millage rate (the OTC computes estimated tax as AV * EMR).
+implied_ar_real = cnty_df["comm_real_av"] / cnty_df["comm_real_fcv"]
+implied_ar_pers = cnty_df["comm_pers_av"] / cnty_df["comm_pers_fcv"]
+assert np.allclose(implied_ar_real, cnty_df["assess_ratio_real"], atol=1e-3)
+assert np.allclose(implied_ar_pers, cnty_df["assess_ratio_pers"], atol=1e-3)
+implied_emr = (
+    (cnty_df["comm_real_est_tax"] + cnty_df["comm_pers_est_tax"]) /
+    (cnty_df["comm_real_av"] + cnty_df["comm_pers_av"])
+)
+assert np.allclose(implied_emr, cnty_df["eff_millage_rate"], rtol=1e-4), (
+    "Commercial tax / assessed value does not match the county EMR"
+)
+
+# Comparison only (not used by the web tool):
+# comm_wgt_eff_rate weights real and personal property by each county's
+# existing commercial property base instead of the 20/80 data center mix.
+cnty_df["comm_wgt_eff_rate"] = (
+    (cnty_df["comm_real_est_tax"] + cnty_df["comm_pers_est_tax"]) /
+    (cnty_df["comm_real_fcv"] + cnty_df["comm_pers_fcv"])
+)
+# all_net_eff_rate is the effective rate on all net (after exemptions)
+# locally valued real and personal property of every class.
 cnty_df["all_net_eff_rate"] = (
     (cnty_df["net_real_est_tax"] + cnty_df["net_pers_est_tax"]) /
     (cnty_df["net_real_fcv"] + cnty_df["net_pers_fcv"])
 )
 
-# Consistency check: implied commercial millage (tax / assessed value) should
-# equal the published county effective millage rate up to rounding.
-implied_emr = cnty_df["comm_est_tax"] / cnty_df["comm_av"]
-assert np.allclose(implied_emr, cnty_df["eff_millage_rate"], rtol=1e-4), (
-    "Commercial tax / assessed value does not match the county EMR"
+# %%
+# Attach Census county populations (pop_county), put the columns in the
+# standard order, and append the population-weighted "Statewide" row.
+cnty_df = add_pop_and_statewide(cnty_df, STATE_FIPS, DATA_YEAR)
+cnty_df = order_columns(
+    cnty_df, inputs=["eff_millage_rate", "comm_wgt_eff_rate",
+                     "all_net_eff_rate"]
 )
-
-# Standard column order: county_name, county_fips, intermediate inputs,
-# avg_eff_prop_tax_rate, avg_eff_prop_tax_pct
-cnty_df = cnty_df[
-    [
-        "county_name", "county_fips", "eff_millage_rate",
-        "comm_real_fcv", "comm_real_av", "comm_real_est_tax",
-        "comm_real_assess_ratio",
-        "comm_pers_fcv", "comm_pers_av", "comm_pers_est_tax",
-        "comm_pers_assess_ratio",
-        "comm_fcv", "comm_av", "comm_est_tax", "all_net_eff_rate",
-        "avg_eff_prop_tax_rate", "avg_eff_prop_tax_pct",
-    ]
-]
-cnty_df = cnty_df.sort_values("county_name").reset_index(drop=True)
-# Dollar values are whole dollars in the source; store them as integers.
-dollar_cols = [
-    "comm_real_fcv", "comm_real_av", "comm_real_est_tax", "comm_pers_fcv",
-    "comm_pers_av", "comm_pers_est_tax", "comm_fcv", "comm_av",
-    "comm_est_tax",
-]
-cnty_df[dollar_cols] = cnty_df[dollar_cols].round().astype(np.int64)
 
 # %%
-# Validation checks
-assert len(cnty_df) == N_COUNTIES, (
-    f"Expected {N_COUNTIES} counties, got {len(cnty_df)}"
-)
-assert not cnty_df["county_name"].duplicated().any(), "Duplicate counties"
+# Validation checks (county rows only, plus the Statewide row)
+validate_cnty_df(cnty_df, N_COUNTIES)
 assert not cnty_df["county_fips"].duplicated().any(), "Duplicate FIPS"
-assert cnty_df["avg_eff_prop_tax_rate"].notna().all(), "Missing rates"
-assert (cnty_df["avg_eff_prop_tax_rate"] > 0).all(), "Non-positive rates"
-out_of_range = cnty_df[
-    (cnty_df["avg_eff_prop_tax_rate"] < 0.002) |
-    (cnty_df["avg_eff_prop_tax_rate"] > 0.035)
-]
-if len(out_of_range) > 0:
-    print("WARNING: counties outside the 0.2%-3.5% plausibility range:")
-    print(out_of_range)
-
-show_cols = [
-    "county_name", "eff_millage_rate", "comm_real_assess_ratio",
-    "comm_pers_assess_ratio", "all_net_eff_rate", "avg_eff_prop_tax_pct"
-]
-print("DETAILS FOR cnty_df")
-print(cnty_df.dtypes)
-print(cnty_df.describe())
-print("Highest 5 counties:")
-print(cnty_df.nlargest(5, "avg_eff_prop_tax_rate")[show_cols])
-print("Lowest 5 counties:")
-print(cnty_df.nsmallest(5, "avg_eff_prop_tax_rate")[show_cols])
 print(
-    "Statewide commercial rate (sum tax / sum FCV): "
-    f"{cnty_df['comm_est_tax'].sum() / cnty_df['comm_fcv'].sum():.4%}"
-)
-print(
-    "Median county commercial rate: "
-    f"{cnty_df['avg_eff_prop_tax_rate'].median():.4%}"
+    "Median county data center rate: "
+    f"{cnty_df['avg_eff_prop_tax_rate'].iloc[:-1].median():.4%}"
 )
 
 # %%
