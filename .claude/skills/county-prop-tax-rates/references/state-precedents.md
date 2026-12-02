@@ -2,7 +2,7 @@
 
 How each state already in the repo was handled. Each state's `data/XX/README.md` and `code/XX/*.py` are the authoritative versions; this is a quick index for choosing a template. Status as of Dec. 2026. Re-check with `ls data/*/cnty_prop_tax_rates_*.csv`.
 
-**Dec. 2026 redo.** AZ, CO, LA, MT, NM, and OH were added the same month, then AK, AL, AR, HI, MS, SC, and VA (bottom rows). Every finished state was redone under the 20/80 rule (see SKILL.md). Each now has the standard columns, `county_fips`, `pop_county`, and a population-weighted Statewide row, all built with `code/all/cnty_tools.py`. OK is the reference implementation. The cross-state statistics live in `data/all/cnty_prop_tax_rate_stats.csv`.
+**Dec. 2026 redo.** AZ, CO, LA, MT, NM, and OH were added the same month, then AK, AL, AR, HI, MS, SC, and VA, then (Dec. 2) WY, SD, ND, MN, WI, IL, IN, MI, PA, VT, and NH (bottom rows). Every finished state was redone under the 20/80 rule (see SKILL.md). Each now has the standard columns, `county_fips`, `pop_county`, and a population-weighted Statewide row, all built with `code/all/cnty_tools.py`. OK is the reference implementation. The cross-state statistics live in `data/all/cnty_prop_tax_rate_stats.csv`.
 
 | State | Year | 20/80 case | Effect of the redo on county rates | Column renames | Pop-weighted statewide | Cross-state flags |
 |---|---|---|---|---|---|---|
@@ -13,25 +13,36 @@ How each state already in the repo was handled. Each state's `data/XX/README.md`
 | ME | 2024 | 1 (LD 713, P.L. 2025 ch. 768, removes data centers starting operations on or after Aug. 1, 2026 from BETE) | new standard file | — | 1.10% | none |
 | NC | 2025 | 1 | Dec. 2026: special district rates added (fire/rescue to the unincorporated row, school districts to the towns they serve) and 120 double-counted cross-county rows removed; median +0.01 pt, a few counties −0.08 to −0.135 or +0.04 to +0.11 | old `avg_proptax_rate_by_cnty_nc_2025_2026.csv` kept unchanged (original method) | 0.89% (was 0.90%) | none |
 | NV | 2027 | 1 (35% of taxable value for both) | **about 2× higher**: switched from third-party rates to the official Redbook (Dec. 2026; see the NV entry) | new file `cnty_prop_tax_rates_nv_2027.csv`; old 2025 file deleted | 1.09% (was 0.51%) | none (median z 0.33; was −1.08) |
-| NY | 2025 | **3** (RPTL § 300: no tax on personal property) | **every rate × 0.2**, and (Dec. 2026) the source was fixed from county-government-only to all local levies: upstate real property rates rose 3–11× | `cnty_name` → `county_name`; old county-only rate kept as `cnty_only_full_val_tax_rate` | 0.48% (was 0.26%) | none in the 26-state run (low case 3 counties were below the fence before SC and VA widened it) |
+| NY | 2025 | **3** (RPTL § 300: no tax on personal property) | **every rate × 0.2**, and (Dec. 2026) the source was fixed from county-government-only to all local levies: upstate real property rates rose 3–11× | `cnty_name` → `county_name`; old county-only rate kept as `cnty_only_full_val_tax_rate` | 0.48% (was 0.26%) | none in the 37-state run (z = −0.70) |
 | OK | 2024 | 2 (real 11–13.5%, personal 10–15%) | none (built under the rule) | — | 1.27% | none |
 | OR | 2025 | 1 | none (trailing spaces in four county names fixed) | `_2025` suffixes dropped | 0.90% | none |
-| TX | 2025 | 1 (BPP at 100% of market value) | none | `avg_eff_prop_tax_rate_pct` → `avg_eff_prop_tax_pct`; levy ratio kept as `levy_per_txbl_val` | 1.90% | Throckmorton 3.64% (above 3.5%); no state flag in the 26-state run (z = 0.60) |
+| TX | 2025 | 1 (BPP at 100% of market value) | none | `avg_eff_prop_tax_rate_pct` → `avg_eff_prop_tax_pct`; levy ratio kept as `levy_per_txbl_val` | 1.90% | Throckmorton 3.64% (above 3.5%); no state flag in the 37-state run (z = 0.79) |
 | UT | 2025 | 1 (≤$25k PP exemption only) | none (new standard file; script no longer rewrites its input) | old `avg_proptax_rate_by_cnty_ut_2025.csv` kept for `presentations/UT` | 0.98% | none |
 | WA | 2025 | 1 | none | `_2025` suffixes dropped; Table 27 rate kept as `eff_rate_tab27_pct` | 0.83% | none |
 | AZ | 2025 | 2 (class 1 at 16% for both; buildings on capped LPV) | new | — | 1.59% | none |
-| CO | 2025 | 1 (nonresidential 27% for both) | new | — | 2.42% | none in the 26-state run (z = 0.91; was flagged at z = 2.28 before SC and VA were added) |
+| CO | 2025 | 1 (nonresidential 27% for both) | new | — | 2.42% | none in the 37-state run (z = 1.10; was flagged at z = 2.28 before SC and VA were added) |
 | LA | 2024 | 2 (real 14.5% = 10% land at 10% + 90% improvements at 15%; personal 15%) | new | — | 1.69% | none |
-| MT | 2024 | 1 under class 17 (0.9% for all data center property; user decision Dec. 2026); standard classes would be case 2 | new | — | 0.53% | none in the 26-state run (Madison, Carter were just below the fence before) |
+| MT | 2024 | 1 under class 17 (0.9% for all data center property; user decision Dec. 2026); standard classes would be case 2 | new | — | 0.53% | none in the 37-state run (z = −0.70) |
 | NM | 2026 | 1 (1/3 for both, nonresidential rates) | new | — | 1.13% | none |
-| OH | 2024 | **3** (general business TPP taxed at 0% since TY 2009) | new | — | 0.46% | none in the 26-state run |
+| OH | 2024 | **3** (general business TPP taxed at 0% since TY 2009) | new | — | 0.46% | none in the 37-state run (z = −0.85) |
 | AK | 2025 | 2, with case 3 per municipality (AR_real = municipal A/V ratio; AR_pers = 1 where BPP taxed, 0 where exempt) | new | — | 0.82% | 16 counties: 8 no-tax areas at exactly 0, 3 census areas where only a small city levies, 5 boroughs that exempt BPP |
 | AL | 2024 | 1 (Class II 20% for both) | new | — | 0.91% | none |
 | AR | 2025 | 1 (20% for both) | new | — | 1.02% | none |
-| HI | 2027 | **3** (counties tax real property only) | new | — | 0.23% | Maui, Kauai, Kalawao below 0.2% (real: lowest rates in the nation × case 3); no state flag in the 26-state run (z = −1.31) |
+| HI | 2027 | **3** (counties tax real property only) | new | — | 0.23% | Maui, Kauai, Kalawao below 0.2% (real: lowest rates in the nation × case 3); no state flag in the 37-state run (z = −1.12) |
 | MS | 2021 | 1 (Class II and III at 15%) | new | — | 1.92% | none |
-| SC | 2025 | 2 (real 6%, BPP 10.5%) | new | — | 3.43% | **state flag** (z = 4.2) and 29 counties above 3.5%: Act 388 puts school operating mills on non-homestead property |
-| VA | 2025 | 2 (AR = 1 for both; real rate vs. data center computer equipment TPP rate) | new | — | 2.78% | **state flag** (z = 2.6) and 37 counties above 3.5%, driven by TPP rates |
+| SC | 2025 | 2 (real 6%, BPP 10.5%) | new | — | 3.43% | **state flag** (z = 4.20) and 29 counties above 3.5%: Act 388 puts school operating mills on non-homestead property |
+| VA | 2025 | 2 (AR = 1 for both; real rate vs. data center computer equipment TPP rate) | new | — | 2.78% | **state flag** (z = 2.81) and 37 counties above 3.5%, driven by TPP rates |
+| WY | 2026 | 1 (9.5% for real and BPP; industrial 11.5% does not apply) | new | — | 0.65% | none (z = −0.48) |
+| SD | 2024 | **3** (SDCL 10-4-6.1: personal property exempt) | new | — | 0.30% | Buffalo 0.195% (below 0.2%; no city, tiny county levy) |
+| ND | 2025 | **3** (N.D.C.C. 57-02-08(25)) | new | — | 0.27% | 9 oil/coal counties below 0.2% (coal and oil taxes in lieu allow tiny levies) |
+| MN | 2026 | **3** (Minn. Stat. 272.02 subd. 9, 272.03) | new | — | 0.61% | none (z = −0.57) |
+| WI | 2025 | **3** (2023 Act 12, Wis. Stat. 70.111(28), from TY 2024) | new | — | 0.28% | 9 counties below 0.2% (northern lake/resort counties, Waukesha) |
+| IL | 2024 | **3** (Ill. Const. art. IX § 5(c)) | new | — | 0.80% | none (z = −0.63) |
+| IN | 2026 | 1 (100% of true tax value for both; 3% circuit breaker) | new | — | 2.44% | none (z = 1.44) |
+| MI | 2025 | 2 (50% for both; commercial PP exempt from 12 school operating mills) | new | — | 2.31% | none (z = 1.23) |
+| PA | 2026 | **3** (no TPP tax) | new | — | 0.27% | 9 small counties below 0.2% (real rate ≈ 0.9% × 0.2) |
+| VT | 2026 | 2 (M&E exempt from the education tax; taxed at municipal rates in the 42 towns that haven't voted to exempt it) | new | — | 0.57% | none (z = −0.79) |
+| NH | 2025 | **3** (RSA 72:6: real estate only) | new | — | 0.28% | Carroll 0.15% (below 0.2%; resort towns; inside the case 3 peer fence) |
 
 ## Finished: `cnty_prop_tax_rates_xx_YYYY.csv` exists
 
@@ -44,7 +55,7 @@ How each state already in the repo was handled. Each state's `data/XX/README.md`
 - **Source:** DPT "Annual Report to the Governor and the General Assembly" (2025 = 55th), linked from dpt.colorado.gov/annual-reports to Google Drive. DPT returns 403 to WebFetch; use curl with a browser user-agent.
 - **Method:** τ = non-school revenue ÷ local-government AV + school revenue ÷ school AV, because from 2025 residential AV differs for school levies. Rate = 0.27 × τ (nonresidential ratio, HB24B-1001). The ratio falls to 26%/25% in 2026 and 25% from 2027; recheck each year.
 - **Gotchas:** the DPT average-levy table double-counts Broomfield's levy, so use the revenue table. Dolores's school revenue conflicts across three tables. The published "Total Average County Levy" overstates the nonresidential levy by about 2%.
-- **State flag** (z ≈ 2.3) before SC and VA were added; none in the 26-state run (z = 0.91). The high rate is real: classified state.
+- **State flag** (z ≈ 2.3) before SC and VA were added; none in the 37-state run (z = 1.10). The high rate is real: classified state.
 
 ### LA: Tier B (parish local taxes ÷ taxable value × blended ratio)
 - **Source:** Louisiana Tax Commission Annual Report 2024 (`stax.latax.la.gov/API/v1/UploadDocuments/<id>`). Tables 41, 42, and 47–48 and Part II tax items. Orleans runs a year ahead.
@@ -100,6 +111,61 @@ How each state already in the repo was handled. Each state's `data/XX/README.md`
 - **Source:** Virginia Tax, "Tax Rates for County, City, Town, and Districts, TY 2025" (Tables 1–5), "Assessment/Sales Ratio Study TY 2025", JLARC Report 598 (2024), locality documents for data center equipment rates, Census subcounty populations for towns. `code/VA/va_extract_pdfs.py`.
 - **Method:** τ_real = county/city rate + countywide districts + C&I add-on (§58.1-3221.3: Fairfax and Arlington only; Virginia Tax's $0.013 for Arlington replaced with $0.125) + population-weighted town rates. τ_pers = the separate data center computer equipment rate (§58.1-3506(A)(43); 23 localities hard-coded with sources) else the general business TPP rate. AR = 1 for both. Comparison columns: general TPP rate, sales-ratio-adjusted real, no towns, `avg_eff_rate_ar_pers_0_6`.
 - **Gotchas:** 133 rows (95 counties + 38 cities; Census-style names "Fairfax" and "Alexandria city"). Partial-area districts (Route 28, Dulles Rail) left out. AR_pers = 1 treats Virginia's steep cost-percentage schedules as market value (§58.1-3503), as in TX and FL. **User decision (Dec. 2026): keep AR_pers = 1**; the 0.6 version is a comparison column only.
+
+### WY: Tier B (DOR total taxes levied ÷ total assessed value × 9.5%)
+- **Source:** WY DOR "2026 DoR Annual Report" (Sept. 29, 2026; TY 2026), linked from revenue.wyo.gov/annual-reports to Google Drive. Tables "Grand Total All Taxes Levied" (p. 28), "Comparison of State and Local Assessed Valuation" (p. 19), "Locally Assessed Valuations" (p. 10). `code/WY/wy_extract_pdfs.py`, asserted against the printed totals.
+- **Method:** τ = all taxes levied (county, municipal, special districts, education incl. the 12-mill foundation and 6-mill county school levies, community college) ÷ state + locally assessed value. Rate = 0.095 τ: data centers are "all other property" at 9.5% (W.S. 39-13-103(b)(iii)), not industrial (11.5%, kept as `industrial_eff_rate`).
+- **Gotchas:** DOR's printed "Average Mill Levy" is a simple mean of county figures (kept as `dor_avg_mill_eff_rate`). Mineral value (48% of AV) pulls τ low for in-town sites in Campbell, Converse, Sublette. Draft bill 27LSO-0111 would make data centers industrial (+21%). Only the data center sales tax exemption exists (39-15-105(a)(viii)(S)).
+
+### SD: Tier B ("Other" class taxes ÷ "Other" taxable value × 0.85, case 3)
+- **Source:** SD DOR "Property Tax Statistical Report, FY 2024" (Dec. 17, 2025; taxes payable 2024). County pages give taxable value and taxes by class inside/outside cities; municipal levy tables. `code/SD/sd_extract_pdfs.py`.
+- **Method:** τ = "Other" (commercial, utility, non-owner-occupied residential; pays the school non-ag levy) taxes ÷ "Other" taxable value. AR_real = 0.85 (SDCL 10-13-37). Rate = 0.2 × 0.85 × τ. Check: value-weighted 17.22 mills vs. DOR's 17.20; 1.46% vs. DOR's 1.44% "Other" effective rate.
+- **Gotchas:** county pages don't sum to the state summary. Rates rebuilt from published levies; where page and levy rates differ by >15% (Hamlin, Hand, Jerauld, McPherson, Tripp, Union) the levy rate is used. Inside-city "Other" pays ~18.4 mills vs. ~15.2 outside (both kept). The school non-ag cap falls for taxes payable 2027. SDCL 10-6-137 discretionary formulas are county-adopted: out.
+
+### ND: Tier B (commercial taxes levied ÷ commercial taxable value × 5%, case 3)
+- **Source:** ND Office of State Tax Commissioner, "2025 Property Tax Statistical Report" (June 2026; taxes levied 2025, payable 2026) and its companion Excel file (no PDF extraction needed).
+- **Method:** mills = (rural + city commercial taxes levied, Table 5, + TIF taxes allocated by city commercial share) ÷ commercial taxable value (Table 1). AR_real = 50% × 10% = 0.05 (N.D.C.C. 57-02-01, 57-02-27). Rate = 0.2 × 0.05 × mills/1000. "Taxes levied" are before the primary residence/homestead credits.
+- **Gotchas:** 86% of commercial tax is city tax, so rural sites pay less than the county average. Oil and coal counties (Billings, Dunn, McKenzie, Mountrail) levy few mills because production taxes stand in. 40-57.1 new-business exemptions and Renaissance zones are local: out.
+
+### MN: Tier A adjusted (DOR C/I effective rate converted to the marginal 2% class rate, case 3)
+- **Source:** MN DOR "Property Tax History Data" "Download All Data" workbook (taxes payable 2026), plus "State General Property Tax History" (state C/I levy rate 28.313%). The workbook is 76 MB and **gitignored**; `code/MN/mn_extract_xlsx.py` saves the 87 county rows as `data-portal-excel_county_2026.csv` (asserted against state totals), which the analysis reads.
+- **Method:** DOR's commercial/industrial effective rate (net tax ÷ EMV; all levies, fiscal disparities, TIF, referendum, state levy, credits) is reproduced, then converted to the marginal dollar of a large property: real rate = 0.02 × local rate + 0.02 × state rate + referendum market rate (raises rates 1.04–1.19×). DOR's average-parcel rate kept as `ci_avg_eff_rate`. Rate = 0.2 × real rate.
+- **Gotchas:** the border city credit (273.1398) is automatic for C/I property, so it stays in (Clay is low). The state-levy share of C/I tax capacity is estimated statewide (0.888).
+
+### WI: Tier A (DOR net effective full-value rate, case 3)
+- **Source:** WI DOR "2025 Town, Village and City Taxes" (`tvc25.xlsx`, sheet "Municipal Data", and `tvc25.PDF`), June 2026; taxes levied 2025.
+- **Method:** τ = (total tax − School Levy Tax Credit) ÷ full value incl. TIF, summed over 1,913 districts by county; matches DOR's printed county rates to 5 decimals. Rate = 0.2 × τ (personal property exempt from TY 2024; computers already exempt, 70.11(39)).
+- **Gotchas:** the School Levy Tax Credit is automatic for all taxable real estate by value (79.10(4)), so it passes the incentive test and the net rate is used; gross kept as a comparison. Lottery and first-dollar credits (residential) excluded, as in DOR's rate.
+
+### IL: Tier B (commercial taxes extended ÷ commercial EAV × EAV/market ratio, case 3)
+- **Source:** IDOR "Property Tax Statistics" TY 2024 (Table 11 commercial extensions, Table 15 commercial EAV, Table 8 rates as a check), IDOR Sales Ratio Table 3 (2024 equalization factors and assessment levels; PDF, `code/IL/il_extract_pdfs.py`), Cook County Assessor class codes.
+- **Method:** τ = commercial extensions ÷ commercial EAV (matches Table 8 within 0.005 pts). EAV/FMV = IDOR's equalized level outside Cook (≈ 1/3); Cook = 0.25 × 3.0355 = 0.759. Rate = 0.2 × ratio × τ.
+- **Gotchas:** Cook (1.17%) is about twice downstate because of its 25% commercial level times the multiplier; a 33⅓% Cook alternative and an industrial-class version are comparison columns. IDOR Table 1's 2024 total EAV is misaligned for Macon–McLean: not used. Enterprise zones, §18-165 abatements, Cook 6b/7/8 classes: out.
+
+### IN: Tier B from district rates (3% circuit breaker applied district by district)
+- **Source:** DLGF, taxes payable 2026: Certified Tax Rates by District and by District/Unit (fund), Certified Budget/Levy/CNAV (cross-check), and Gateway "Certification of Net Assessed Values by District" CSVs for 92 counties (`code/IN/in_download_cnav.py`).
+- **Method:** per district, rate = min(non-referendum rate, 3%) + referendum rate (referendum levies are outside the cap). Real class weighted by 3%-class real value, personal by business personal property value (both incl. TIF). AR = 1 for both (true tax value; the 30% floor is gone for equipment placed in service after 2025). Case 1 in law; class rates differ only through weights.
+- **Gotchas:** cap binds in 245 districts (Gary 8.10% gross) and lowers the statewide rate from 2.66% to 2.44%. St. Joseph tops 3% from South Bend referendum levies. Local income tax property tax relief credits for nonresidential property not applied (slightly high). IC 6-1.1-12.1 abatements and 6-1.1-10-44 equipment exemptions are local: out.
+
+### MI: Tier B (Treasury CIU levies ÷ CIU taxable value, SET-adjusted, × 50%)
+- **Source:** MI Treasury "2025 Commercial, Industrial and Utility Property Tax Report" (Form 2825, Mar. 2026); the all-class Ad Valorem levy report for comparison. Both PDF; `code/MI/mi_extract_pdfs.py`.
+- **Method:** s = SET ÷ (0.006 × taxable value) is the share paying the SET/school operating mills; τ_full = levy ÷ TV + 24 mills × (1 − s) (industrial PP and Renaissance Zones pay neither). New property enters at TV = SEV = 50% of market. Data center equipment is commercial personal property (211.34c), exempt from 12 of 18 school operating mills (380.1211(4), automatic). Rate = 0.1 τ_full + 0.4 (τ_full − 12 mills).
+- **Gotchas:** industrial-PP version kept as `ipp_avg_eff_rate` (~0.48 pts lower). Presque Isle village levy filled from printed totals. PA 198 IFT, PA 328, Renaissance Zones, brownfield TIF: out. The 2024 data center sales tax law has no property break.
+
+### PA: Tier B (segment millage × STEB CLR, case 3)
+- **Source:** STEB 2025 Market Value Report (2,627 school district × municipality segments, assessed values as weights), STEB 2025 common level ratios (PDF), DCED Municipal Statistics county and municipal millage (.xls, read with a stdlib reader in `code/PA/pa_extract_xls.py` because `xlrd` isn't installed), PDE school millage FY 2025-26, PDE AFR revenues FY 2024-25 (check). Labeled 2026 (FY end).
+- **Method:** county τ = assessed-value-weighted mean over segments of county + municipal + school millage; real rate = τ × CLR; rate = 0.2 × real rate. CLR (assessed ÷ sale price) rather than STEB market value, which lags sales (STEB-based version kept, ~1.66× higher).
+- **Gotchas:** Crawford Central SD's published 11.795 mills would raise only 24% of its collections. **User decision (Dec. 2026): keep the lower published millage** (scaling to the median ratio would raise Crawford from 0.219% to 0.270%). DCED unit fixes for Scranton, Wilkes-Barre, Noyes Twp. Pittsburgh and Scranton schools tax on calendar years. LERTA, KOZ, TIF: out.
+
+### VT: Tier B/D hybrid (town rates × C+I assessment ratio, weighted by C+I equalized value)
+- **Source:** VT Department of Taxes PVR "Annual Report Data: 2025" Excel files (tax rates, effective rates, grand lists by category, personal property taxation by town); PVR 2026 Annual Report PDF for checks. Labeled 2026 (FY2026 bills).
+- **Method:** per town, real = (nonhomestead education + municipal + local agreement + coverage-weighted district rates) × C+I listed/equalized ratio; personal = municipal + local agreement + district rate (ratio 1) in the 42 towns that tax M&E, else 0 (education tax excludes M&E, 32 V.S.A. § 5401(10)(D); towns may exempt by vote, § 3849). County = C+I-equalized-value-weighted mean.
+- **Gotchas:** county taxes are inside municipal rates. Town M&E exemption votes cover all business equipment in the town, so they are treated as structural (like AK borough BPP exemptions); stabilization agreements and TIF are out. Weighting by total value gives 0.49% statewide vs. 0.57%. The host town matters more than the county.
+
+### NH: Tier A (DRA full value tax rate, case 3)
+- **Source:** NH DRA "Equalization Survey Including Utilities" (2025, PDF) from the DRA's 2025 Equalization Reports page, plus "2025 Municipal Tax Rates" (PDF, Internet Archive capture) for the rate components. **revenue.nh.gov returns 403 to all scripted requests**, so the user downloaded the survey by hand. `code/NH/nh_extract_pdfs.py` parses both PDFs.
+- **Method:** county τ = equalized-value-weighted mean of town full value rates (all municipal, county, state education, local school taxes ÷ equalized value incl. utilities). Rate = 0.2 × τ.
+- **Gotchas:** the survey PDF has **no Belknap County section**; the 11 places no county section lists are assigned to Belknap (asserted against the town list and Belknap's printed total). Survey names drop apostrophes ("Beans Grant") and abbreviate "Thom. & Mes. Purchase". Six unincorporated Coos places with zero rates are left out. Village districts are left out (no values or boundaries). The "Tables by County" workbook has no equalized values: not needed. The first build used the 2024 Excel survey (statewide 0.278% vs. 0.277% for 2025); the 2024 files were deleted.
 
 ### CA: Tier A (published average tax rate)
 - **Source:** CA Board of Equalization, "Property Tax Allocations (Table 14, 15)", `PropTaxGenPropTaxLevies.csv`.

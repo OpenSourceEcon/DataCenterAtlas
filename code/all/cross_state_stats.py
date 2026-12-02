@@ -25,6 +25,16 @@ new state can't hide its own outliers):
   other states to compare with.
 - State: median county rate more than 2 standard deviations from the mean of
   the other states' median county rates.
+
+Case 3 peer check (user decision, Dec. 2026): a case 3 state (business
+personal property untaxed statewide, so every county's eff_rate_pers is 0 and
+the rate is 0.2 x the real property rate) sits low against the full set by
+construction. Every county or state in a case 3 state that the full
+comparison flags is therefore also compared with the OTHER case 3 states only
+(same log fence and z rules). The result is in the `case3_peer_check` column
+of the outliers file and `median_z_vs_case3_states` in the stats file. The
+full-comparison flag itself is unchanged. Case 3 states are detected from the
+data, not listed by hand.
 """
 import argparse
 import glob
@@ -60,7 +70,7 @@ def latest_files():
 
 
 def load_all():
-    cnty, sw = [], {}
+    cnty, sw, case3 = [], {}, set()
     for st, (f, yr) in latest_files().items():
         df = pd.read_csv(f, dtype={"county_fips": str})
         if RATE not in df.columns or "pop_county" not in df.columns or (
@@ -70,10 +80,27 @@ def load_all():
                   "standard output contract yet")
             continue
         sw[st] = (yr, df.iloc[-1])
+        if "eff_rate_pers" in df.columns and (
+                df.iloc[:-1]["eff_rate_pers"] == 0).all():
+            case3.add(st)
         c = df.iloc[:-1][["county_name", "pop_county", RATE]].copy()
         c["state"], c["year"] = st, yr
         cnty.append(c)
-    return pd.concat(cnty, ignore_index=True), sw
+    return pd.concat(cnty, ignore_index=True), sw, case3
+
+
+def log_fence(rates):
+    """[lo, hi] from the 2xIQR fence on log rates, ignoring zero rates."""
+    lr = np.log(rates[rates > 0])
+    q1, q3 = lr.quantile([0.25, 0.75])
+    return (float(np.exp(q1 - IQR_K * (q3 - q1))),
+            float(np.exp(q3 + IQR_K * (q3 - q1))))
+
+
+def median_z(medians, st):
+    om = medians.drop(st)
+    return ((medians[st] - om.mean()) / om.std()
+            if len(om) > 1 and om.std() > 0 else np.nan)
 
 
 def describe(c, label, year=None, pop_wtd=None):
@@ -90,7 +117,7 @@ def describe(c, label, year=None, pop_wtd=None):
 
 
 def main(focus=None):
-    cnty, sw = load_all()
+    cnty, sw, case3 = load_all()
     states = sorted(cnty["state"].unique())
     rows, flags = [], []
     medians = cnty.groupby("state")[RATE].median()
@@ -99,11 +126,11 @@ def main(focus=None):
         n_other = cnty.loc[cnty["state"] != st, "state"].nunique()
         # Zero rates (areas with no property tax, e.g., parts of Alaska) are
         # left out of the log fence; the plausibility range still flags them.
-        o = cnty.loc[cnty["state"] != st, RATE]
-        others = np.log(o[o > 0])
-        q1, q3 = others.quantile([0.25, 0.75])
-        lo = float(np.exp(q1 - IQR_K * (q3 - q1)))
-        hi = float(np.exp(q3 + IQR_K * (q3 - q1)))
+        lo, hi = log_fence(cnty.loc[cnty["state"] != st, RATE])
+        is_c3 = st in case3
+        peers = sorted(case3 - {st})
+        if is_c3:
+            plo, phi = log_fence(cnty.loc[cnty["state"].isin(peers), RATE])
         for _, r in c.iterrows():
             why = []
             if n_other >= MIN_OTHER_STATES and (r[RATE] < lo or r[RATE] > hi):
@@ -112,14 +139,22 @@ def main(focus=None):
             if r[RATE] < PLAUS[0] or r[RATE] > PLAUS[1]:
                 why.append("outside 0.2%-3.5% plausibility range")
             if why:
+                peer = ""
+                if is_c3 and len(peers) >= MIN_OTHER_STATES:
+                    side = ("inside" if plo <= r[RATE] <= phi else "OUTSIDE")
+                    peer = (f"{side} the other {len(peers)} case 3 states' "
+                            f"{IQR_K:g}xIQR log fence [{plo:.4%}, {phi:.4%}]")
                 flags.append({"state": st, "county_name": r["county_name"],
-                              RATE: r[RATE], "reason": "; ".join(why)})
-        om = medians.drop(st)
-        z = ((medians[st] - om.mean()) / om.std()
-             if len(om) > 1 and om.std() > 0 else np.nan)
+                              RATE: r[RATE], "reason": "; ".join(why),
+                              "case3_peer_check": peer})
+        z = median_z(medians, st)
         d = describe(c, st, sw[st][0], float(sw[st][1][RATE]))
+        d["case3"] = is_c3
         d["median_z_vs_other_states"] = z
         d["state_flag"] = bool(abs(z) > STATE_Z) if not np.isnan(z) else False
+        d["median_z_vs_case3_states"] = (
+            median_z(medians[sorted(case3)], st)
+            if is_c3 and d["state_flag"] and len(peers) > 1 else np.nan)
         d["n_flagged_counties"] = sum(f["state"] == st for f in flags)
         rows.append(d)
     tot = describe(cnty, "All finished states")
@@ -127,7 +162,7 @@ def main(focus=None):
     rows.append(tot)
     stats = pd.DataFrame(rows)
     flags = pd.DataFrame(flags, columns=["state", "county_name", RATE,
-                                         "reason"])
+                                         "reason", "case3_peer_check"])
     stats.to_csv(OUT_STATS, index=False)
     flags.to_csv(OUT_FLAGS, index=False)
 
@@ -142,7 +177,14 @@ def main(focus=None):
                 "state_flag", "n_flagged_counties"]].to_string(index=False))
     sel = flags if focus is None else flags[flags["state"] == focus]
     print(f"\nFlagged counties ({len(sel)}):")
-    print(sel.to_string(index=False) if len(sel) else "  none")
+    print(sel.drop(columns="case3_peer_check").to_string(index=False)
+          if len(sel) else "  none")
+    c3 = sel[sel["case3_peer_check"] != ""]
+    if len(c3):
+        print(f"\nCase 3 peer check for flagged case 3 counties "
+              f"(case 3 states: {', '.join(sorted(case3))}):")
+        print(c3[["state", "county_name", RATE, "case3_peer_check"]]
+              .to_string(index=False))
     if focus is not None:
         st = stats[stats["state"] == focus]
         if st.empty:
