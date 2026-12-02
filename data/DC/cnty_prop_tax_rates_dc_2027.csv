@@ -1,0 +1,3 @@
+county_name,county_fips,pop_county,class2_rate_le_5m,class2_rate_5m_10m,class2_rate_gt_10m,pers_prop_rate,pers_prop_exclusion,avg_eff_rate_rep_100m,avg_eff_rate_rep_25m,avg_eff_rate_class2_low,assess_ratio_real,tax_rate_real,eff_rate_real,real_share,assess_ratio_pers,tax_rate_pers,eff_rate_pers,pers_share,avg_eff_prop_tax_rate,avg_eff_prop_tax_pct
+District of Columbia,11001,693645,1.65,1.77,1.89,3.4,225000.0,0.0309035,0.030194,0.030500000000000003,1.0,0.0189,0.0189,0.2,1.0,0.034,0.034,0.8,0.03098,3.098
+Statewide,11000,693645,1.65,1.7699999999999998,1.8900000000000001,3.4,225000.0,0.0309035,0.030194,0.0305,1.0,0.0189,0.0189,0.2,1.0,0.034,0.034,0.8,0.03098,3.098

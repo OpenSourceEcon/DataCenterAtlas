@@ -1,0 +1,206 @@
+county,jurisdiction,kind,pop_july2024,cnty_rate,muni_rate,cnty_special_rate,total_rate
+Allegany,Allegany,county,67097,0.975,0.0,0.0,0.975
+Allegany,Non-Incorporated,uninc,37709,0.975,0.0,0.0,0.975
+Allegany,Barton,muni,457,0.9092,0.24,0.0,1.1492
+Allegany,Cumberland,muni,18643,0.8045,1.0595,0.0,1.864
+Allegany,Frostburg,muni,6972,0.8528,0.7,0.0,1.5528
+Allegany,Lonaconing,muni,987,0.8671,0.271,0.0,1.1381
+Allegany,Luke,muni,84,0.8647,0.6,0.0,1.4647
+Allegany,Midland,muni,476,0.9092,0.28,0.0,1.1892
+Allegany,Westernport,muni,1769,0.9092,0.6,0.0,1.5092
+Anne Arundel,Anne Arundel,county,602350,0.977,0.0,0.0,0.977
+Anne Arundel,Non-Incorporated,uninc,561554,0.977,0.0,0.0,0.977
+Anne Arundel,Annapolis,muni,40689,0.583,0.738,0.0,1.321
+Anne Arundel,Highland Beach,muni,107,0.947,0.3815,0.0,1.3285
+Baltimore city,Baltimore City,county,568271,2.248,0.0,0.0,2.248
+Baltimore,Baltimore,county,852425,1.1,0.0,0.0,1.1
+Calvert,Calvert,county,94913,0.967,0.0,0.0,0.967
+Calvert,Non-Incorporated,uninc,86231,0.967,0.0,0.0,0.967
+Calvert,Chesapeake Beach,muni,6504,0.631,0.2977,0.0,0.9287
+Calvert,North Beach,muni,2178,0.631,0.5016,0.0,1.1326
+Caroline,Caroline,county,34248,0.98,0.0,0.0,0.98
+Caroline,Non-Incorporated,uninc,21303,0.98,0.0,0.0,0.98
+Caroline,Denton,muni,5049,0.92,0.66,0.0,1.58
+Caroline,Federalsburg,muni,2871,0.9,0.89,0.0,1.79
+Caroline,Goldsboro,muni,216,0.98,0.46,0.0,1.44
+Caroline,Greensboro,muni,1969,0.92,0.68,0.0,1.6
+Caroline,Henderson,muni,161,0.98,0.48,0.0,1.46
+Caroline,Hillsboro,muni,135,0.98,0.22,0.0,1.2
+Caroline,Marydel,muni,178,0.98,0.3,0.0,1.28
+Caroline,Preston,muni,688,0.97,0.36,0.0,1.33
+Caroline,Ridgely,muni,1646,0.93,0.4656,0.0,1.3956
+Caroline,Templeville,muni,32,0.98,0.36,0.0,1.34
+Carroll,Carroll,county,177108,1.018,0.0,0.0,1.018
+Carroll,Non-Incorporated,uninc,122748,1.018,0.0,0.0,1.018
+Carroll,Hampstead,muni,6288,1.018,0.22,0.0,1.238
+Carroll,Manchester,muni,5440,1.018,0.216,0.0,1.234
+Carroll,Mount Airy,muni,6351,1.018,0.1962,0.0,1.2142
+Carroll,New Windsor,muni,1758,1.018,0.2615,0.0,1.2795
+Carroll,Sykesville,muni,4622,1.018,0.32,0.0,1.338
+Carroll,Taneytown,muni,8293,1.018,0.37,0.0,1.388
+Carroll,Union Bridge,muni,946,1.018,0.35,0.0,1.368
+Carroll,Westminster,muni,20662,1.018,0.56,0.0,1.578
+Cecil,Cecil,county,106305,0.9824,0.0,0.0,0.9824
+Cecil,Non-Incorporated,uninc,75254,0.9824,0.0,0.0,0.9824
+Cecil,Cecilton,muni,688,0.9824,0.3265,0.0,1.3089
+Cecil,Charlestown,muni,1538,0.9824,0.3313,0.0,1.3137
+Cecil,Chesapeake City,muni,745,0.9824,0.53,0.0,1.5124
+Cecil,Elkton,muni,15977,0.9824,0.6356,0.0,1.618
+Cecil,North East,muni,4191,0.9824,0.48,0.0,1.4624
+Cecil,Perryville,muni,4510,0.9824,0.3734,0.0,1.3558
+Cecil,Port Deposit,muni,625,0.9824,0.4835,0.0,1.4659
+Cecil,Rising Sun,muni,2777,0.9824,0.46,0.0,1.4424
+Charles,Charles,county,174478,1.141,0.0,0.064,1.205
+Charles,Non-Incorporated,uninc,158836,1.141,0.0,0.064,1.205
+Charles,Indian Head,muni,4247,1.117,0.34,0.064,1.521
+Charles,La Plata,muni,11374,1.015,0.35,0.064,1.429
+Charles,Port Tobacco,muni,21,1.141,0.04,0.064,1.245
+Dorchester,Dorchester,county,33138,1.03,0.0,0.0,1.03
+Dorchester,Non-Incorporated,uninc,16320,1.03,0.0,0.0,1.03
+Dorchester,Brookview,muni,46,1.03,0.3,0.0,1.33
+Dorchester,Cambridge,muni,13262,0.9567,0.8096,0.0,1.7663
+Dorchester,Church Creek,muni,105,1.03,0.17,0.0,1.2
+Dorchester,East New Market,muni,407,1.03,0.6665,0.0,1.6965
+Dorchester,Eldorado,muni,46,1.03,0.22,0.0,1.25
+Dorchester,Galestown,muni,115,1.03,0.3091,0.0,1.3391
+Dorchester,Hurlock,muni,2093,0.9479,0.6689,0.0,1.6168
+Dorchester,Secretary,muni,469,1.03,0.247,0.0,1.277
+Dorchester,Vienna,muni,275,1.03,0.4338,0.0,1.4638
+Frederick,Frederick,county,299317,1.11,0.0,0.0,1.11
+Frederick,Non-Incorporated,uninc,171382,1.11,0.0,0.0,1.11
+Frederick,Brunswick,muni,9015,1.11,0.41,0.0,1.52
+Frederick,Burkittsville,muni,145,1.11,0.19,0.0,1.3
+Frederick,Emmitsburg,muni,2920,1.11,0.3464,0.0,1.4564
+Frederick,Frederick,muni,89537,1.0079,0.7055,0.0,1.7134
+Frederick,Middletown,muni,5055,1.11,0.232,0.0,1.342
+Frederick,Mount Airy,muni,3563,1.11,0.1962,0.0,1.3062
+Frederick,Myersville,muni,1865,0.9967,0.346,0.0,1.3427
+Frederick,New Market,muni,1609,1.11,0.12,0.0,1.23
+Frederick,Rosemont,muni,269,1.11,0.04,0.0,1.15
+Frederick,Thurmont,muni,6308,1.11,0.278,0.0,1.388
+Frederick,Walkersville,muni,6535,1.11,0.14,0.0,1.25
+Frederick,Woodsboro,muni,1114,1.11,0.18,0.0,1.29
+Garrett,Garrett,county,28393,1.02,0.0,0.0,1.02
+Garrett,Non-Incorporated,uninc,21681,1.02,0.0,0.0,1.02
+Garrett,Accident,muni,332,1.02,0.227,0.0,1.247
+Garrett,Deer Park,muni,300,1.02,0.3,0.0,1.32
+Garrett,Friendsville,muni,427,1.02,0.41,0.0,1.43
+Garrett,Grantsville,muni,951,1.02,0.1804,0.0,1.2004
+Garrett,Kitzmiller,muni,288,1.02,0.3419,0.0,1.3619
+Garrett,Loch Lynn Heights,muni,483,1.02,0.32,0.0,1.34
+Garrett,Mountain Lake Park,muni,2118,0.9633,0.3621,0.0,1.3254
+Garrett,Oakland,muni,1813,1.02,0.472,0.0,1.492
+Harford,Harford,county,265514,0.9779,0.0,0.0,0.9779
+Harford,Non-Incorporated,uninc,221446,0.9779,0.0,0.0,0.9779
+Harford,Aberdeen,muni,18451,0.8413,0.615,0.0,1.4563
+Harford,Bel Air,muni,10395,0.8413,0.54,0.0,1.3813
+Harford,Havre de Grace,muni,15222,0.8413,0.565,0.0,1.4063
+Howard,Howard,county,339668,1.044,0.0,0.206,1.25
+Kent,Kent,county,19557,1.022,0.0,0.0,1.022
+Kent,Non-Incorporated,uninc,11313,1.022,0.0,0.0,1.022
+Kent,Betterton,muni,283,1.022,0.3181,0.0,1.3401
+Kent,Chestertown,muni,5702,1.022,0.4332,0.0,1.4552
+Kent,Galena,muni,538,1.022,0.2087,0.0,1.2307
+Kent,Millington,muni,521,1.022,0.363,0.0,1.385
+Kent,Rock Hall,muni,1200,1.022,0.38,0.0,1.402
+Montgomery,Montgomery,county,1082273,0.7212,0.0,0.318,1.0392
+Montgomery,Non-Incorporated,uninc,904258,0.7212,0.0,0.318,1.0392
+Montgomery,Barnesville,muni,145,0.7212,0.0514,0.2376,1.0102
+Montgomery,Brookeville,muni,168,0.7212,0.15,0.2376,1.1088
+Montgomery,"Chevy Chase, Sec. 3",muni,802,0.7212,0.02,0.318,1.0592
+Montgomery,"Chevy Chase, Sec. 5",muni,684,0.7212,0.0,0.318,1.0392
+Montgomery,Chevy Chase,muni,2927,0.7212,0.0079,0.318,1.0471
+Montgomery,Chevy Chase View,muni,1017,0.7212,0.02,0.318,1.0592
+Montgomery,Chevy Chase Village,muni,2071,0.7212,0.0636,0.318,1.1028
+Montgomery,Gaithersburg,muni,70686,0.7212,0.262,0.2056,1.1888
+Montgomery,Garrett Park,muni,1004,0.7212,0.2045,0.318,1.2437
+Montgomery,Glen Echo,muni,285,0.7212,0.15,0.318,1.1892
+Montgomery,Kensington,muni,2155,0.7212,0.1312,0.318,1.1704
+Montgomery,Laytonsville,muni,586,0.7212,0.09,0.2376,1.0488
+Montgomery,Martin's Additions,muni,950,0.7212,0.002,0.318,1.0412
+Montgomery,North Chevy Chase,muni,691,0.7212,0.045,0.318,1.0842
+Montgomery,Poolesville,muni,5856,0.7212,0.1877,0.2376,1.1465
+Montgomery,Rockville,muni,68417,0.7212,0.292,0.2056,1.2188
+Montgomery,Somerset,muni,1203,0.7212,0.1,0.318,1.1392
+Montgomery,Takoma Park,muni,17856,0.7212,0.5522,0.318,1.5914
+Montgomery,Washington Grove,muni,512,0.7212,0.227,0.2056,1.1538
+Prince George's,Prince George's,county,966629,1.0,0.0,0.374,1.374
+Prince George's,Non-Incorporated,uninc,708937,1.0,0.0,0.374,1.374
+Prince George's,Berwyn Heights,muni,3325,0.874,0.55,0.374,1.798
+Prince George's,Bladensburg,muni,9635,0.881,0.74,0.374,1.995
+Prince George's,Bowie,muni,58421,0.876,0.4,0.32,1.596
+Prince George's,Brentwood,muni,3795,0.926,0.357,0.374,1.657
+Prince George's,Capitol Heights,muni,4038,0.901,0.3565,0.374,1.6315
+Prince George's,Cheverly,muni,6125,0.911,0.5799,0.374,1.8649
+Prince George's,College Park,muni,34667,0.964,0.335,0.374,1.673
+Prince George's,Colmar Manor,muni,1586,0.913,0.7532,0.374,2.0402
+Prince George's,Cottage City,muni,1322,0.927,0.4538,0.374,1.7548
+Prince George's,District Heights,muni,5916,0.916,0.692,0.2146,1.8226
+Prince George's,Eagle Harbor,muni,67,0.999,0.4727,0.374,1.8457
+Prince George's,Edmonston,muni,1609,0.915,0.4239,0.374,1.7129
+Prince George's,Fairmount Heights,muni,1522,0.935,0.43,0.374,1.739
+Prince George's,Forest Heights,muni,2639,0.9,0.4654,0.374,1.7394
+Prince George's,Glenarden,muni,6394,0.889,0.3947,0.374,1.6577
+Prince George's,Greenbelt,muni,24843,0.871,0.8275,0.2146,1.9131
+Prince George's,Hyattsville,muni,21052,0.88,0.63,0.374,1.884
+Prince George's,Landover Hills,muni,1799,0.914,0.52,0.374,1.808
+Prince George's,Laurel,muni,30238,0.862,0.71,0.158,1.73
+Prince George's,Morningside,muni,1235,0.915,0.78,0.374,2.069
+Prince George's,Mt. Rainier,muni,8269,0.879,0.75,0.374,2.003
+Prince George's,New Carrollton,muni,13645,0.883,0.5461,0.374,1.8031
+Prince George's,North Brentwood,muni,587,0.987,0.475,0.374,1.836
+Prince George's,Riverdale Park,muni,7296,0.881,0.689,0.374,1.944
+Prince George's,Seat Pleasant,muni,4518,0.883,0.58,0.374,1.837
+Prince George's,University Park,muni,2431,0.88,0.4763,0.374,1.7303
+Prince George's,Upper Marlboro,muni,718,0.92,0.38,0.374,1.674
+Queen Anne's,Queen Anne's,county,53688,0.83,0.0,0.0,0.83
+Queen Anne's,Non-Incorporated,uninc,46420,0.83,0.0,0.0,0.83
+Queen Anne's,Barclay,muni,181,0.83,0.2,0.0,1.03
+Queen Anne's,Centreville,muni,4771,0.7,0.535,0.0,1.235
+Queen Anne's,Church Hill,muni,831,0.83,0.34,0.0,1.17
+Queen Anne's,Millington,muni,20,0.745,0.363,0.0,1.108
+Queen Anne's,Queen Anne,muni,130,0.83,0.18,0.0,1.01
+Queen Anne's,Queenstown,muni,737,0.83,0.2312,0.0,1.0612
+Queen Anne's,Sudlersville,muni,516,0.83,0.167,0.0,0.997
+Queen Anne's,Templeville,muni,82,0.83,0.36,0.0,1.19
+St. Mary's,St. Mary's,county,116469,0.8478,0.0,0.0,0.8478
+St. Mary's,Non-Incorporated,uninc,111428,0.8478,0.0,0.0,0.8478
+St. Mary's,Leonardtown,muni,5041,0.8478,0.1203,0.0,0.9681
+Somerset,Somerset,county,25241,1.0,0.0,0.0,1.0
+Somerset,Non-Incorporated,uninc,19043,1.0,0.0,0.0,1.0
+Somerset,Crisfield,muni,2531,1.0,0.87,0.0,1.87
+Somerset,Princess Anne,muni,3667,1.0,1.0287,0.0,2.0287
+Talbot,Talbot,county,38244,0.8032,0.0,0.0,0.8032
+Talbot,Non-Incorporated,uninc,17655,0.8032,0.0,0.0,0.8032
+Talbot,Easton,muni,17381,0.6702,0.52,0.0,1.1902
+Talbot,Oxford,muni,601,0.6852,0.32,0.0,1.0052
+Talbot,Queen Anne,muni,62,0.7431,0.18,0.0,0.9231
+Talbot,St. Michaels,muni,1073,0.6762,0.47,0.0,1.1462
+Talbot,Trappe,muni,1472,0.7052,0.33,0.0,1.0352
+Washington,Washington,county,157228,0.928,0.0,0.0,0.928
+Washington,Non-Incorporated,uninc,99580,0.928,0.0,0.0,0.928
+Washington,Boonsboro,muni,3850,0.803,0.3591,0.0,1.1621
+Washington,Clear Spring,muni,375,0.803,0.38,0.0,1.183
+Washington,Funkstown,muni,858,0.803,0.37,0.0,1.173
+Washington,Hagerstown,muni,43909,0.803,1.057,0.0,1.86
+Washington,Hancock,muni,1570,0.803,0.52,0.0,1.323
+Washington,Keedysville,muni,1229,0.803,0.18,0.0,0.983
+Washington,Sharpsburg,muni,561,0.803,0.35,0.0,1.153
+Washington,Smithsburg,muni,3194,0.803,0.31,0.0,1.113
+Washington,Williamsport,muni,2102,0.803,0.4742,0.0,1.2772
+Wicomico,Wicomico,county,106329,0.8099,0.0,0.0,0.8099
+Wicomico,Non-Incorporated,uninc,57148,0.8099,0.0,0.0,0.8099
+Wicomico,Delmar,muni,4748,0.8099,0.69,0.0,1.4999
+Wicomico,Fruitland,muni,5973,0.8099,0.92,0.0,1.7299
+Wicomico,Hebron,muni,1114,0.8099,0.445,0.0,1.2549
+Wicomico,Mardela Springs,muni,354,0.8099,0.23,0.0,1.0399
+Wicomico,Pittsville,muni,1660,0.8099,0.3,0.0,1.1099
+Wicomico,Salisbury,muni,33616,0.8099,1.0332,0.0,1.8431
+Wicomico,Sharptown,muni,711,0.8099,0.6,0.0,1.4099
+Wicomico,Willards,muni,1005,0.8099,0.51,0.0,1.3199
+Worcester,Worcester,county,54337,0.815,0.0,0.0,0.815
+Worcester,Non-Incorporated,uninc,35435,0.815,0.0,0.0,0.815
+Worcester,Berlin,muni,5349,0.815,0.8275,0.0,1.6425
+Worcester,Ocean City,muni,6884,0.815,0.4426,0.0,1.2576
+Worcester,Pocomoke City,muni,4426,0.815,0.9375,0.0,1.7525
+Worcester,Snow Hill,muni,2243,0.815,0.9375,0.0,1.7525

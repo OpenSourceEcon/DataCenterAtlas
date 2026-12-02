@@ -1,0 +1,209 @@
+county,jurisdiction,is_county_row,homestead_cap,muni_real,cnty_real,state_real,muni_pers,cnty_pers,state_pers,muni_util,cnty_util,state_util
+Allegany,Allegany County,True,4%,0.0,0.975,0.112,0.0,2.4375,0.0,0.0,2.4375,0.28
+Allegany,Barton,False,4%,0.25,0.9133,0.112,0.75,2.2831,0.0,0.75,2.2831,0.28
+Allegany,Cumberland,False,4%,1.0595,0.8195,0.112,2.648,2.0488,0.0,2.648,2.0488,0.28
+Allegany,Frostburg,False,6%,0.7,0.861,0.112,1.5,2.1525,0.0,1.5,2.1525,0.28
+Allegany,Lonaconing,False,4%,0.2643,0.8756,0.112,0.8456,2.189,0.0,0.8456,2.189,0.28
+Allegany,Luke - Residential,False,4%,0.5669,0.8752,0.112,3.0,2.188,0.0,3.0,2.188,0.28
+Allegany,Luke - Commercial,False,N/A,0.5669,0.8752,0.112,3.0,2.188,0.0,3.0,2.188,0.28
+Allegany,Luke - Rented Residential,False,N/A,0.5669,0.8752,0.112,3.0,2.188,0.0,3.0,2.188,0.28
+Allegany,Midland,False,4%,0.28,0.9133,0.112,0.7,2.2831,0.0,0.7,2.2831,0.28
+Allegany,Westernport,False,4%,0.6,0.9133,0.112,1.5,2.2831,0.0,1.5,2.2831,0.28
+Anne Arundel,Anne Arundel County,True,2%,0.0,0.968,0.112,0.0,2.42,0.0,0.0,2.42,0.28
+Anne Arundel,Annapolis,False,10%,0.738,0.577,0.112,1.94,1.442,0.0,1.94,1.442,0.28
+Anne Arundel,Highland Beach,False,2%,0.3648,0.938,0.112,0.95375,2.345,0.0,0.95375,2.345,0.28
+Baltimore city,Baltimore City,True,4%,0.0,2.248,0.112,0.0,5.62,0.0,0.0,5.62,0.28
+Baltimore,Baltimore County,True,4%,0.0,1.1,0.112,0.0,2.75,0.0,0.0,0.0,0.28
+Calvert,Calvert County,True,10%,0.0,0.967,0.112,0.0,2.23,0.0,0.0,2.23,0.28
+Calvert,Chesapeake Beach,False,10%,0.2977,0.605,0.112,0.0,1.39,0.0,0.0,1.39,0.28
+Calvert,North Beach,False,10%,0.4859,0.605,0.112,0.0,1.39,0.0,0.0,1.39,0.28
+Caroline,Caroline County,True,5%,0.0,0.96,0.112,0.0,2.4,0.0,0.0,2.4,0.28
+Caroline,Denton,False,3%,0.66,0.9,0.112,1.5,2.4,0.0,1.7,2.4,0.28
+Caroline,Federalsburg,False,10%,0.89,0.88,0.112,1.65,2.4,0.0,1.65,2.4,0.28
+Caroline,Greensboro,False,10%,0.68,0.9,0.112,1.513,2.4,0.0,1.4,2.4,0.28
+Caroline,Hillsboro,False,5%,0.22,0.96,0.112,0.22,2.4,0.0,0.22,2.4,0.28
+Caroline,Marydel,False,10%,0.3,0.96,0.112,0.83,2.4,0.0,0.83,2.4,0.28
+Caroline,Preston,False,10%,0.36,0.95,0.112,0.7,2.4,0.0,0.7,2.4,0.28
+Caroline,Ridgely,False,5%,0.4656,0.91,0.112,1.275,2.4,0.0,1.275,2.4,0.28
+Caroline,Goldsboro,False,10%,0.46,0.96,0.112,1.0,2.4,0.0,1.0,2.4,0.28
+Caroline,Henderson,False,5%,0.48,0.96,0.112,0.84,2.4,0.0,0.84,2.4,0.28
+Caroline,Templeville,False,5%,0.36,0.96,0.112,0.72,2.4,0.0,0.72,2.4,0.28
+Carroll,Carroll County,True,5%,0.0,1.018,0.112,0.0,2.515,0.0,0.0,2.515,0.28
+Carroll,Taneytown,False,10%,0.37,1.018,0.112,0.8,2.515,0.0,0.8,2.515,0.28
+Carroll,Sykesville,False,10%,0.32,1.018,0.112,0.875,2.515,0.0,0.875,2.515,0.28
+Carroll,Manchester,False,5%,0.216,1.018,0.112,0.46,2.515,0.0,0.46,2.515,0.28
+Carroll,Westminster,False,7%,0.56,1.018,0.112,1.1,2.515,0.0,1.4,2.515,0.28
+Carroll,Hampstead,False,7%,0.22,1.018,0.112,0.55,2.515,0.0,0.55,2.515,0.28
+Carroll,New Windsor,False,5%,0.2615,1.018,0.112,0.4,2.515,0.0,0.4,2.515,0.28
+Carroll,Union Bridge,False,5%,0.35,1.018,0.112,0.75,2.515,0.0,0.75,2.515,0.28
+Carroll,Mount Airy,False,3%,0.1962,1.018,0.112,0.49,2.515,0.0,0.49,2.515,0.28
+Cecil,Cecil County,True,4%,0.0,0.9724,0.112,0.0,2.431,0.0,0.0,0.0,0.28
+Cecil,Cecilton,False,4%,0.3265,0.9724,0.112,2.456,2.431,0.0,0.0,0.0,0.28
+Cecil,Chesapeake City,False,4%,0.53,0.9724,0.112,1.4736,2.431,0.0,0.0,0.0,0.28
+Cecil,Elkton,False,8%,0.6356,0.9724,0.112,1.21,2.431,0.0,0.0,0.0,0.28
+Cecil,North East,False,8%,0.48,0.9724,0.112,0.0,2.431,0.0,1.2,0.0,0.28
+Cecil,Charlestown,False,8%,0.3313,0.9724,0.112,0.8,2.431,0.0,0.0,0.0,0.28
+Cecil,Rising Sun,False,4%,0.46,0.9724,0.112,0.9,2.431,0.0,0.0,0.0,0.28
+Cecil,Port Deposit,False,10%,0.4761,0.9724,0.112,0.0,2.431,0.0,0.0,0.0,0.28
+Cecil,Perryville,False,10%,0.3834,0.9724,0.112,1.55,2.431,0.0,0.0,0.0,0.28
+Charles,Charles County,True,7%,0.0,1.141,0.112,0.0,2.8525,0.0,0.0,2.8525,0.28
+Charles,Indian Head,False,10%,0.34,1.112,0.112,0.8,2.8525,0.0,0.8,2.8525,0.28
+Charles,La Plata,False,7%,0.35,1.023,0.112,0.75,2.8525,0.0,2.5,2.8525,0.28
+Charles,Port Tobacco,False,7%,0.04,1.141,0.112,0.04,2.8525,0.0,0.04,2.8525,0.28
+Dorchester,Dorchester County,True,5%,0.0,1.03,0.112,0.0,2.44,0.0,0.0,2.44,0.28
+Dorchester,Brookview,False,5%,0.3,1.03,0.112,0.58,2.44,0.0,0.58,2.44,0.28
+Dorchester,Cambridge,False,5%,0.8,0.9567,0.112,1.69,2.44,0.0,1.69,2.44,0.28
+Dorchester,Church Creek,False,5%,0.17,1.03,0.112,0.35,2.44,0.0,0.35,2.44,0.28
+Dorchester,East New Market,False,5%,0.6665,1.03,0.112,1.6,2.44,0.0,1.6,2.44,0.28
+Dorchester,Eldorado,False,5%,0.22,1.03,0.112,0.58,2.44,0.0,0.4,2.44,0.28
+Dorchester,Galestown,False,5%,0.25,1.03,0.112,0.65,2.44,0.0,0.65,2.44,0.28
+Dorchester,Hurlock,False,10%,0.6231,0.9479,0.112,1.4,2.44,0.0,1.4,2.44,0.28
+Dorchester,Secretary,False,5%,0.2307,1.03,0.112,0.8,2.44,0.0,0.8,2.44,0.28
+Dorchester,Vienna,False,5%,0.4338,1.03,0.112,1.08,2.44,0.0,1.08,2.44,0.28
+Frederick,Frederick County,True,5%,0.0,1.11,0.112,0.0,0.0,0.0,0.0,2.775,0.28
+Frederick,Brunswick,False,5%,0.41,1.11,0.112,0.265,0.0,0.0,0.265,2.775,0.28
+Frederick,Burkittsville,False,5%,0.19,1.11,0.112,0.0,0.0,0.0,0.0,2.775,0.28
+Frederick,Emmitsburg,False,5%,0.3464,1.11,0.112,0.09,0.0,0.0,0.0,2.775,0.28
+Frederick,Frederick,False,5%,0.7055,1.0125,0.112,1.55,0.0,0.0,1.55,2.775,0.28
+Frederick,Middletown,False,5%,0.232,1.11,0.112,0.58,0.0,0.0,0.0,2.775,0.28
+Frederick,Mt. Airy,False,3%,0.1962,1.11,0.112,0.49,0.0,0.0,0.49,2.775,0.28
+Frederick,Myersville,False,5%,0.346,0.9666,0.112,0.862,0.0,0.0,1.335,2.775,0.28
+Frederick,New Market,False,5%,0.12,1.11,0.112,0.45,0.0,0.0,0.45,2.775,0.28
+Frederick,Rosemont,False,5%,0.04,1.11,0.112,0.0,0.0,0.0,0.0,2.775,0.28
+Frederick,Thurmont,False,5%,0.278,1.11,0.112,0.62,0.0,0.0,0.62,2.775,0.28
+Frederick,Walkersville,False,10%,0.14,1.11,0.112,0.44,0.0,0.0,0.0,2.775,0.28
+Frederick,Woodsboro,False,5%,0.18,1.11,0.112,0.0,0.0,0.0,0.0,2.775,0.28
+Garrett,Garrett County,True,2%,0.0,1.0,0.112,0.0,0.0,0.0,0.0,2.5,0.28
+Garrett,Accident,False,2%,0.227,1.0,0.112,0.61,0.0,0.0,0.61,2.5,0.28
+Garrett,Deer Park,False,2%,0.3,1.0,0.112,0.75,0.0,0.0,0.75,2.5,0.28
+Garrett,Friendsville,False,2%,0.41,1.0,0.112,0.5,0.0,0.0,1.64,2.5,0.28
+Garrett,Grantsville,False,10%,0.1705,1.0,0.112,0.0,0.0,0.0,0.5,2.5,0.28
+Garrett,Kitzmiller,False,2%,0.3419,1.0,0.112,0.0,0.0,0.0,1.2,2.5,0.28
+Garrett,Loch Lynn Heights,False,10%,0.32,1.0,0.112,0.53,0.0,0.0,1.0,2.5,0.28
+Garrett,Mt. Lake Park,False,2%,0.3532,0.9476,0.112,0.0,0.0,0.0,1.2,2.369,0.28
+Garrett,Oakland,False,2%,0.472,1.0,0.112,1.2,0.0,0.0,1.2,2.5,0.28
+Harford,Harford County,True,5%,0.0,0.9779,0.112,0.0,2.4448,0.0,0.0,2.4448,0.28
+Harford,Aberdeen,False,10%,0.54,0.8413,0.112,1.7,2.1033,0.0,1.7,2.1033,0.28
+Harford,Bel Air,False,10%,0.54,0.8413,0.112,1.2,2.1033,0.0,1.2,2.1033,0.28
+Harford,Havre de Grace,False,5%,0.565,0.8413,0.112,1.705,2.1033,0.0,1.705,2.1033,0.28
+Howard,Howard County,True,5%,0.0,1.044,0.112,0.0,2.61,0.0,0.0,2.61,0.28
+Kent,Kent County,True,5%,0.0,1.022,0.112,0.0,0.0,0.0,0.0,0.0,0.28
+Kent,Betterton,False,10%,0.3181,1.022,0.112,0.8,0.0,0.0,0.0,0.0,0.28
+Kent,Chestertown,False,5%,0.4332,1.022,0.112,0.0,0.0,0.0,0.0,0.0,0.28
+Kent,Galena,False,10%,0.2087,1.022,0.112,0.0,0.0,0.0,0.0,0.0,0.28
+Kent,Millington,False,10%,0.436,1.022,0.112,0.0,0.0,0.0,0.0,0.0,0.28
+Kent,Rock Hall,False,10%,0.38,1.022,0.112,0.0,0.0,0.0,0.0,0.0,0.28
+Montgomery,Montgomery County,True,10%,0.0,0.6706,0.112,0.0,1.6765,0.0,0.0,0.0,0.28
+Montgomery,Chevy Chase Village,False,10%,0.0617,0.6706,0.112,0.66,1.6765,0.0,0.0,0.0,0.28
+Montgomery,Sec. 3 Village of Chevy Chase,False,10%,0.02,0.6706,0.112,0.05,1.6765,0.0,0.0,0.0,0.28
+Montgomery,Town of Chevy Chase,False,10%,0.0077,0.6706,0.112,0.0,1.6765,0.0,0.66,0.0,0.28
+Montgomery,Sec. 5 Village of Chevy Chase,False,10%,0.0,0.6706,0.112,0.0,1.6765,0.0,0.0,0.0,0.28
+Montgomery,Village of Martins Addition,False,10%,0.002,0.6706,0.112,0.0,1.6765,0.0,1.45,0.0,0.28
+Montgomery,North Chevy Chase,False,10%,0.045,0.6706,0.112,0.13,1.6765,0.0,0.0,0.0,0.28
+Montgomery,Chevy Chase View,False,10%,0.02,0.6706,0.112,0.0,1.6765,0.0,1.0,0.0,0.28
+Montgomery,City of Rockville,False,10%,0.292,0.6706,0.112,0.805,1.6765,0.0,0.0,0.0,0.28
+Montgomery,City of Gaithersburg,False,10%,0.262,0.6706,0.112,0.53,1.6765,0.0,0.0,0.0,0.28
+Montgomery,Town of Barnesville,False,10%,0.0514,0.6706,0.112,0.2,1.6765,0.0,0.0,0.0,0.28
+Montgomery,Town of Laytonsville,False,10%,0.09,0.6706,0.112,0.3,1.6765,0.0,0.0,0.0,0.28
+Montgomery,Town of Poolesville,False,10%,0.1901,0.6706,0.112,0.6,1.6765,0.0,0.0,0.0,0.28
+Montgomery,Town of Garrett Park,False,10%,0.2045,0.6706,0.112,1.0,1.6765,0.0,0.0,0.0,0.28
+Montgomery,Town of Glen Echo,False,10%,0.15,0.6706,0.112,0.8,1.6765,0.0,1.5,0.0,0.28
+Montgomery,Town of Somerset,False,10%,0.1,0.6706,0.112,1.0,1.6765,0.0,1.0,0.0,0.28
+Montgomery,Town of Brookeville,False,10%,0.15,0.6706,0.112,0.45,1.6765,0.0,0.0,0.0,0.28
+Montgomery,Town of Washington Grove,False,10%,0.2214,0.6706,0.112,0.8,1.6765,0.0,0.0,0.0,0.28
+Montgomery,Town of Kensington,False,5%,0.1312,0.6706,0.112,0.8,1.6765,0.0,5.0,0.0,0.28
+Montgomery,City of Takoma Park,False,10%,0.5422,0.6706,0.112,1.55,1.6765,0.0,3.5,0.0,0.28
+Prince George's,Prince George's County,True,3%,0.0,1.0,0.112,0.0,2.5,0.0,0.0,0.0,0.28
+Prince George's,Berwyn Heights - Commercial,False,N/A,0.71,0.867,0.112,0.0,2.156,0.0,0.0,0.0,0.28
+Prince George's,Berwyn Heights - Non Commercial,False,10%,0.55,0.867,0.112,0.0,2.156,0.0,0.0,0.0,0.28
+Prince George's,Bladensburg - Apartments,False,N/A,0.85,0.875,0.112,2.5,2.177,0.0,3.25,0.0,0.28
+Prince George's,Bladensburg - Commercial,False,N/A,0.82,0.875,0.112,2.5,2.177,0.0,3.25,0.0,0.28
+Prince George's,Bladensburg - Non Commercial,False,10%,0.74,0.875,0.112,2.5,2.177,0.0,3.25,0.0,0.28
+Prince George's,Bowie,False,5%,0.58,0.878,0.112,0.0,2.185,0.0,0.0,0.0,0.28
+Prince George's,Brentwood,False,3%,0.357,0.919,0.112,0.0175,2.29,0.0,0.0,0.0,0.28
+Prince George's,Capitol Heights,False,3%,0.3348,0.908,0.112,0.3348,2.26,0.0,0.0,0.0,0.28
+Prince George's,Cheverly,False,10%,0.6,0.902,0.112,0.3348,2.247,0.0,0.0,0.0,0.28
+Prince George's,Cheverly - Apartments,False,N/A,1.03,0.902,0.112,0.0,2.247,0.0,0.0,0.0,0.28
+Prince George's,College Park - Commercial,False,N/A,0.385,0.968,0.112,0.838,2.417,0.0,0.0,0.0,0.28
+Prince George's,College Park - Non Commercial,False,0%,0.335,0.968,0.112,0.838,2.417,0.0,0.0,0.0,0.28
+Prince George's,Colmar Manor - Commercial,False,N/A,0.745,0.903,0.112,0.0,2.25,0.0,0.0,0.0,0.28
+Prince George's,Colmar Manor - Non Commercial,False,5%,0.7079,0.903,0.112,0.0,2.25,0.0,0.0,0.0,0.28
+Prince George's,Cottage City - Commercial,False,N/A,0.72,0.929,0.112,0.0135,2.315,0.0,0.025,0.0,0.28
+Prince George's,Cottage City - Non Commercial,False,10%,0.4538,0.929,0.112,0.0135,2.315,0.0,0.025,0.0,0.28
+Prince George's,District Heights,False,10%,0.692,0.923,0.112,1.5,2.203,0.0,2.0,0.0,0.28
+Prince George's,Eagle Harbor,False,3%,0.4727,0.999,0.112,0.0,2.498,0.0,0.0,0.0,0.28
+Prince George's,Edmonston,False,3%,0.4239,0.908,0.112,1.75,2.263,0.0,0.0,0.0,0.28
+Prince George's,Fairmount Heights,False,3%,0.43,0.937,0.112,1.08,2.337,0.0,0.0,0.0,0.28
+Prince George's,Forest Heights - Commercial,False,N/A,0.6,0.893,0.112,1.75,2.224,0.0,3.0,0.0,0.28
+Prince George's,Forest Heights - Non Commercial,False,8%,0.4654,0.893,0.112,1.75,2.224,0.0,3.0,0.0,0.28
+Prince George's,Forest Heights - Rented Residential,False,N/A,0.6,0.893,0.112,1.75,2.224,0.0,3.0,0.0,0.28
+Prince George's,Glenarden,False,3%,0.3947,0.892,0.112,1.15,2.219,0.0,0.0,0.0,0.28
+Prince George's,Greenbelt,False,10%,0.8275,0.875,0.112,1.7225,2.176,0.0,2.5,0.0,0.28
+Prince George's,Hyattsville,False,6%,0.63,0.884,0.112,1.15,2.2,0.0,0.0,0.0,0.28
+Prince George's,Landover Hills - Commercial,False,3%,0.79,0.907,0.112,1.25,2.261,0.0,0.0,0.0,0.28
+Prince George's,Landover Hills - Non Commercial,False,N/A,0.52,0.907,0.112,1.25,2.261,0.0,0.0,0.0,0.28
+Prince George's,Laurel,False,10%,0.71,0.867,0.112,0.0,2.157,0.0,0.0,0.0,0.28
+Prince George's,Morningside,False,10%,0.78,0.909,0.112,2.0,2.264,0.0,0.0,0.0,0.28
+Prince George's,Mount Rainier - Apartments,False,N/A,0.86,0.879,0.112,0.99,2.187,0.0,2.75,0.0,0.28
+Prince George's,Mount Rainier - Commercial,False,N/A,0.79,0.879,0.112,0.99,2.187,0.0,2.75,0.0,0.28
+Prince George's,Mount Rainier - Industrial,False,N/A,0.79,0.879,0.112,0.99,2.187,0.0,2.75,0.0,0.28
+Prince George's,Mount Rainier - Residential,False,10%,0.75,0.879,0.112,0.99,2.187,0.0,2.75,0.0,0.28
+Prince George's,Mount Rainier - Townhouse,False,10%,0.75,0.879,0.112,0.99,2.187,0.0,2.75,0.0,0.28
+Prince George's,Mount Rainier - Vacant Developed,False,N/A,4.0,0.879,0.112,0.99,2.187,0.0,2.75,0.0,0.28
+Prince George's,New Carrollton,False,10%,0.5263,0.886,0.112,1.32,2.205,0.0,0.0,0.0,0.28
+Prince George's,North Brentwood - Commercial,False,N/A,0.6151,0.98,0.112,0.0,2.448,0.0,0.0,0.0,0.28
+Prince George's,North Brentwood - Non Commercial,False,10%,0.475,0.98,0.112,0.0,2.448,0.0,0.0,0.0,0.28
+Prince George's,Riverdale Park - Commercial,False,N/A,0.75,0.882,0.112,2.0,2.195,0.0,2.0,0.0,0.28
+Prince George's,Riverdale Park - Non Commercial,False,10%,0.689,0.882,0.112,2.0,2.195,0.0,2.0,0.0,0.28
+Prince George's,Seat Pleasant,False,3%,0.58,0.885,0.112,10.0,2.204,0.0,0.0,0.0,0.28
+Prince George's,University Park,False,10%,0.4763,0.881,0.112,0.0,2.193,0.0,0.0,0.0,0.28
+Prince George's,Upper Marlboro - Agricultural,False,0%,0.25,0.93,0.112,0.55,2.319,0.0,0.0,0.0,0.28
+Prince George's,Upper Marlboro - Commercial,False,N/A,0.57,0.93,0.112,0.55,2.319,0.0,0.0,0.0,0.28
+Prince George's,Upper Marlboro - Non Commercial,False,0%,0.38,0.93,0.112,0.55,2.319,0.0,0.0,0.0,0.28
+Prince George's,Upper Marlboro - Vacant Commercial,False,N/A,1.5,0.93,0.112,0.55,2.319,0.0,0.0,0.0,0.28
+Prince George's,Upper Marlboro - Vacant Non Commercial,False,N/A,1.5,0.93,0.112,0.55,2.319,0.0,0.0,0.0,0.28
+Queen Anne's,Queen Anne's County,True,5%,0.0,0.8,0.112,0.0,0.0,0.0,0.0,2.0,0.28
+Queen Anne's,Barclay,False,5%,0.2,0.8,0.112,0.2,0.0,0.0,0.2,2.0,0.28
+Queen Anne's,Centreville,False,10%,0.535,0.67,0.112,0.0,0.0,0.0,13.0,2.0,0.28
+Queen Anne's,Church Hill,False,5%,0.34,0.8,0.112,0.0,0.0,0.0,3.0,2.0,0.28
+Queen Anne's,Millington,False,10%,0.436,0.715,0.112,0.7,0.0,0.0,0.0,2.0,0.28
+Queen Anne's,Queen Anne,False,5%,0.18,0.8,0.112,0.45,0.0,0.0,2.0,2.0,0.28
+Queen Anne's,Queenstown,False,5%,0.2312,0.8,0.112,0.58,0.0,0.0,2.75,2.0,0.28
+Queen Anne's,Sudlersville,False,5%,0.167,0.8,0.112,0.47,0.0,0.0,0.0,2.0,0.28
+Queen Anne's,Templeville,False,5%,0.36,0.8,0.112,0.72,0.0,0.0,0.0,2.0,0.28
+St. Mary's,St. Mary's County,True,3%,0.0,0.8478,0.112,0.0,2.1195,0.0,0.0,2.1195,0.28
+St. Mary's,Leonardtown,False,10%,0.1203,0.8478,0.112,0.0,2.1195,0.0,0.3165,2.1195,0.28
+Somerset,Somerset County,True,10%,0.0,1.0,0.112,0.0,2.5,0.0,0.0,2.5,0.28
+Somerset,Crisfield,False,10%,0.87,1.0,0.112,1.75,2.5,0.0,1.75,2.5,0.28
+Somerset,Princess Anne,False,10%,1.0287,1.0,0.112,2.25,2.5,0.0,2.25,2.5,0.28
+Talbot,Talbot County,True,0%,0.0,0.818,0.112,0.0,0.0,0.0,0.0,2.045,0.28
+Talbot,Easton,False,10%,0.52,0.685,0.112,1.3,0.0,0.0,1.3,1.7125,0.28
+Talbot,Oxford,False,5%,0.32,0.7,0.112,0.0,0.0,0.0,0.0,1.75,0.28
+Talbot,Queen Anne,False,0%,0.18,0.7579,0.112,0.45,0.0,0.0,0.45,1.8948,0.28
+Talbot,St. Michaels,False,0%,0.4819,0.691,0.112,0.0,0.0,0.0,1.6,1.7275,0.28
+Talbot,Trappe,False,0%,0.33,0.72,0.112,0.75,0.0,0.0,0.75,1.8,0.28
+Washington,Washington County,True,5%,0.0,0.928,0.112,0.0,2.32,0.0,0.0,0.28,0.28
+Washington,Boonsboro,False,5%,0.3591,0.803,0.112,0.87,2.32,0.0,0.87,0.28,0.28
+Washington,Clear Spring,False,5%,0.38,0.803,0.112,0.7,2.32,0.0,0.7,0.28,0.28
+Washington,Funkstown,False,5%,0.37,0.803,0.112,0.875,2.32,0.0,0.0,0.28,0.28
+Washington,Hagerstown,False,5%,1.057,0.803,0.112,2.643,2.32,0.0,2.643,0.28,0.28
+Washington,Hancock,False,5%,0.52,0.803,0.112,0.095,2.32,0.0,0.0,0.28,0.28
+Washington,Keedysville,False,5%,0.18,0.803,0.112,0.45,2.32,0.0,0.45,0.28,0.28
+Washington,Sharpsburg,False,5%,0.35,0.803,0.112,0.875,2.32,0.0,0.875,0.28,0.28
+Washington,Smithsburg,False,5%,0.31,0.803,0.112,0.875,2.32,0.0,0.875,0.28,0.28
+Washington,Williamsport,False,5%,0.4742,0.803,0.112,0.121,2.32,0.0,0.316,0.28,0.28
+Wicomico,Wicomico County,True,5%,0.0,0.7799,0.112,0.0,1.9497,0.0,0.0,1.9497,0.28
+Wicomico,Delmar,False,5%,0.69,0.7799,0.112,2.5,1.9497,0.0,3.0,1.9497,0.28
+Wicomico,Fruitland,False,10%,0.92,0.7799,0.112,2.3,1.9497,0.0,2.3,1.9497,0.28
+Wicomico,Hebron,False,5%,0.445,0.7799,0.112,1.0,1.9497,0.0,0.0,1.9497,0.28
+Wicomico,Mardela Springs,False,5%,0.23,0.7799,0.112,0.5,1.9497,0.0,0.0,1.9497,0.28
+Wicomico,Pittsville,False,5%,0.32,0.7799,0.112,1.0,1.9497,0.0,1.0,1.9497,0.28
+Wicomico,Salisbury,False,0%,1.0332,0.7799,0.112,2.4,1.9497,0.0,3.51,1.9497,0.28
+Wicomico,Sharptown,False,5%,0.6,0.7799,0.112,1.55,1.9497,0.0,0.0,1.9497,0.28
+Wicomico,Willards,False,5%,0.51,0.7799,0.112,1.15,1.9497,0.0,1.15,1.9497,0.28
+Worcester,Worcester,True,0%,0.0,0.815,0.112,0.0,2.0385,0.0,0.0,2.0375,0.28
+Worcester,Berlin,False,5%,0.8275,0.815,0.112,1.7,2.0385,0.0,1.7,2.0375,0.28
+Worcester,Ocean City,False,0%,0.4326,0.815,0.112,1.08,2.0385,0.0,1.11,2.0375,0.28
+Worcester,Pocomoke City N,False,N/A,1.1311,0.815,0.112,2.0,2.0385,0.0,2.4,2.0375,0.28
+Worcester,Pocomoke City H,False,10%,0.9375,0.815,0.112,0.0,2.0385,0.0,0.0,2.0375,0.28
+Worcester,Snow Hill,False,3%,0.9375,0.815,0.112,2.0,2.0385,0.0,2.4,2.0375,0.28
