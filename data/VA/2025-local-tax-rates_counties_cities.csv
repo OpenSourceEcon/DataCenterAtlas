@@ -1,0 +1,134 @@
+locality,loc_type,two_rate_flag,real_estate,tpp,mach_tools,merch_cap
+Accomack,county,True,0.534,3.72,3.72,0.0
+Albemarle,county,False,0.895,4.28,4.28,0.0
+Alleghany,county,False,0.49,2.98,2.98,0.0
+Amelia,county,False,0.46,4.25,1.5,0.0
+Amherst,county,False,0.61,3.45,2.0,0.0
+Appomattox,county,False,0.63,3.35,3.35,1.0
+Arlington,county,False,1.033,5.0,5.0,5.0
+Augusta,county,False,0.52,2.6,2.0,0.0
+Bath,county,False,0.6,0.55,0.55,0.0
+Bedford,county,False,0.41,2.35,1.2,0.0
+Bland,county,False,0.6,2.29,1.05,0.73
+Botetourt,county,False,0.7,2.94,2.0,0.0
+Brunswick,county,False,0.5,3.75,3.4,0.0
+Buchanan,county,False,0.39,1.95,1.95,2.0
+Buckingham,county,False,0.6,4.05,2.9,1.0
+Campbell,county,False,0.45,3.95,3.2,0.0
+Caroline,county,False,0.52,3.5,3.5,0.0
+Carroll,county,False,0.49,2.3,2.0,0.69
+Charles City,county,False,0.69,3.75,3.0,2.8
+Charlotte,county,False,0.62,3.46,3.0,3.2
+Chesterfield,county,False,0.89,3.35,1.0,0.0
+Clarke,county,False,0.451,4.496,2.0,0.0
+Craig,county,False,0.52,3.5,3.5,1.75
+Culpeper,county,False,0.43,3.5,2.0,0.0
+Cumberland,county,False,0.6,4.5,3.75,0.0
+Dickenson,county,False,0.52,1.85,1.85,10.5
+Dinwiddie,county,False,0.64,4.6,3.3,0.0
+Essex,county,False,0.55,3.5,1.2,3.75
+Fairfax,county,False,1.123,4.57,2.0,0.0
+Fauquier,county,False,0.967,3.45,3.45,0.0
+Floyd,county,False,0.44,3.2,1.55,3.5
+Fluvanna,county,False,0.75,4.1,1.9,2.9
+Franklin,county,False,0.43,2.41,0.7,1.08
+Frederick,county,False,0.48,4.23,2.0,0.0
+Giles,county,False,0.68,2.05,2.05,0.86
+Gloucester,county,False,0.614,3.1,3.1,0.0
+Goochland,county,False,0.53,3.75,1.0,0.0
+Grayson,county,False,0.58,2.25,1.75,6.7
+Greene,county,False,0.69,4.0,2.5,0.0
+Greensville,county,False,0.67,5.0,4.0,0.0
+Halifax,county,False,0.5,3.85,1.26,0.0
+Hanover,county,False,0.81,3.57,3.57,1.9
+Henrico,county,False,0.83,3.35,0.3,0.0
+Henry,county,False,0.555,1.55,1.55,0.0
+Highland,county,False,0.51,2.75,1.0,1.0
+Isle of Wight,county,False,0.73,4.5,1.95,0.0
+James City,county,False,0.83,4.0,4.0,0.0
+King and Queen,county,False,0.52,3.94,1.1,0.65
+King George,county,False,0.68,3.25,2.5,0.0
+King William,county,True,0.615,3.65,2.25,0.0
+Lancaster,county,False,0.55,2.04,1.52,1.0
+Lee,county,False,0.74,1.95,2.0,1.41
+Loudoun,county,False,0.805,4.15,2.75,0.0
+Louisa,county,False,0.72,2.43,1.9,0.65
+Lunenburg,county,False,0.33,3.8,1.8,1.2
+Madison,county,False,0.51,3.1,1.67,0.86
+Mathews,county,False,0.6,3.7,0.0,0.0
+Mecklenburg,county,False,0.36,3.36,0.66,0.72
+Middlesex,county,False,0.61,2.6,0.0,0.0
+Montgomery,county,False,0.76,2.55,1.82,0.0
+Nelson,county,False,0.65,2.79,1.25,0.0
+New Kent,county,False,0.6,3.75,0.75,0.0
+Northampton,county,False,0.705,3.9,2.0,0.0
+Northumberland,county,False,0.74,3.6,3.6,1.0
+Nottoway,county,False,0.48,4.12,1.35,0.0
+Orange,county,False,0.62,3.6,1.83,0.4
+Page,county,False,0.73,4.3,1.5,0.0
+Patrick,county,False,0.73,1.71,1.71,0.0
+Pittsylvania,county,False,0.56,9.0,4.5,2.75
+Powhatan,county,False,0.75,3.6,3.6,0.0
+Prince Edward,county,False,0.39,4.5,4.2,0.7
+Prince George,county,False,0.82,3.9,1.5,0.0
+Prince William,county,False,0.906,4.15,2.0,0.0
+Pulaski,county,False,0.74,2.35,1.5,0.0
+Rappahannock,county,False,0.63,3.8,0.0,0.0
+Richmond County,county,False,0.6,3.5,0.4,3.5
+Roanoke County,county,False,1.03,3.4,2.8,0.0
+Rockbridge,county,False,0.64,4.25,2.55,0.0
+Rockingham,county,False,0.68,3.0,2.55,0.87
+Russell,county,False,0.579,1.95,1.95,0.65
+Scott,county,False,0.77,1.65,1.15,0.72
+Shenandoah,county,False,0.64,4.11,3.15,0.6
+Smyth,county,False,0.59,2.3,1.55,0.4
+Southampton,county,False,0.71,5.0,2.4,0.5
+Spotsylvania,county,False,0.734,5.37,1.9,0.0
+Stafford,county,False,0.924,5.72,0.0,0.5
+Surry,county,False,0.71,3.75,1.0,0.0
+Sussex,county,False,0.53,4.85,2.43,1.0
+Tazewell,county,False,0.58,2.0,2.0,4.3
+Warren,county,False,0.479,4.28,2.17,0.0
+Washington,county,False,0.43,1.7,1.55,0.0
+Westmoreland,county,True,0.68,3.75,1.0,0.96
+Wise,county,False,0.69,1.65,1.41,2.85
+Wythe,county,False,0.51,2.22,1.5,0.56
+York,county,False,0.78,4.0,4.0,0.0
+Alexandria,city,False,1.135,5.33,4.5,0.0
+Bristol,city,False,0.93,2.6,2.6,0.0
+Buena Vista,city,False,0.91,5.85,4.25,0.0
+Charlottesville,city,False,0.98,4.4,4.4,0.0
+Chesapeake,city,False,1.01,4.08,3.2,0.0
+Colonial Heights,city,False,1.2,3.5,2.0,0.0
+Covington,city,False,0.85,3.08,2.76,0.0
+Danville,city,False,0.83,3.45,1.5,0.0
+Emporia,city,False,0.92,5.0,5.0,0.0
+Fairfax,city,False,1.055,4.13,4.13,0.0
+Falls Church,city,False,1.2,5.0,5.0,5.0
+Franklin,city,False,1.03,4.5,2.0,0.0
+Fredericksburg,city,False,0.77,3.4,0.8,0.0
+Galax,city,False,0.92,2.25,1.6,0.0
+Hampton,city,False,1.15,4.5,3.5,0.0
+Harrisonburg,city,False,1.01,3.45,2.12,0.0
+Hopewell,city,False,1.17,3.5,3.1,0.0
+Lexington,city,False,0.92,4.25,4.25,0.0
+Lynchburg,city,False,0.89,3.8,3.0,0.0
+Manassas,city,False,1.07,3.6,2.1,0.0
+Manassas Park,city,False,1.405,3.5,3.5,0.0
+Martinsville,city,False,0.99,2.3,1.85,0.0
+Newport News,city,False,1.18,4.5,3.75,0.0
+Norfolk,city,False,1.23,4.33,4.25,0.0
+Norton,city,False,0.9,2.05,2.05,0.0
+Petersburg,city,False,1.27,4.9,3.8,0.0
+Poquoson,city,False,1.14,4.15,0.0,0.0
+Portsmouth,city,False,1.23,5.0,3.0,0.0
+Radford,city,False,0.82,2.55,1.76,0.0
+Richmond,city,False,1.2,3.7,2.3,0.0
+Roanoke,city,False,1.22,3.45,3.45,0.0
+Salem,city,False,1.18,3.4,3.2,0.0
+Staunton,city,False,0.91,2.9,1.24,0.0
+Suffolk,city,False,1.07,4.25,3.15,0.0
+Virginia Beach,city,False,0.97,4.0,0.0,0.0
+Waynesboro,city,False,0.82,3.25,3.25,0.0
+Williamsburg,city,False,0.62,3.5,3.5,0.0
+Winchester,city,False,0.795,4.8,1.3,0.0

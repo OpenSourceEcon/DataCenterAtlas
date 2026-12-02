@@ -1,0 +1,29 @@
+county,land_use_class,tier,gross_val,exemptions,net_val,half_appeal_val,n_appeals,val_for_tax_rate,tax_rate_per_1000,amount_raised
+Maui,Res. Non Owner-Occupied,,20746978,1267489,19479488,74118,166,19405370,,182695
+Maui,Res. Non Owner-Occupied,Tier 1,,,,,,10226832,6.25,63918
+Maui,Res. Non Owner-Occupied,Tier 2,,,,,,4657218,9,41915
+Maui,Res. Non Owner-Occupied,Tier 3,,,,,,4521320,17,76862
+Maui,Apartment,,1244710,579257,665453,0,0,665453,3.5,2329
+Maui,Commercial,,3102620,289743,2812877,76823,6,2736053,6.05,16553
+Maui,Industrial,,2720758,177749,2543009,31747,8,2511262,7.05,17704
+Maui,Agricultural,,2347165,179641,2167525,13579,36,2153945,5.74,12364
+Maui,Conservation,,355762,14225,341537,0,0,341537,6.43,2196
+Maui,Hotel/Resort,,5335951,6397,5329553,401437,73,4928117,11.8,58152
+Maui,Res. Owner-Occupied,,33202345,8894053,24308292,25266,70,24283026,,42248
+Maui,Res. Owner-Occupied,Tier 1,,,,,,21330942,1.65,35196
+Maui,Res. Owner-Occupied,Tier 2,,,,,,2408934,1.8,4336
+Maui,Res. Owner-Occupied,Tier 3,,,,,,543151,5,2716
+Maui,Time Share,,4227132,0,4227132,2888,19,4224244,14.9,62941
+Maui,TVR-STRH,,17999453,475,17998978,95283,259,17903695,,254293
+Maui,TVR-STRH,Tier 1,,,,,,9970166,13,129612
+Maui,TVR-STRH,Tier 2,,,,,,5094467,15,76417
+Maui,TVR-STRH,Tier 3,,,,,,2839062,17,48264
+Maui,Long-Term Rental,,4609820,860345,3749475,7554,20,3741921,,12348
+Maui,Long-Term Rental,Tier 1,,,,,,3299786,2.9,9569
+Maui,Long-Term Rental,Tier 2,,,,,,279899,5,1399
+Maui,Long-Term Rental,Tier 3,,,,,,162236,8.5,1379
+Maui,Commercialized Res,,290892,7361,283531,364,2,283167,,935
+Maui,Commercialized Res,Tier 1,,,,,,192806,2.25,434
+Maui,Commercialized Res,Tier 2,,,,,,61842,3.5,216
+Maui,Commercialized Res,Tier 3,,,,,,28520,10,285
+Maui,TOTAL,,96183584,12276736,83906848,729059,659,83177789,,664759

@@ -97,7 +97,10 @@ def main(focus=None):
     for st in states:
         c = cnty[cnty["state"] == st]
         n_other = cnty.loc[cnty["state"] != st, "state"].nunique()
-        others = np.log(cnty.loc[cnty["state"] != st, RATE])
+        # Zero rates (areas with no property tax, e.g., parts of Alaska) are
+        # left out of the log fence; the plausibility range still flags them.
+        o = cnty.loc[cnty["state"] != st, RATE]
+        others = np.log(o[o > 0])
         q1, q3 = others.quantile([0.25, 0.75])
         lo = float(np.exp(q1 - IQR_K * (q3 - q1)))
         hi = float(np.exp(q3 + IQR_K * (q3 - q1)))

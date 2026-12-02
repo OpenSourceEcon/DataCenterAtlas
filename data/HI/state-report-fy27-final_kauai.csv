@@ -1,0 +1,18 @@
+county,land_use_class,tier,gross_val,exemptions,net_val,half_appeal_val,n_appeals,val_for_tax_rate,tax_rate_per_1000,amount_raised
+Kauai,Non-Owner Occupied,,11111757,359325,10752432,71831,139,10680600,,69925
+Kauai,Non-Owner Occupied,Tier 1,,,,,,6810104,5.45,37115
+Kauai,Non-Owner Occupied,Tier 2,,,,,,1066446,6.05,6452
+Kauai,Non-Owner Occupied,Tier 3,,,,,,2804050,9.4,26358
+Kauai,Vacation Rental,,6847933,27823,6820110,30139,85,6789971,,78699
+Kauai,Vacation Rental,Tier 1,,,,,,3622575,11.3,40935
+Kauai,Vacation Rental,Tier 2,,,,,,1951243,11.75,22927
+Kauai,Vacation Rental,Tier 3,,,,,,1216153,12.2,14837
+Kauai,Commercial,,2383717,368338,2015379,67770,55,1947610,8.1,15776
+Kauai,Industrial,,827624,35457,792167,1662,4,790505,8.1,6403
+Kauai,Agricultural,,1986362,141001,1845361,8086,25,1837275,6.75,12402
+Kauai,Conservation,,182166,63197,118969,103,1,118865,6.75,802
+Kauai,Hotel/Resort,,4346580,0,4346580,70472,206,4276108,11.75,50244
+Kauai,Owner-Occupied,,9615999,3175056,6440943,1041,12,6439902,2.59,16679
+Kauai,Owner-Occupied Mixed Use,,2204808,570648,1634160,1793,7,1632366,5.05,8243
+Kauai,Long-Term Affordable Rental,,1030593,330,1030263,2241,4,1028022,2.59,2663
+Kauai,TOTAL,,40537538,4741175,35796364,255138,538,35541225,,261836

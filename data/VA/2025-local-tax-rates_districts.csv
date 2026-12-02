@@ -1,0 +1,102 @@
+table,locality,district,real_estate,tpp,mach_tools,merch_cap
+4,Accomack,Tax District 20 - Captains Cove Greenbackville Mosquito District,0.015,0.0,0.0,0.0
+4,Arlington,Ballston District,0.045,0.0,0.0,0.0
+4,Arlington,National Landing District,0.043,0.0,0.0,0.0
+4,Arlington,Rosslyn District,0.078,0.0,0.0,0.0
+4,Arlington,Transportation,0.013,0.0,0.0,0.0
+4,Chesterfield,Centerpointe District,0.05,0.0,0.0,0.0
+4,Chesterfield,Chesterfield Towne/South Port District,0.02,0.0,0.0,0.0
+4,Chesterfield,Eastern Midlothian TK Service District,0.03,0.0,0.0,0.0
+4,Fairfax,Burgandy Community Center,0.02,0.0,0.0,0.0
+4,Fairfax,Dulles Rail 1 (East),0.09,0.0,0.0,0.0
+4,Fairfax,Dulles Rail 2 (West),0.14,0.0,0.0,0.0
+4,Fairfax,Leaf Collection,0.019,0.0,0.0,0.0
+4,Fairfax,McLean Community Center,0.023,0.0,0.0,0.0
+4,Fairfax,Pest Infestation,0.001,0.0,0.0,0.0
+4,Fairfax,Reston Community Center,0.047,0.0,0.0,0.0
+4,Fairfax,Reston Transportation,0.021,0.0,0.0,0.0
+4,Fairfax,Route 28,0.12,0.0,0.0,0.0
+4,Fairfax,Stormwater,0.033,0.0,0.0,0.0
+4,Fairfax,Transportation,0.125,0.0,0.0,0.0
+4,Fairfax,Lake Barcroft Watershed,0.111,0.0,0.0,0.0
+4,Fauquier,Marshall Street Lights,0.025,0.0,0.0,0.0
+4,Gloucester,Gloucester Sanitary District,0.01,0.0,0.0,0.0
+4,Gloucester,Gloucester Point Sanitary District,0.01,0.0,0.0,0.0
+4,Gloucester,Mosquito District,0.01,0.0,0.0,0.0
+4,Goochland,Tuckahoe Creek Service District,0.32,0.0,0.0,0.0
+4,Goochland,Bridgewater Service District,0.33,0.0,0.0,0.0
+4,Hanover,Lewistown CDA,0.1,0.0,0.0,0.0
+4,Henrico,District 2,0.003,0.001,0.001,0.0
+4,Henrico,District 3,0.01,0.001,0.001,0.0
+4,Henrico,District 3.1,0.031,0.001,0.001,0.0
+4,Henrico,District 12,0.01,0.001,0.001,0.0
+4,Henrico,District 23,0.01,0.001,0.001,0.0
+4,Henrico,District 63.1,0.019,0.001,0.001,0.0
+4,Henrico,District VCC,0.03,0.001,0.001,0.0
+4,Loudoun,St Rt 28 Highway Transportation Improvement,0.12,0.0,0.0,0.0
+4,Loudoun,Metrorail Service District,0.2,0.0,0.0,0.0
+4,Loudoun,Loudoun Gateway Station Service District,0.0,0.0,0.0,0.0
+4,Loudoun,Ashburn Station Service District (Metrorail),0.0,0.0,0.0,0.0
+4,Loudoun,Hamilton Sewer District,0.0,0.0,0.0,0.0
+4,Loudoun,Fireman’s Field,0.03,0.0,0.0,0.0
+4,Prince Edward,County Wide EMS Levy,0.01,0.1,0.0,0.0
+4,Prince Edward,Poplar Hill CDA,1.0,0.0,0.0,0.0
+4,Prince William,Bull Run Mountain Service District,0.095,0.0,0.0,0.0
+4,Prince William,Lake Jackson Sanitary and Servie District,0.15,0.0,0.0,0.0
+4,Shenandoah,Toms Brook/Maurertown Sanitary,0.03,0.0,0.0,0.0
+4,Shenandoah,Stoney Creek Sanitary,0.13,0.0,0.0,0.0
+4,Spotsylvania,Harrison Crossing,0.44,0.0,0.0,0.0
+4,Spotsylvania,Lee's Hill East,0.25,0.0,0.0,0.0
+4,Spotsylvania,Lee's Hill West,0.38,0.0,0.0,0.0
+4,Stafford,Fire and Emergency,0.013,0.0,0.0,0.0
+4,Stafford,Lake Arrowhead,0.06,0.0,0.0,0.0
+4,Stafford,Hidden Lake,0.22,0.0,0.0,0.0
+4,Stafford,Trans 610 District,0.055,0.0,0.0,0.0
+4,Stafford,Lake Carroll,0.2,0.0,0.0,0.0
+4,Warren,Blue Mountain Sanitary District (improvements),0.23,0.0,0.0,0.0
+4,Warren,High Knob SD (improvements),0.15,0.0,0.0,0.0
+4,Warren,Lake Front Royal Sanitary District (improvements),0.035,0.0,0.0,0.0
+4,Warren,Riverside Sanitary District (improvements),0.12,0.0,0.0,0.0
+4,Warren,Shenandoah Shores Sanitary District (improvements),0.1,0.0,0.0,0.0
+4,Warren,Skyland Estates Sanitary District (improvements),0.28,0.0,0.0,0.0
+4,Warren,South River Sanitary District (improvements),0.1,0.0,0.0,0.0
+4,Westmoreland,Placid Bay Sanitary District,0.06,0.0,0.0,0.0
+4,Wythe,Grouse Ridge Road Area A,0.48,0.0,0.0,0.0
+4,Wythe,Grouse Ridge Road Area B,0.36,0.0,0.0,0.0
+4,Wythe,Staff Street,1.48,0.0,0.0,0.0
+5,Alexandria,Potomac Yard,0.2,0.0,0.0,0.0
+5,Fairfax City,Old Town Service District,0.08,0.0,0.0,0.0
+5,Franklin City,Downtown District,1.27,0.0,0.0,0.0
+5,Hampton,Coliseum Central BID,0.07,0.0,0.0,0.0
+5,Hampton,Downtown Hampton BID,0.2,0.0,0.0,0.0
+5,Hampton,Elizabeth Lakes Special Assessment,0.1,0.0,0.0,0.0
+5,Hampton,Peninsula Town Center CDA Increment Taxes,0.25,0.0,0.0,0.0
+5,Manassas,Owens Brooke,0.08,0.0,0.0,0.0
+5,Manassas,Fire and Rescue,0.19,0.0,0.0,0.0
+5,Norfolk,Downtown Business District,0.16,0.0,0.0,0.0
+5,Petersburg,Service Charge Parcels,0.27,0.0,0.0,0.0
+5,Richmond City,Downtown General Special Service and Assessment District,0.05,0.0,0.0,0.0
+5,Richmond City,Riverfront Special Service and Assessment Overlay,0.035,0.0,0.0,0.0
+5,Richmond City,Riverfront Manufacturing Special Service and Assessment Overlay,0.35,0.0,0.0,0.0
+5,Richmond City,Riverfront Predevelopment Special Service and Assessment Overlay,1.9,0.0,0.0,0.0
+5,Richmond City,Riverfront Developing Properties Special Service and Assessment Overlay,0.022,0.0,0.0,0.0
+5,Richmond City,Riverfront Developed Canal Properties Special Service and Assessment Overlay,0.075,0.0,0.0,0.0
+5,Roanoke City,Downtown,1.32,0.0,0.0,0.0
+5,Roanoke City,Williamson,1.32,0.0,0.0,0.0
+5,Staunton,Downtown Service District (DSD),0.15,0.0,0.0,0.0
+5,Suffolk,Downtown Business District,1.175,0.0,0.0,0.0
+5,Suffolk,Route 17,1.31,0.0,0.0,0.0
+5,Virginia Beach,D021 PA SBD SSD,0.01,0.0,0.0,0.0
+5,Virginia Beach,D042 Bayside CBDS TIF SSD,0.45,0.0,0.0,0.0
+5,Virginia Beach,D044 Lynn CBDS TIF SSD,0.45,0.0,0.0,0.0
+5,Virginia Beach,D051 Shadowlawn AD SSD,0.159,0.0,0.0,0.0
+5,Virginia Beach,D052 Harbor Point NH Dredging SSD,0.12,0.0,0.0,0.0
+5,Virginia Beach,D081 Old Donation Creek Dredging Area SSD,0.184,0.0,0.0,0.0
+5,Virginia Beach,D082 Shilling Point SSD,0.58,0.0,0.0,0.0
+5,Virginia Beach,D083 Lynn Chesopeian Colony Dredging SSD,0.291,0.0,0.0,0.0
+5,Virginia Beach,D084 Gills Cove NH Dredging SSD,0.16,0.0,0.0,0.0
+5,Virginia Beach,D085 Hurds Cove NH Dredging SSD,0.438,0.0,0.0,0.0
+5,Virginia Beach,D091 Bayville Creek Area Dredging SSD,0.472,0.0,0.0,0.0
+5,Williamsburg,Quarterpath Community Development Authority,0.878,0.0,0.0,0.0
+5,Winchester,Primary Downtown,0.23,0.0,0.0,0.0
+5,Winchester,Secondary Downtown,0.13,0.0,0.0,0.0

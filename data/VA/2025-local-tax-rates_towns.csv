@@ -1,0 +1,191 @@
+town,county,real_estate,tpp,mach_tools,merch_cap
+Abingdon,Washington,0.19,0.76,0.76,0.0
+Accomac,Accomack,0.17,0.0,0.0,0.0
+Alberta,Brunswick,0.35,1.9,1.9,0.0
+Altavista,Campbell,0.2,2.0,2.0,0.0
+Amherst,Amherst,0.0,0.0,0.0,0.0
+Appalachia,Wise,0.53,0.7,0.0,0.0
+Appomattox,Appomattox,0.11,0.45,0.45,0.0
+Ashland,Hanover,0.1,0.7,0.7,0.0
+Bedford,Bedford,0.28,1.06,0.0,0.0
+Belle Haven,Bedford,0.068,0.0,0.0,0.0
+Berryville,Clarke,0.139,1.25,1.3,0.0
+Big Stone Gap,Wise,0.44,0.62,0.62,0.0
+Blacksburg,Montgomery,0.26,0.0,0.0,0.0
+Blackstone,Nottoway,0.17,0.57,0.57,0.0
+Bloxom,Accomack,0.16,0.5,0.0,0.0
+Bluefield,Tazewell,0.188,0.6,0.6,0.0
+Boones Mill,Franklin,0.12,0.4,0.4,0.4
+Bowling Green,Caroline,0.13,0.72,0.72,0.72
+Boyce,Clarke,0.025,0.6,0.0,0.0
+Boydton,Mecklenburg,0.33,0.88,0.0,0.0
+Boykins,Southampton,0.17,1.2,0.0,0.0
+Branchville,Southampton,0.18,0.62,0.0,0.0
+Bridgewater,Rockingham,0.0,0.75,0.0,0.0
+Broadway,Rockingham,0.1,0.61,0.4,0.0
+Brodnax,"Brunswick, Mecklenburg",0.37,2.2,0.0,0.0
+Brookneal,Campbell,0.17,1.7,1.7,0.0
+Buchanan,Botetourt,0.143,0.32,0.1,0.32
+Burkeville,Nottoway,0.22,1.12,1.12,0.0
+Cape Charles,Northampton,0.148,1.0,1.0,0.0
+Capron,Southampton,0.03,1.0,0.0,0.0
+Cedar Bluff,Tazewell,0.19,0.42,0.42,0.0
+Charlotte C.H.,Charlotte,0.11,0.5,1.0,1.0
+Chase City,Mecklenburg,0.38,1.65,0.68,1.65
+Chatham,Pittsylvania,0.19,4.5,2.25,2.25
+Cheriton,Northampton,0.0,0.0,0.0,0.0
+Chilhowie,Smyth,0.17,0.35,0.35,0.0
+Chincoteague,Accomack,0.046,0.72,0.0,0.0
+Christiansburg,Montgomery,0.14,0.45,0.45,0.0
+Claremont,Surry,0.05,0.6,0.0,0.0
+Clarksville,Mecklenburg,0.28,1.65,0.38,0.0
+Cleveland,Russell,0.15,0.5,0.0,0.0
+Clifton,Fairfax,0.0,0.0,0.0,0.0
+Clifton Forge,Alleghany,0.165,3.65,3.65,3.65
+Clinchco,Dickenson,0.0,0.0,0.0,0.0
+Clinchport,Scott,0.15,0.0,0.0,0.0
+Clintwood,Dickenson,0.15,0.4,0.4,0.0
+Coeburn,Wise,0.2,0.4,0.4,0.0
+Colonial Beach,Westmoreland,0.78,3.2,3.2,0.0
+Courtland,Southampton,0.14,1.14,0.0,0.0
+Craigsville,Augusta,0.0,0.0,0.0,0.0
+Crewe,Nottoway,0.3,0.9,0.9,0.0
+Culpeper,Culpeper,0.061,1.0,0.8,0.0
+Damascus,Washington,0.33,0.52,0.52,0.52
+Dayton,Rockingham,0.11,0.0,0.0,0.0
+Dendron,Surry,0.05,0.6,0.0,0.0
+Dillwyn,Buckingham,0.12,0.35,0.35,0.35
+Drakes Branch,Charlotte,0.26,0.37,0.37,1.1
+Dublin,Pulaski,0.24,0.5,0.5,0.0
+Duffield,Scott,0.0,0.0,0.0,0.0
+Dumfries,Prince William,0.19,0.0,0.0,0.0
+Dungannon,Scott,0.12,0.0,0.0,0.0
+Eastville,Northampton,0.045,0.1,0.0,0.0
+Edinburg,Shenandoah,0.19,1.08,1.08,0.0
+Elkton,Rockingham,0.11,0.46,0.46,0.0
+Exmore,Northampton,0.093,0.49,0.49,0.0
+Farmville,"P. Edward, Cumberland",0.22,1.5,0.0,0.0
+Fincastle,Botetourt,0.0,0.0,0.0,0.0
+Floyd,Floyd,0.058,0.25,0.0,0.0
+Fries,Grayson,0.36,2.25,2.25,0.0
+Front Royal,Warren,0.068,0.068,0.64,0.0
+Gate City,Scott,0.33,0.0,0.0,0.0
+Glade Spring,Washington,0.2,0.35,0.2,0.0
+Glasgow,Rockbridge,0.185,0.815,0.0,0.0
+Glen Lyn,Giles,0.0,0.0,0.0,0.0
+Gordonsville,Orange,0.117,0.99,0.24,0.0
+Goshen,Rockbridge,0.0,0.0,0.0,0.0
+Gretna,Pittsylvania,0.16,2.25,2.25,0.0
+Grottoes,"Augusta, Rockingham",0.1,0.38,0.38,0.0
+Grundy,Buchanan,0.22,0.5,0.5,0.5
+Halifax,Halifax,0.21,1.9,0.5,0.0
+Hallwood,Accomack,0.15,0.24,0.0,0.0
+Hamilton,Loudoun,0.29,1.25,0.0,0.0
+Haymarket,Prince William,0.098,0.0,0.0,0.0
+Haysi,Dickenson,0.15,0.4,0.4,0.0
+Herndon,Fairfax,0.27,0.0,0.0,0.0
+Hillsboro,Loudoun,0.22,0.0,0.0,0.0
+Hillsville,Carroll,0.18,0.72,0.72,0.0
+Honaker,Russell,0.25,0.0,0.0,0.0
+Hurt,Pittsylvania,0.135,3.75,0.0,0.0
+Independence,Grayson,0.15,0.63,0.63,0.63
+Iron Gate,Alleghany,0.1,0.5,0.5,0.0
+Irvington,Lancaster,0.022,0.0,0.0,0.0
+Ivor,Southampton,0.1,0.6,0.5,0.0
+Jarratt,"Greensville, Sussex",0.14,1.0,0.0,0.0
+Jonesville,Lee,0.35,0.25,0.0,0.0
+Keller,Accomack,0.25,0.25,0.25,0.0
+Kenbridge,Lunenburg,0.44,1.5,0.6,0.0
+Keysville,Charlotte,0.12,0.6,0.6,0.6
+Kilmarnock,"Lancaster, Northumberland",0.1,0.16,0.16,0.0
+La Crosse,Mecklenburg,0.31,1.05,0.3,0.0
+Lawrenceville,Brunswick,0.28,1.8,1.8,0.0
+Lebanon,Russell,0.1,0.66,0.75,0.0
+Leesburg,Loudoun,0.177,1.0,1.0,0.0
+Louisa,Louisa,0.164,0.71,0.71,0.0
+Lovettsville,Loudoun,0.145,0.0,0.0,0.0
+Luray,Page,0.28,0.62,0.62,0.0
+Madison,Madison,0.083,0.0,0.0,0.0
+Marion,Smyth,0.15,0.4,0.4,0.0
+McKenney,Dinwiddie,0.12,0.6,0.0,0.0
+Melfa,Accomack,0.066,0.0,0.0,0.0
+Middleburg,Loudoun,0.12,1.0,1.0,0.0
+Middletown,Frederick,0.1,1.25,0.0,0.0
+Mineral,Louisa,0.2,0.48,0.0,0.0
+Monterey,Highland,0.17,1.4,1.4,1.4
+Montross,Westmoreland,0.05,0.0,0.0,0.0
+Mount Crawford,Rockingham,0.07,0.2,0.0,0.0
+Mount Jackson,Shenandoah,0.13,0.85,0.85,0.85
+Narrows,Giles,0.51,1.153,0.96,0.0
+Nassawadox,Northampton,0.11,0.0,0.0,0.0
+New Castle,Craig,0.04,0.0,0.0,0.5
+New Market,Shenandoah,0.15,0.85,0.85,0.0
+Newsoms,Southampton,0.104,0.0,0.0,0.0
+Nickelsville,Scott,0.11,0.0,0.0,0.0
+Occoquan,"Fairfax, Prince William",0.116,0.0,0.0,0.0
+Onancock,Accomack,0.28,0.0,0.0,0.0
+Onley,Accomack,0.066,0.3,0.0,0.0
+Orange,Orange,0.13,0.62,0.066,0.0
+Painter,Accomack,,,,
+Pamplin City - APX,"Appomattox, P. Edward",0.34,0.9,0.9,0.0
+Pamplin City - PE,"Appomattox, P. Edward",0.31,0.9,0.9,0.0
+Parksley,Accomack,0.33,1.3,1.3,0.0
+Pearisburg,Giles,0.335,0.938,0.938,0.0
+Pembroke,Giles,0.326,0.625,0.313,0.0
+Pennington Gap,Lee,0.21,0.25,0.25,0.0
+Phenix,Charlotte,0.06,0.17,0.5,0.5
+Pocahontas,Tazewell,0.45,0.9,0.9,0.0
+Port Royal,Caroline,0.0,0.0,0.0,0.0
+Pound,Wise,0.445,0.49,0.0,0.0
+Pulaski,Pulaski,0.36,0.8,0.36,0.0
+Purcellville,Loudoun,0.192,1.05,0.55,0.0
+Quantico,Prince William,0.2,0.0,0.0,0.0
+Remington,Fauquier,0.125,1.1,0.0,0.0
+Rich Creek,Giles,0.2,0.575,0.626,0.0
+Richlands,Tazewell,0.19,0.0,0.0,0.0
+Ridgeway,Henry,0.01,0.11,0.11,0.0
+Rocky Mount,Franklin,0.13,0.51,0.17,0.0
+Round Hill,Loudoun,0.066,1.15,0.0,0.0
+Rural Retreat,Wythe,0.171,0.45,0.15,0.0
+St. Paul,Wise,0.2,0.31,0.0,0.0
+Saltville,"Smyth, Washington",0.22,1.26,1.26,0.0
+Saxis,Accomack,0.17,0.5,0.0,0.0
+Scottsburg,Halifax,0.13,0.14,0.0,0.0
+Scottsville,"Albemarle, Fluvanna",0.0,0.0,0.0,0.0
+Shenandoah,Page,0.34,0.6,0.6,0.0
+Smithfield,Isle of Wight,0.16,1.0,0.375,0.0
+South Boston,Halifax,0.26,2.0,0.31,0.0
+South Hill,Mecklenburg,0.31,1.5,0.38,0.0
+Stanardsville,Greene,0.0,0.0,0.0,0.0
+Stanley,Page,0.26,0.75,0.75,0.0
+Stephens City,Frederick,0.15,0.0,1.0,1.0
+Stony Creek,Sussex,0.06,0.6,0.0,0.0
+Strasburg,Shenandoah,0.2,1.11,0.86,0.0
+Stuart,Patrick,0.172,0.172,0.172,0.0
+Surry,Surry,0.0,0.0,0.0,0.0
+Tangier,Accomack,0.4,0.0,0.0,0.0
+Tappahannock,Essex,0.09,1.4,0.4,0.0
+Tazewell,Tazewell,0.29,0.6,0.6,0.0
+The Plains,Fauquier,0.04,0.5,0.0,0.0
+Timberville,Rockingham,0.115,0.3,0.3,0.0
+Toms Brook,Shenandoah,0.11,0.5,0.0,0.0
+Troutdale,Grayson,0.0,0.0,0.0,0.0
+Troutville,Botetourt,0.0,0.0,0.0,0.0
+Urbanna,Middlesex,0.21,0.37,0.37,0.0
+Victoria,Lunenburg,0.18,0.98,0.75,0.0
+Vienna,Fairfax,0.195,0.0,0.0,0.0
+Vinton,Roanoke,0.07,1.0,1.0,0.0
+Virgilina,Halifax,0.2,0.3,0.0,0.0
+Wachapreague,Accomack,0.09,0.0,0.0,0.0
+Wakefield,Sussex,0.12,0.86,0.86,0.0
+Warrenton,Fauquier,0.055,1.0,1.0,0.0
+Warsaw,Richmond,0.13,0.8,0.8,0.0
+Washington,Rappahannock,0.0,0.0,0.0,0.0
+Waverly,Sussex,0.25,1.85,1.06,0.0
+Weber City,Scott,0.2,0.0,0.0,0.0
+West Point,King William,0.56,3.49,2.37,0.0
+White Stone,Lancaster,0.0,0.0,0.0,0.0
+Windsor,Isle of Wight,0.15,0.5,0.25,0.5
+Wise,Wise,0.315,0.63,0.0,0.0
+Woodstock,Shenandoah,0.16,0.9,0.9,0.0
+Wytheville,Wythe,0.2,0.38,0.33,0.0
