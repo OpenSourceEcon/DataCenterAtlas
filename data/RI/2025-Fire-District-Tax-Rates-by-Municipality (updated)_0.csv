@@ -1,0 +1,40 @@
+municipality,fire_district,non_fire_service,res_rate,comm_rate,pp_rate
+Burrillville,East Burrillville,0,1.74,,1.74
+Burrillville,Harrisville,0,,,
+Burrillville,Pascoag,0,1.5,1.5,1.5
+Charlestown,Charlestown,0,,,
+Charlestown,Dunn's Corners,0,0.3473,0.0,0.0
+Charlestown,Quonochontaug,0,1.275,,
+Charlestown,Shady Harbor,0,,,
+Coventry,Central Coventry,0,1.605,2.409,1.516
+Coventry,Coventry,0,2.025,3.037,2.82
+Coventry,Hopkins Hill Road,0,1.98,2.97,1.95
+Coventry,Western Coventry,0,1.693,1.693,1.58
+Cumberland,Cumberland,0,1.723,1.723,1.614
+Exeter,Exeter,0,1.62,1.62,1.628
+Glocester,Chepachet,0,0.98,0.0,0.98
+Glocester,Harmony,0,1.65,1.65,1.44
+Glocester,West Glocester,0,1.2,1.93,1.15
+Hopkinton,Hope Valley/Wyoming,0,0.89,0.089,0.85
+Lincoln,Lime Rock,0,1.65,1.65,2.05
+Lincoln,Lincoln Fire District,0,1.09,2.12,3.15
+Lincoln,Manville,0,1.29,0.0,1.36
+Lincoln,Quinnville,0,0.95,0.95,1.33
+Narragansett,Bonnet Shores,1,0.4695,0.0,0.0
+North Kingstown,Pojac Point,1,0.89,0.0,0.0
+Portsmouth,Portsmouth Water & Fire,1,0.24,0.0,0.0
+Richmond,Hope Valley/Wyoming,0,0.895,0.895,0.85
+Richmond,Richmond-Carolina,0,0.95,0.95,0.95
+South Kingstown,Indian Lake Shores,0,,,
+South Kingstown,Kingston,0,0.645,0.645,0.75
+South Kingstown,Union,0,0.45,0.0,0.45
+Tiverton,North Tiverton,1,0.78,0.78,0.78
+Tiverton,Stone Bridge,1,,,
+Warwick,Buttonwoods,1,,,
+Westerly,Bradford,0,0.39,0.39,
+Westerly,Dunn's Corners,0,0.3473,0.0,0.0
+Westerly,Misquamicut,0,0.93,0.0,0.0
+Westerly,Shelter Harbor,0,1.48,1.48,
+Westerly,Watch Hill,0,0.505,0.505,
+Westerly,Weekapaug,0,,,
+Westerly,Westerly,0,0.51,0.51,0.0

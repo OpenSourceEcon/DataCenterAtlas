@@ -1,6 +1,6 @@
 [project]
 name = "datacenteratlas"
-version = "0.0.2"
+version = "0.0.3"
 description = "Data, code, and images for DataCenterAtlas.org"
 readme = "README.md"
 license = "CCO-1.0"

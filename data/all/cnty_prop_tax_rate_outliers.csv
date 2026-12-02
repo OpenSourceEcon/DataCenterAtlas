@@ -1,42 +1,48 @@
 state,county_name,avg_eff_prop_tax_rate,reason,case3_peer_check
-AK,Aleutians East,0.0,"outside other states' 2xIQR log fence [0.0604%, 15.2786%]; outside 0.2%-3.5% plausibility range",
-AK,Bethel,0.0,"outside other states' 2xIQR log fence [0.0604%, 15.2786%]; outside 0.2%-3.5% plausibility range",
-AK,Copper River,0.0,"outside other states' 2xIQR log fence [0.0604%, 15.2786%]; outside 0.2%-3.5% plausibility range",
-AK,Denali,0.0,"outside other states' 2xIQR log fence [0.0604%, 15.2786%]; outside 0.2%-3.5% plausibility range",
+AK,Aleutians East,0.0,"outside other states' 2xIQR log fence [0.0717%, 12.9005%]; outside 0.2%-3.5% plausibility range",
+AK,Bethel,0.0,"outside other states' 2xIQR log fence [0.0717%, 12.9005%]; outside 0.2%-3.5% plausibility range",
+AK,Copper River,0.0,"outside other states' 2xIQR log fence [0.0717%, 12.9005%]; outside 0.2%-3.5% plausibility range",
+AK,Denali,0.0,"outside other states' 2xIQR log fence [0.0717%, 12.9005%]; outside 0.2%-3.5% plausibility range",
 AK,Haines,0.0015722730000000001,outside 0.2%-3.5% plausibility range,
-AK,Hoonah-Angoon,0.0002166821623365301,"outside other states' 2xIQR log fence [0.0604%, 15.2786%]; outside 0.2%-3.5% plausibility range",
-AK,Kusilvak,0.0,"outside other states' 2xIQR log fence [0.0604%, 15.2786%]; outside 0.2%-3.5% plausibility range",
-AK,Lake and Peninsula,0.0,"outside other states' 2xIQR log fence [0.0604%, 15.2786%]; outside 0.2%-3.5% plausibility range",
-AK,Northwest Arctic,0.0,"outside other states' 2xIQR log fence [0.0604%, 15.2786%]; outside 0.2%-3.5% plausibility range",
+AK,Hoonah-Angoon,0.0002166821623365301,"outside other states' 2xIQR log fence [0.0717%, 12.9005%]; outside 0.2%-3.5% plausibility range",
+AK,Kusilvak,0.0,"outside other states' 2xIQR log fence [0.0717%, 12.9005%]; outside 0.2%-3.5% plausibility range",
+AK,Lake and Peninsula,0.0,"outside other states' 2xIQR log fence [0.0717%, 12.9005%]; outside 0.2%-3.5% plausibility range",
+AK,Northwest Arctic,0.0,"outside other states' 2xIQR log fence [0.0717%, 12.9005%]; outside 0.2%-3.5% plausibility range",
 AK,Petersburg,0.0016283699999999999,outside 0.2%-3.5% plausibility range,
-AK,Prince of Wales-Hyder,0.00019334462761506278,"outside other states' 2xIQR log fence [0.0604%, 15.2786%]; outside 0.2%-3.5% plausibility range",
+AK,Prince of Wales-Hyder,0.00019334462761506278,"outside other states' 2xIQR log fence [0.0717%, 12.9005%]; outside 0.2%-3.5% plausibility range",
 AK,Skagway,0.0009075612,outside 0.2%-3.5% plausibility range,
-AK,Southeast Fairbanks,0.0,"outside other states' 2xIQR log fence [0.0604%, 15.2786%]; outside 0.2%-3.5% plausibility range",
+AK,Southeast Fairbanks,0.0,"outside other states' 2xIQR log fence [0.0717%, 12.9005%]; outside 0.2%-3.5% plausibility range",
 AK,Wrangell,0.0016099436000000002,outside 0.2%-3.5% plausibility range,
 AK,Yakutat,0.0012745996,outside 0.2%-3.5% plausibility range,
-AK,Yukon-Koyukuk,0.00013759134117647057,"outside other states' 2xIQR log fence [0.0604%, 15.2786%]; outside 0.2%-3.5% plausibility range",
-HI,Kalawao,0.00141,outside 0.2%-3.5% plausibility range,"inside the other 9 case 3 states' 2xIQR log fence [0.0756%, 1.8483%]"
-HI,Kauai,0.00162,outside 0.2%-3.5% plausibility range,"inside the other 9 case 3 states' 2xIQR log fence [0.0756%, 1.8483%]"
-HI,Maui,0.00141,outside 0.2%-3.5% plausibility range,"inside the other 9 case 3 states' 2xIQR log fence [0.0756%, 1.8483%]"
-ND,Billings,0.0011167812593116397,outside 0.2%-3.5% plausibility range,"inside the other 9 case 3 states' 2xIQR log fence [0.0736%, 1.9559%]"
-ND,Burke,0.001684970358999464,outside 0.2%-3.5% plausibility range,"inside the other 9 case 3 states' 2xIQR log fence [0.0736%, 1.9559%]"
-ND,Dunn,0.0012884682127473962,outside 0.2%-3.5% plausibility range,"inside the other 9 case 3 states' 2xIQR log fence [0.0736%, 1.9559%]"
-ND,McKenzie,0.0012068991772405562,outside 0.2%-3.5% plausibility range,"inside the other 9 case 3 states' 2xIQR log fence [0.0736%, 1.9559%]"
-ND,Mercer,0.001985728782874706,outside 0.2%-3.5% plausibility range,"inside the other 9 case 3 states' 2xIQR log fence [0.0736%, 1.9559%]"
-ND,Mountrail,0.0011786361817974775,outside 0.2%-3.5% plausibility range,"inside the other 9 case 3 states' 2xIQR log fence [0.0736%, 1.9559%]"
-ND,Oliver,0.0019355611756511637,outside 0.2%-3.5% plausibility range,"inside the other 9 case 3 states' 2xIQR log fence [0.0736%, 1.9559%]"
-ND,Slope,0.0016476624572628062,outside 0.2%-3.5% plausibility range,"inside the other 9 case 3 states' 2xIQR log fence [0.0736%, 1.9559%]"
-ND,Williams,0.0017302015942446012,outside 0.2%-3.5% plausibility range,"inside the other 9 case 3 states' 2xIQR log fence [0.0736%, 1.9559%]"
-NH,Carroll,0.0015031346409787995,outside 0.2%-3.5% plausibility range,"inside the other 9 case 3 states' 2xIQR log fence [0.0747%, 1.8636%]"
-PA,Bedford,0.0017916906011701346,outside 0.2%-3.5% plausibility range,"inside the other 9 case 3 states' 2xIQR log fence [0.0826%, 1.8415%]"
-PA,Butler,0.0019352763035535205,outside 0.2%-3.5% plausibility range,"inside the other 9 case 3 states' 2xIQR log fence [0.0826%, 1.8415%]"
-PA,Clarion,0.00192886246598158,outside 0.2%-3.5% plausibility range,"inside the other 9 case 3 states' 2xIQR log fence [0.0826%, 1.8415%]"
-PA,Fulton,0.001963538105274164,outside 0.2%-3.5% plausibility range,"inside the other 9 case 3 states' 2xIQR log fence [0.0826%, 1.8415%]"
-PA,Jefferson,0.0018747329556344035,outside 0.2%-3.5% plausibility range,"inside the other 9 case 3 states' 2xIQR log fence [0.0826%, 1.8415%]"
-PA,Juniata,0.001744233612911797,outside 0.2%-3.5% plausibility range,"inside the other 9 case 3 states' 2xIQR log fence [0.0826%, 1.8415%]"
-PA,Montour,0.0017862190473505787,outside 0.2%-3.5% plausibility range,"inside the other 9 case 3 states' 2xIQR log fence [0.0826%, 1.8415%]"
-PA,Snyder,0.0019471440811348537,outside 0.2%-3.5% plausibility range,"inside the other 9 case 3 states' 2xIQR log fence [0.0826%, 1.8415%]"
-PA,Sullivan,0.0018334785638909096,outside 0.2%-3.5% plausibility range,"inside the other 9 case 3 states' 2xIQR log fence [0.0826%, 1.8415%]"
+AK,Yukon-Koyukuk,0.00013759134117647057,"outside other states' 2xIQR log fence [0.0717%, 12.9005%]; outside 0.2%-3.5% plausibility range",
+DE,Kent,0.0011945046331590357,outside 0.2%-3.5% plausibility range,"inside the other 13 case 3 states' 2xIQR log fence [0.0699%, 2.5268%]"
+DE,Sussex,0.0005768044141566156,"outside other states' 2xIQR log fence [0.0707%, 12.9550%]; outside 0.2%-3.5% plausibility range","OUTSIDE the other 13 case 3 states' 2xIQR log fence [0.0699%, 2.5268%]"
+HI,Kalawao,0.00141,outside 0.2%-3.5% plausibility range,"inside the other 13 case 3 states' 2xIQR log fence [0.0718%, 2.4867%]"
+HI,Kauai,0.00162,outside 0.2%-3.5% plausibility range,"inside the other 13 case 3 states' 2xIQR log fence [0.0718%, 2.4867%]"
+HI,Maui,0.00141,outside 0.2%-3.5% plausibility range,"inside the other 13 case 3 states' 2xIQR log fence [0.0718%, 2.4867%]"
+MD,Baltimore city,0.04968,outside 0.2%-3.5% plausibility range,
+ND,Billings,0.0011167812593116397,outside 0.2%-3.5% plausibility range,"inside the other 13 case 3 states' 2xIQR log fence [0.0743%, 2.4638%]"
+ND,Burke,0.001684970358999464,outside 0.2%-3.5% plausibility range,"inside the other 13 case 3 states' 2xIQR log fence [0.0743%, 2.4638%]"
+ND,Dunn,0.0012884682127473962,outside 0.2%-3.5% plausibility range,"inside the other 13 case 3 states' 2xIQR log fence [0.0743%, 2.4638%]"
+ND,McKenzie,0.0012068991772405562,outside 0.2%-3.5% plausibility range,"inside the other 13 case 3 states' 2xIQR log fence [0.0743%, 2.4638%]"
+ND,Mercer,0.001985728782874706,outside 0.2%-3.5% plausibility range,"inside the other 13 case 3 states' 2xIQR log fence [0.0743%, 2.4638%]"
+ND,Mountrail,0.0011786361817974775,outside 0.2%-3.5% plausibility range,"inside the other 13 case 3 states' 2xIQR log fence [0.0743%, 2.4638%]"
+ND,Oliver,0.0019355611756511637,outside 0.2%-3.5% plausibility range,"inside the other 13 case 3 states' 2xIQR log fence [0.0743%, 2.4638%]"
+ND,Slope,0.0016476624572628062,outside 0.2%-3.5% plausibility range,"inside the other 13 case 3 states' 2xIQR log fence [0.0743%, 2.4638%]"
+ND,Williams,0.0017302015942446012,outside 0.2%-3.5% plausibility range,"inside the other 13 case 3 states' 2xIQR log fence [0.0743%, 2.4638%]"
+NH,Carroll,0.0015031346409787995,outside 0.2%-3.5% plausibility range,"inside the other 13 case 3 states' 2xIQR log fence [0.0701%, 2.5324%]"
+NJ,Cape May,0.0018292968721385985,outside 0.2%-3.5% plausibility range,"inside the other 13 case 3 states' 2xIQR log fence [0.0685%, 2.5735%]"
+PA,Bedford,0.0017916906011701346,outside 0.2%-3.5% plausibility range,"inside the other 13 case 3 states' 2xIQR log fence [0.0790%, 2.3891%]"
+PA,Butler,0.0019352763035535205,outside 0.2%-3.5% plausibility range,"inside the other 13 case 3 states' 2xIQR log fence [0.0790%, 2.3891%]"
+PA,Clarion,0.00192886246598158,outside 0.2%-3.5% plausibility range,"inside the other 13 case 3 states' 2xIQR log fence [0.0790%, 2.3891%]"
+PA,Fulton,0.001963538105274164,outside 0.2%-3.5% plausibility range,"inside the other 13 case 3 states' 2xIQR log fence [0.0790%, 2.3891%]"
+PA,Jefferson,0.0018747329556344035,outside 0.2%-3.5% plausibility range,"inside the other 13 case 3 states' 2xIQR log fence [0.0790%, 2.3891%]"
+PA,Juniata,0.001744233612911797,outside 0.2%-3.5% plausibility range,"inside the other 13 case 3 states' 2xIQR log fence [0.0790%, 2.3891%]"
+PA,Montour,0.0017862190473505787,outside 0.2%-3.5% plausibility range,"inside the other 13 case 3 states' 2xIQR log fence [0.0790%, 2.3891%]"
+PA,Snyder,0.0019471440811348537,outside 0.2%-3.5% plausibility range,"inside the other 13 case 3 states' 2xIQR log fence [0.0790%, 2.3891%]"
+PA,Sullivan,0.0018334785638909096,outside 0.2%-3.5% plausibility range,"inside the other 13 case 3 states' 2xIQR log fence [0.0790%, 2.3891%]"
+RI,Kent,0.03516468817068604,outside 0.2%-3.5% plausibility range,
+RI,Providence,0.042352055452534884,outside 0.2%-3.5% plausibility range,
 SC,Abbeville,0.04057964683523917,outside 0.2%-3.5% plausibility range,
 SC,Allendale,0.06207762795377293,outside 0.2%-3.5% plausibility range,
 SC,Bamberg,0.05840587483588622,outside 0.2%-3.5% plausibility range,
@@ -66,7 +72,7 @@ SC,Sumter,0.03815923248974464,outside 0.2%-3.5% plausibility range,
 SC,Union,0.0371004521661256,outside 0.2%-3.5% plausibility range,
 SC,Williamsburg,0.040914601254129865,outside 0.2%-3.5% plausibility range,
 SC,York,0.04403407525422441,outside 0.2%-3.5% plausibility range,
-SD,Buffalo,0.0019461892650802757,outside 0.2%-3.5% plausibility range,"inside the other 9 case 3 states' 2xIQR log fence [0.0712%, 2.0294%]"
+SD,Buffalo,0.0019461892650802757,outside 0.2%-3.5% plausibility range,"inside the other 13 case 3 states' 2xIQR log fence [0.0727%, 2.5250%]"
 TX,Throckmorton,0.03640940159028985,outside 0.2%-3.5% plausibility range,
 VA,Albemarle,0.036030000000000006,outside 0.2%-3.5% plausibility range,
 VA,Alexandria city,0.044910000000000005,outside 0.2%-3.5% plausibility range,
@@ -105,12 +111,20 @@ VA,Sussex,0.043301580660158066,outside 0.2%-3.5% plausibility range,
 VA,Warren,0.03544813944782406,outside 0.2%-3.5% plausibility range,
 VA,Westmoreland,0.03708033781384733,outside 0.2%-3.5% plausibility range,
 VA,Winchester city,0.039990000000000005,outside 0.2%-3.5% plausibility range,
-WI,Burnett,0.0015548471740257509,outside 0.2%-3.5% plausibility range,"inside the other 9 case 3 states' 2xIQR log fence [0.0831%, 1.8358%]"
-WI,Door,0.0016234987268334063,outside 0.2%-3.5% plausibility range,"inside the other 9 case 3 states' 2xIQR log fence [0.0831%, 1.8358%]"
-WI,Forest,0.0018858699878644188,outside 0.2%-3.5% plausibility range,"inside the other 9 case 3 states' 2xIQR log fence [0.0831%, 1.8358%]"
-WI,Iron,0.0019625722622045503,outside 0.2%-3.5% plausibility range,"inside the other 9 case 3 states' 2xIQR log fence [0.0831%, 1.8358%]"
-WI,Oneida,0.0014924348527151866,outside 0.2%-3.5% plausibility range,"inside the other 9 case 3 states' 2xIQR log fence [0.0831%, 1.8358%]"
-WI,Sawyer,0.001476891959157795,outside 0.2%-3.5% plausibility range,"inside the other 9 case 3 states' 2xIQR log fence [0.0831%, 1.8358%]"
-WI,Vilas,0.0011822319836487733,outside 0.2%-3.5% plausibility range,"inside the other 9 case 3 states' 2xIQR log fence [0.0831%, 1.8358%]"
-WI,Washburn,0.0017660017800837605,outside 0.2%-3.5% plausibility range,"inside the other 9 case 3 states' 2xIQR log fence [0.0831%, 1.8358%]"
-WI,Waukesha,0.001974016798539071,outside 0.2%-3.5% plausibility range,"inside the other 9 case 3 states' 2xIQR log fence [0.0831%, 1.8358%]"
+WI,Burnett,0.0015548471740257509,outside 0.2%-3.5% plausibility range,"inside the other 13 case 3 states' 2xIQR log fence [0.0831%, 2.3215%]"
+WI,Door,0.0016234987268334063,outside 0.2%-3.5% plausibility range,"inside the other 13 case 3 states' 2xIQR log fence [0.0831%, 2.3215%]"
+WI,Forest,0.0018858699878644188,outside 0.2%-3.5% plausibility range,"inside the other 13 case 3 states' 2xIQR log fence [0.0831%, 2.3215%]"
+WI,Iron,0.0019625722622045503,outside 0.2%-3.5% plausibility range,"inside the other 13 case 3 states' 2xIQR log fence [0.0831%, 2.3215%]"
+WI,Oneida,0.0014924348527151866,outside 0.2%-3.5% plausibility range,"inside the other 13 case 3 states' 2xIQR log fence [0.0831%, 2.3215%]"
+WI,Sawyer,0.001476891959157795,outside 0.2%-3.5% plausibility range,"inside the other 13 case 3 states' 2xIQR log fence [0.0831%, 2.3215%]"
+WI,Vilas,0.0011822319836487733,outside 0.2%-3.5% plausibility range,"inside the other 13 case 3 states' 2xIQR log fence [0.0831%, 2.3215%]"
+WI,Washburn,0.0017660017800837605,outside 0.2%-3.5% plausibility range,"inside the other 13 case 3 states' 2xIQR log fence [0.0831%, 2.3215%]"
+WI,Waukesha,0.001974016798539071,outside 0.2%-3.5% plausibility range,"inside the other 13 case 3 states' 2xIQR log fence [0.0831%, 2.3215%]"
+WV,Barbour,0.001898496346128156,outside 0.2%-3.5% plausibility range,
+WV,Pendleton,0.001955519711872587,outside 0.2%-3.5% plausibility range,
+WV,Pocahontas,0.0018144002365253268,outside 0.2%-3.5% plausibility range,
+WV,Randolph,0.001955519802293086,outside 0.2%-3.5% plausibility range,
+WV,Summers,0.001955519829341374,outside 0.2%-3.5% plausibility range,
+WV,Tucker,0.0017815673822485553,outside 0.2%-3.5% plausibility range,
+WV,Upshur,0.0019555163022531093,outside 0.2%-3.5% plausibility range,
+WV,Webster,0.0019566659519091407,outside 0.2%-3.5% plausibility range,
