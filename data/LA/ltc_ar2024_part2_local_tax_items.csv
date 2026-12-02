@@ -1,0 +1,2614 @@
+parish,category,subgroup,tax_name,mills,amount,pdf_text_line
+ACADIA,parish,,Parish Tax Out,4.12,1485785.57,3079
+ACADIA,parish,,Parish Tax In,2.06,276569.91,3081
+ACADIA,parish,,Library Maintenance,4.07,2014198.21,3083
+ACADIA,parish,,Health Unit,2.03,1004623.57,3085
+ACADIA,parish,,Law Enforcement Regular,7.42,3672050.72,3087
+ACADIA,parish,,Senior Citizen Programs Maint,1.44,712617.18,3089
+ACADIA,parish,,Assessor,3.61,1786535.62,3091
+ACADIA,road,,Road Maintenance,3.05,1509442.48,3095
+ACADIA,school,,Consolidated School,4.93,2439790.93,3099
+ACADIA,school,,School #45 Tax,4.81,2380395.03,3101
+ACADIA,school,,Ward 5 School #7 (M),13.19,394941.97,3103
+ACADIA,school,,CP School #6 (AF),9.67,829367.17,3105
+ACADIA,school,,Cons. School #8 (M),9.76,953630.81,3107
+ACADIA,school,,School #7 (B),10.23,595617.0,3109
+ACADIA,school,,School #7 (M) -1,6.05,352248.23,3111
+ACADIA,school,,School #7 (M) -2,5.97,347589.42,3113
+ACADIA,school,,School Tax (M),14.41,7131298.54,3115
+ACADIA,drainage,,Ward 1 Drainage (M),7.68,511549.18,3119
+ACADIA,drainage,,Ward 2 Drainage #1 (M),10.0,225472.61,3121
+ACADIA,drainage,,Ward 2 Drainage #2 (M),9.03,123058.84,3123
+ACADIA,drainage,,ILP Drainage (M),4.97,78789.02,3125
+ACADIA,drainage,,Pla/Wilk. Drainage,5.12,174340.2,3127
+ACADIA,drainage,,Mallet Drainage (M),4.94,376834.32,3129
+ACADIA,drainage,,Egan Drainage #1 (M),7.0,58053.61,3131
+ACADIA,drainage,,Ward 5 Drainage (M),8.4,250712.76,3133
+ACADIA,drainage,,Ward 5 Drainage #2 (M),8.08,241163.05,3135
+ACADIA,drainage,,Ward 4 Drainage (M),6.26,58723.08,3137
+ACADIA,drainage,,Ward 6 Drainage (M),4.59,508548.11,3139
+ACADIA,drainage,,Can-Nez Drainage (M),5.88,626912.96,3141
+ACADIA,misc,,Timber Fee,80.0,6191.75,3145
+ACADIA,misc,,Fire District #6 (M),7.97,189618.26,3147
+ACADIA,misc,,Fire District #4 (M),8.0,570344.09,3149
+ACADIA,misc,,Fire District #1 (M) (New),3.03,34629.33,3151
+ACADIA,misc,,Fire District #2 (M),6.81,70885.6,3153
+ACADIA,misc,,Evangeline Fire District #3,,28075.0,3155
+ACADIA,misc,,Mire Fire Fee #7,,106450.0,3157
+ACADIA,misc,,Fire District #1 Fee,,47700.0,3159
+ACADIA,misc,,Lyons-Pt. Fire-#8,,63650.0,3161
+ACADIA,misc,,Fire District #1 (M),4.87,55655.56,3163
+ACADIA,misc,,Acadia-St. Landry Hospital (M),9.87,389144.68,3165
+ACADIA,misc,,Fire District #5 (M),4.72,140875.92,3167
+ACADIA,misc,,Iota Fire (M),10.21,146781.71,3169
+ACADIA,misc,,Iota Fire (M1),11.07,159144.91,3171
+ACADIA,misc,,Harbor/Terminal,4.01,119683.0,3173
+ACADIA,misc,,Acadia Evangeline Fire (M),1.0,62305.56,3175
+ACADIA,misc,,Basile Ath. (M),2.0,116445.1,3177
+ACADIA,misc,,Acadia Evangeline Fire 2 (M),3.97,247352.35,3179
+ACADIA,misc,,Coop. Ext. (M),2.03,1004623.57,3181
+ACADIA,misc,,Acadia Fire 3 Evan,6.21,269466.51,3183
+ACADIA,misc,,Acadia Fire #9 (M),9.47,503433.77,3185
+ACADIA,misc,,Acadia Fire #10 (CP),,141000.0,3187
+ACADIA,misc,,Acadia Fire #11,,155200.0,3189
+ALLEN,parish,,Parish Tax Inside,1.64,52174.49,3209
+ALLEN,parish,,Parish Library,10.81,343906.24,3211
+ALLEN,parish,,Law Enforcement,10.87,345815.06,3213
+ALLEN,parish,,Special Law Enforcement,6.47,205834.72,3223
+ALLEN,parish,,Courthouse & Jail,4.0,127254.85,3225
+ALLEN,parish,,Assessment District,5.25,167021.99,3227
+ALLEN,parish,,Mosquito Tax,8.0,254509.7,3229
+ALLEN,parish,,Parish Tax Out,3.29,376601.39,3231
+ALLEN,parish,,Parish Library,10.81,1237404.56,3233
+ALLEN,parish,,Law Enforcement,10.87,1244272.66,3235
+ALLEN,parish,,Special Law Enforcement,6.47,740611.24,3237
+ALLEN,parish,,Courthouse & Jail,4.0,457874.03,3239
+ALLEN,parish,,Assessment District,5.25,600959.66,3241
+ALLEN,parish,,Mosquito Tax,8.0,915748.06,3243
+ALLEN,road,,Road District #1,11.86,140283.59,3247
+ALLEN,road,,Road District #1 Maintenance,22.03,260577.36,3249
+ALLEN,road,,Road District #2 Maint,11.32,408343.07,3251
+ALLEN,road,,Road District #2 Maint,7.48,269823.86,3253
+ALLEN,road,,Road District #2 Bridges,5.66,204171.53,3255
+ALLEN,road,,Road District #4 Mainteance,30.19,196807.73,3257
+ALLEN,road,,Road District #4 Mainteance,21.14,137811.04,3259
+ALLEN,road,,Road District #5,5.3,393784.15,3261
+ALLEN,road,,Road District #5,8.69,645657.4,3263
+ALLEN,road,,Road District #3 Maint,10.89,170061.19,3265
+ALLEN,road,,Road District #3 Maint,10.95,170998.17,3267
+ALLEN,road,,Road District #3 Maint,37.62,587484.13,3269
+ALLEN,road,,Sub Road District 5A,2.78,206180.56,3271
+ALLEN,road,,Sub Road District 1,8.17,18401.49,3273
+ALLEN,school,,Parish School Const. In,4.28,136162.69,3277
+ALLEN,school,,Special Parish School In,5.15,163840.62,3279
+ALLEN,school,,Parish School Const. Out,4.28,489925.21,3281
+ALLEN,school,,Special Parish School Out,5.15,589512.81,3283
+ALLEN,school,,School Ward 1 Construction,14.22,168198.32,3285
+ALLEN,school,,School Ward 1 Construction,5.73,67776.12,3287
+ALLEN,school,,School Ward 1 Bond,17.0,201080.98,3289
+ALLEN,school,,School District #25 Construction,7.57,238982.14,3291
+ALLEN,school,,School District #25 Construction,5.65,178368.44,3293
+ALLEN,school,,School District #25 Bond,18.0,568253.44,3295
+ALLEN,school,,School District #25 Bond,16.5,520898.99,3297
+ALLEN,school,,School District #22 Maintenance,12.04,54167.38,3299
+ALLEN,school,,School District #22 Bond,19.5,87729.55,3301
+ALLEN,school,,School District #3 Construction,8.74,136485.99,3303
+ALLEN,school,,School District #3 Maintenance,9.81,153195.37,3305
+ALLEN,school,,School District #3 Bond,18.0,281092.43,3307
+ALLEN,school,,School District #4A Ctr,12.66,82529.97,3309
+ALLEN,school,,School District #4A Ctr,12.07,78683.79,3311
+ALLEN,school,,School District #4A Ctr,23.08,150457.48,3313
+ALLEN,school,,School District #4A BD,24.75,161344.13,3315
+ALLEN,school,,School District #5 Construction,12.63,898237.23,3317
+ALLEN,school,,School District #5 Construction,7.6,540506.96,3319
+ALLEN,school,,School District #5 Bond,7.75,551174.86,3321
+ALLEN,school,,School District #1 Maintenance,23.11,73437.71,3323
+ALLEN,school,,School District #1 Construction,41.87,133052.22,3325
+ALLEN,school,,School District #1 Construction,24.66,78363.21,3327
+ALLEN,drainage,,Kinder Drainage District #2,3.69,92988.2,3331
+ALLEN,drainage,,Bayou Blue Drainage,13.89,175883.94,3333
+ALLEN,misc,,Ambulance Service,9.52,599678.05,3337
+ALLEN,misc,,Hospital Service District,2.97,187083.21,3339
+ALLEN,misc,,Hospital Service District,11.7,736994.46,3341
+ALLEN,misc,,Recreation District #2,4.61,166294.37,3343
+ALLEN,misc,,Oakdale Recreation District,2.96,214473.37,3345
+ALLEN,misc,,Elizabeth Recreation District,10.74,30086.44,3347
+ALLEN,misc,,Oberlin Recreation District,5.8,68603.87,3349
+ALLEN,misc,,Reeves Recreation District-Maint,5.44,84952.32,3351
+ALLEN,misc,,Reeves Recreation District-Maint,2.97,46380.22,3353
+ALLEN,misc,,Reeves Recreation District-Bond,9.8,153039.11,3355
+ALLEN,misc,,Forest Tax,,21200.2,3357
+ALLEN,misc,,Fire District #2 Maintenance,8.91,139140.67,3359
+ALLEN,misc,,Fire District #4 Maintenance,6.88,217462.07,3361
+ALLEN,misc,,Fire District #1,6.47,27793.87,3363
+ALLEN,misc,,Fire District #3,10.79,70339.98,3365
+ALLEN,misc,,Fire District #5 Bond,7.71,91196.21,3367
+ALLEN,misc,,Fire District #5 Maint,13.05,154359.34,3369
+ALLEN,misc,,Fire District #6 Maint,11.09,603736.61,3371
+ASCENSION,parish,,Parish Assessment District,1.78,3748178.53,3400
+ASCENSION,parish,,Parish Library,5.35,11644623.84,3402
+ASCENSION,parish,,Mental Health,1.98,4169322.13,3404
+ASCENSION,parish,,Parish Tax,2.71,5129612.64,3406
+ASCENSION,parish,,Parish Law Enforcement,14.48,30490792.01,3408
+ASCENSION,parish,,Parish Tax Donaldsonville,1.35,33445.71,3410
+ASCENSION,parish,,Parish Tax Gonzales,1.35,253937.25,3412
+ASCENSION,parish,,Health,1.98,4169322.13,3414
+ASCENSION,parish,,Parish Council on Aging,1.5,3158576.18,3416
+ASCENSION,school,,Parish School 2005 Bond,3.0,6317156.41,3420
+ASCENSION,school,,Parish School 2009 Bond,2.38,5011607.93,3422
+ASCENSION,school,,Parish School 2016 Bond,3.12,6569838.97,3424
+ASCENSION,school,,Parish School 2020 Bond,6.58,13855626.53,3426
+ASCENSION,school,,Parish School Facilities,4.0,8422871.21,3428
+ASCENSION,school,,School Constitutional,3.61,7601636.31,3430
+ASCENSION,school,,School General Operating,7.4,15582319.62,3432
+ASCENSION,school,,Parish School Buildings,2.5,5264292.27,3434
+ASCENSION,school,,Parish School Technology,8.0,16845743.44,3436
+ASCENSION,school,,Parish School Salaries,21.0,44220076.67,3438
+ASCENSION,levee,,Atchafalaya Levee District,3.89,105641.92,3442
+ASCENSION,levee,,Lafourche Basin Levee District,3.75,552839.42,3444
+ASCENSION,levee,,Ponchartrain Levee District,3.53,6816909.97,3446
+ASCENSION,drainage,,East Ascension Drainage,4.88,9423948.43,3450
+ASCENSION,drainage,,West Ascension Drainage,5.26,918296.76,3452
+ASCENSION,drainage,,West Ascension Drainage #2,4.56,796089.93,3454
+ASCENSION,misc,,Forestry Tax,,1997.47,3458
+ASCENSION,misc,,Prairieville Fire District,9.62,3318138.1,3460
+ASCENSION,misc,,Prairieville Fire District #2,9.62,3318138.1,3462
+ASCENSION,misc,,Bayou Lafourche Fresh Water,2.11,76921.67,3464
+ASCENSION,misc,,Gonzales General Fund,5.28,1121563.92,3466
+ASCENSION,misc,,Gonzales Fire Dept,3.27,694604.4,3468
+ASCENSION,misc,,Juvenile Detention,0.98,2063607.13,3470
+ASCENSION,misc,,ACUD #1,9.88,419897.5,3472
+ASCENSION,misc,,Lighting District #1,4.63,50604.15,3474
+ASCENSION,misc,,Lighting District #2,1.01,129645.22,3476
+ASCENSION,misc,,Lighting District #3,4.68,64597.98,3478
+ASCENSION,misc,,Lighting District #4,4.15,20157.55,3480
+ASCENSION,misc,,Lighting District #5,4.61,43772.69,3482
+ASCENSION,misc,,Lighting District #6,4.73,1362417.25,3484
+ASCENSION,misc,,Lighting District #7,4.84,48287.01,3486
+ASCENSION,misc,,Parish Animal Shelter,0.98,2063607.13,3488
+ASCENSION,misc,,Brookstone SUBD Road,15.0,21808.49,3490
+ASCENSION,misc,,Cambre Oaks SUBD Road,15.0,20604.16,3492
+ASCENSION,misc,,Camellia Cove SUBD Road,15.0,7062.0,3494
+ASCENSION,misc,,Germany Oaks Sub. 2nd,15.0,28862.38,3496
+ASCENSION,misc,,Highland Trace SUBD Road,15.0,15426.04,3498
+ASCENSION,misc,,Pelican Crossing 5th,15.0,39708.56,3500
+ASCENSION,misc,,Riverton 1st Filing Road,15.0,29156.26,3502
+ASCENSION,misc,,Cottages @ Savannah,15.0,13482.57,3504
+ASCENSION,misc,,Pelican Point Victoria,15.0,1170.0,3506
+ASCENSION,misc,,Clare Court Subd. Road,15.0,5641.51,3508
+ASCENSION,misc,,Jamestown Crossing 1st,15.0,30892.63,3510
+ASCENSION,misc,,Jamestown Crossing 2nd,15.0,26765.41,3512
+ASCENSION,misc,,Belle Savanne SUBD Phase,15.0,18521.99,3514
+ASCENSION,misc,,Windsor Park SUBD Road,15.0,10737.83,3516
+ASCENSION,misc,,Forestwood SUBD Road,15.0,27849.07,3518
+ASCENSION,misc,,Villas at Rosewood Road,15.0,8432.95,3520
+ASSUMPTION,parish,,Parish Tax,4.41,1094772.54,3541
+ASSUMPTION,parish,,Special Law Enforcement #1,9.53,2365807.18,3543
+ASSUMPTION,parish,,Special Law Enforcement #2,10.0,2482484.23,3545
+ASSUMPTION,parish,,Special Law Enforcement #3,9.53,2365807.18,3547
+ASSUMPTION,parish,,BL. Fresh Water,2.11,523795.17,3557
+ASSUMPTION,parish,,Pub. Bldgs. & Gov. Fac,1.0,248240.36,3559
+ASSUMPTION,parish,,Council on Aging #1,3.5,868868.77,3561
+ASSUMPTION,parish,,Assessment District,4.78,1186626.04,3563
+ASSUMPTION,parish,,Council on Aging 2,1.0,248240.36,3565
+ASSUMPTION,parish,,LA Coop. Ext,1.0,248240.36,3567
+ASSUMPTION,parish,,Law Enforcement,4.25,1055049.55,3569
+ASSUMPTION,parish,,Consolidated Fire District,5.0,1241238.3,3571
+ASSUMPTION,parish,,Parish Library,2.0,496486.73,3573
+ASSUMPTION,school,,Constitutional,5.49,1362876.33,3577
+ASSUMPTION,school,,Maintenance Tax,6.12,1519276.56,3579
+ASSUMPTION,school,,Special Tax #2,20.81,5166048.19,3581
+ASSUMPTION,school,,School Special Tax #3,6.97,1730293.62,3583
+ASSUMPTION,levee,,Atchafalaya Levee District,3.89,879444.16,3587
+ASSUMPTION,levee,,Lafourche Basin Levee District,3.75,83135.36,3589
+ASSUMPTION,drainage,,Gravity Drainage #5-Acres,,484.1,3593
+ASSUMPTION,drainage,,Gravity Drainage #5 - Lots,,214.3,3595
+ASSUMPTION,drainage,,Gravity Drainage #3 Acres,,1613.34,3597
+ASSUMPTION,drainage,,Gravity Drainage #3 Lots,,417.8,3599
+ASSUMPTION,drainage,,Gravity Drainage #1-Lots,,61815.0,3601
+ASSUMPTION,drainage,,Gravity Drainage #1 Acres,,9750.0,3603
+ASSUMPTION,drainage,,Gravity Drainage #2-Lots,,470.54,3605
+ASSUMPTION,drainage,,Gravity Drainage #2 Acres,,8272.04,3607
+ASSUMPTION,drainage,,Gravity Drainage #7 Acres,,150.0,3609
+ASSUMPTION,drainage,,Gravity Drainage #7 Lots,,21250.0,3611
+ASSUMPTION,drainage,,Gravity Drainage #8 Acres,,105.0,3613
+ASSUMPTION,drainage,,Gravity Drainage #8 Lots,,5442.5,3615
+ASSUMPTION,drainage,,Gravity Drainage #9 Acres,,350.0,3617
+ASSUMPTION,drainage,,Gravity Drainage #9 Lots,,5350.0,3619
+ASSUMPTION,drainage,,Gravity Drainage #11Acres,,100.0,3621
+ASSUMPTION,drainage,,Gravity Drainage #11 Lots,,2525.0,3623
+ASSUMPTION,drainage,,Gravity Drainage #12,,25.0,3625
+ASSUMPTION,drainage,,Gravity Drainage #12,,1625.0,3627
+ASSUMPTION,drainage,,Lower Tax Gravity Drainage #15,,5000.0,3628
+ASSUMPTION,drainage,,Bayou Pierre Part N Dr. DS,,650.0,3630
+ASSUMPTION,misc,,Road Light #1,15.0,159194.47,3634
+ASSUMPTION,misc,,Con. Light #1,10.0,98942.55,3636
+ASSUMPTION,misc,,BL Recreation District,3.0,242141.37,3638
+ASSUMPTION,misc,,Pierre Part Settlement Lots,,1125.0,3640
+ASSUMPTION,misc,,Pierre Part Settlement Acres,,150.0,3642
+ASSUMPTION,misc,,Pierre Part Rec. District #2,6.0,241274.52,3644
+ASSUMPTION,misc,,La. 70 Lee Drive Dist #14 Acres,,360.0,3646
+ASSUMPTION,misc,,Police Jury Grass Cutting Fee,0.0,18586.36,3648
+ASSUMPTION,misc,,La. 70 Lee Drive Dist #14 Lots,,10080.0,3650
+ASSUMPTION,misc,,Police Jury Derelict Structure,0.0,22061.0,3652
+ASSUMPTION,misc,,Forestry Tax,,10925.24,3654
+AVOYELLES,parish,,Parish General,2.77,331140.46,3674
+AVOYELLES,parish,,Library,6.2,1177995.4,3676
+AVOYELLES,parish,,Health Unit,4.0,759995.48,3678
+AVOYELLES,parish,,General Alimony (B&C),1.38,32515.92,3680
+AVOYELLES,parish,,General Alimony (EM&M),0.69,32351.3,3682
+AVOYELLES,parish,,Assessment District,5.45,1035499.64,3684
+AVOYELLES,parish,,Law Enforcement,6.41,1217885.87,3686
+AVOYELLES,road,,Road District #2,30.0,1050359.78,3690
+AVOYELLES,school,,Constitutional,3.62,687797.28,3694
+AVOYELLES,school,,Operation & Maintenance,5.0,949996.56,3696
+AVOYELLES,school,,Employee Salary,10.0,1899988.69,3698
+AVOYELLES,school,,Special Maint,5.0,949996.56,3700
+AVOYELLES,levee,,Levee Ad Valorem,3.71,392132.08,3704
+AVOYELLES,levee,,Levee RR,,3803.0,3706
+AVOYELLES,levee,,Levee Acreage,,79963.41,3708
+AVOYELLES,drainage,,Drainage,3.5,664993.56,3720
+AVOYELLES,misc,,Red River Waterway Capital Outlay,1.45,275488.01,3724
+AVOYELLES,misc,,Red River Waterway Oper. & Maint,0.78,148197.42,3726
+AVOYELLES,misc,,Fire District #2,10.0,1446540.95,3728
+AVOYELLES,misc,,Hospital District #1,4.9,161327.61,3730
+AVOYELLES,misc,,Forestry Tax,,15405.79,3732
+AVOYELLES,misc,,SW AV. WW District,5.75,47939.74,3734
+AVOYELLES,misc,,M Ville Gen. A,7.15,272090.26,3736
+AVOYELLES,misc,,Bunkie General,5.61,120498.13,3738
+AVOYELLES,misc,,Bunkie General Oblg. Bonds,18.0,386627.44,3740
+AVOYELLES,misc,,Cottonport General,5.52,47166.29,3742
+AVOYELLES,misc,,Marksville Slum Clearance Fee,,2500.0,3744
+AVOYELLES,misc,,Moreauville General,5.02,26622.3,3746
+AVOYELLES,misc,,Plaucheville General,5.3,9238.32,3748
+AVOYELLES,misc,,Plaucheville Police Dept,3.0,5229.24,3750
+AVOYELLES,misc,,Bunkie Grass Cutting Fee,,10500.0,3752
+AVOYELLES,misc,,Mansura General,5.08,82310.99,3754
+AVOYELLES,misc,,Fire Protection Fee,,59265.0,3756
+BEAUREGARD,parish,,Parish Tax Inside,1.94,164031.43,3775
+BEAUREGARD,parish,,Parish Tax Out,3.88,1276993.87,3777
+BEAUREGARD,parish,,Health Unit,2.3,951457.54,3779
+BEAUREGARD,parish,,Library Maintenance,7.45,3081883.34,3781
+BEAUREGARD,parish,,War Memorial Civic Center,1.19,492277.81,3783
+BEAUREGARD,parish,,Assessment District,4.41,1824306.37,3785
+BEAUREGARD,parish,,Law Enforcement District,6.03,2494459.56,3787
+BEAUREGARD,parish,,Law Enforcement District,9.37,3876133.43,3789
+BEAUREGARD,road,,Road District #1 Maint,24.36,783889.57,3793
+BEAUREGARD,road,,Road District #2 Maint,4.83,483974.67,3795
+BEAUREGARD,road,,Road District #3 Maint,5.32,604132.04,3797
+BEAUREGARD,road,,Road District #4 Maint,31.45,907900.36,3799
+BEAUREGARD,road,,Road District #5 Maint,18.84,202621.48,3801
+BEAUREGARD,road,,Road District #6 Maint,21.56,2296147.98,3803
+BEAUREGARD,road,,Road District #7 Maint,30.92,365468.35,3805
+BEAUREGARD,road,,Road District #8 Maint,26.46,216163.06,3807
+BEAUREGARD,school,,Constitutional Tax,4.78,1977364.45,3811
+BEAUREGARD,school,,Parishwide Maint. & Oper,22.52,9315960.18,3813
+BEAUREGARD,school,,Parishwide Maint. & Oper,8.63,3570016.1,3815
+BEAUREGARD,school,,School District Bond,17.8,7363414.58,3817
+BEAUREGARD,misc,,Forestry Tax,,48233.28,3821
+BEAUREGARD,misc,,Recreation District #2,9.57,1295476.42,3823
+BEAUREGARD,misc,,WaterWork District #5 Maint,16.29,83893.8,3825
+BEAUREGARD,misc,,WaterWork District #2 Maint,19.17,823049.05,3827
+BEAUREGARD,misc,,WaterWork District #6 Maint,10.91,75147.69,3829
+BEAUREGARD,misc,,WaterWork District #6 Maint,11.0,75767.75,3831
+BEAUREGARD,misc,,Fire District #1 Maint,5.98,855952.43,3833
+BEAUREGARD,misc,,Fire District #2 Maint,6.46,874481.01,3835
+BEAUREGARD,misc,,Fire District #4 Maint,24.61,715996.64,3837
+BEAUREGARD,misc,,Fire District #3 Maint,23.4,467747.88,3839
+BEAUREGARD,misc,,Merryville,8.72,27491.98,3841
+BEAUREGARD,misc,,DeRidder City,10.9,1097507.2,3843
+BIENVILLE,parish,,Ad Valorem,5.21,1846987.39,3872
+BIENVILLE,parish,,Library Tax,4.03,1428667.22,3874
+BIENVILLE,parish,,Council on Aging,1.24,439590.11,3876
+BIENVILLE,parish,,Courthouse,2.0,709016.38,3878
+BIENVILLE,parish,,B.P. Assessor,2.55,903994.79,3880
+BIENVILLE,parish,,Law Enforcement Maintenance,10.25,3633709.85,3882
+BIENVILLE,parish,,Law Enforcement Operation,10.91,3867684.04,3884
+BIENVILLE,road,,Road Maintenance,7.32,2594998.11,3888
+BIENVILLE,school,,Constitutional School Board,7.27,2577273.93,3892
+BIENVILLE,school,,Operation School Board,9.63,3413913.81,3894
+BIENVILLE,school,,Repair & Upkeep School Board,9.63,3413913.81,3896
+BIENVILLE,school,,Employee School Board,15.89,5633136.22,3898
+BIENVILLE,school,,School District #1,26.3,1743460.36,3900
+BIENVILLE,school,,School District #33,14.0,350000.24,3902
+BIENVILLE,school,,School District #2,9.0,271345.13,3904
+BIENVILLE,school,,School District 1637,50.0,280678.41,3906
+BIENVILLE,school,,Employee Ret. School Board,30.44,10791227.57,3908
+BIENVILLE,misc,,N.B.P. Fire,7.27,637268.19,3912
+BIENVILLE,misc,,Forestry Tax,,36324.16,3914
+BIENVILLE,misc,,Recreation District #1,3.45,338872.86,3916
+BIENVILLE,misc,,4-5 Fire Protection Gen. Maint,5.22,813980.0,3918
+BIENVILLE,misc,,Fire Protection #6,7.85,327695.54,3920
+BIENVILLE,misc,,Fire Protection #7 Maintenance,5.13,165491.95,3922
+BIENVILLE,misc,,Fire Protection #7 M&O,12.03,388081.81,3924
+BIENVILLE,misc,,4-5Fire Protection M&O,6.87,1071271.84,3926
+BIENVILLE,misc,,Hospital District #1,1.94,302513.63,3928
+BIENVILLE,misc,,Hospital District #2,6.0,986121.3,3930
+BIENVILLE,misc,,S. Grove Rec,5.24,89152.03,3932
+BOSSIER,parish,,General Alimony Inside,1.23,875940.4,3952
+BOSSIER,parish,,General Alimony Outside,2.8,1928512.83,3954
+BOSSIER,parish,,Assessment District,3.05,4272809.2,3956
+BOSSIER,parish,,Law Enforcement Operation,7.61,10660883.02,3958
+BOSSIER,parish,,Law Enforcement -Dentention Fac,6.14,8601551.42,3960
+BOSSIER,parish,,Library,5.24,7340736.83,3962
+BOSSIER,parish,,Health Unit,0.81,1134737.92,3964
+BOSSIER,parish,,Port Tax,2.5,3502420.11,3966
+BOSSIER,parish,,Correctional Fac,3.02,4230744.06,3968
+BOSSIER,parish,,Road & Bridges,1.95,2731822.47,3972
+BOSSIER,school,,Const. School,3.41,4777105.93,3976
+BOSSIER,school,,School Maintenance & Operations,10.0,14009049.48,3978
+BOSSIER,school,,School Board Salaries,10.0,14009049.48,3980
+BOSSIER,school,,School Board Salaries,26.57,37222079.75,3982
+BOSSIER,school,,School Board-Bond,11.0,15409999.04,3984
+BOSSIER,levee,,District Levee,3.77,3542132.45,3988
+BOSSIER,misc,,RR Waterway Capitol Outlay,1.45,2031362.31,3992
+BOSSIER,misc,,RR Waterway Maintenance,0.78,1092720.61,3994
+BOSSIER,misc,,Cypress Black Bayou,1.38,1450162.76,3996
+BOSSIER,misc,,Forestry Tax,,25557.1,3998
+BOSSIER,misc,,South Bossier Fire #2,14.43,2254373.38,4000
+BOSSIER,misc,,South Bossier Fire #2,3.46,540550.31,4002
+BOSSIER,misc,,Fire District #1 E.C,17.05,1925751.9,4004
+BOSSIER,misc,,Fire District #4 Benton,20.0,5650976.0,4006
+BOSSIER,misc,,Fire District #5 N.E. Operation,24.36,622556.27,4008
+BOSSIER,misc,,Fire District #4 Benton,2.0,565097.16,4010
+BOSSIER,misc,,Fire District #7,23.71,622324.79,4012
+BOSSIER,misc,,Ambulance,,1017756.0,4014
+CADDO,parish,,Parish Shreveport,2.94,4447049.67,4043
+CADDO,parish,,Parish Vivian,2.94,39329.88,4045
+CADDO,parish,,Parish Bossier City,2.94,17372.55,4047
+CADDO,parish,,Parish Outside,5.89,4149763.1,4049
+CADDO,parish,,Juvenile Court,1.88,4204496.83,4051
+CADDO,parish,,Health M.&O. for Centers,1.3,2907373.07,4053
+CADDO,parish,,Health Creat. Of Centers,0.83,1856244.03,4055
+CADDO,parish,,Library Acq. Equip. Const,4.74,10600693.55,4057
+CADDO,parish,,Library M.&O,4.66,10421120.17,4059
+CADDO,parish,,Bonded Debt Service,1.5,3354711.67,4061
+CADDO,parish,,Public Works,5.96,13329153.75,4063
+CADDO,parish,,Jail Facilities,5.52,12345106.18,4065
+CADDO,parish,,Courthouse Maintenance,2.59,5792362.56,4067
+CADDO,parish,,Law Enforcement Act,4.4,9840311.84,4069
+CADDO,parish,,Law Enforcement General Ser,1.78,3980857.57,4071
+CADDO,parish,,Law Enforcement Additional Ser,1.78,3980857.57,4073
+CADDO,parish,,Law Enforcement Additional Ser,2.89,6463287.2,4075
+CADDO,parish,,Law Enforcement Additional Ser,2.74,6127829.1,4077
+CADDO,parish,,Assessment District,2.26,5054344.24,4079
+CADDO,road,,Public Facilities,0.8,1789146.41,4083
+CADDO,school,,Const. Tax,7.44,16639060.89,4087
+CADDO,school,,M.& O,17.0,38019424.22,4089
+CADDO,school,,M.& O. Support,10.66,23840381.8,4091
+CADDO,school,,Technology,1.21,2706084.47,4093
+CADDO,school,,Salaries & Benefits,19.49,43588084.66,4095
+CADDO,school,,Building Repair Equipment,6.82,15252479.85,4097
+CADDO,school,,Renovations,4.97,11115071.37,4099
+CADDO,school,,Bond & Interest,5.0,11182433.58,4101
+CADDO,misc,,Red River Waterway M&O,0.78,1738881.34,4105
+CADDO,misc,,Red River Waterway Capital Imp,1.45,3232538.24,4107
+CADDO,misc,,Biomedical,1.68,3757207.97,4109
+CADDO,misc,,Port Commission Caddo-Bossier,2.5,5591248.97,4111
+CADDO,misc,,Sewerage District #2,15.79,122233.08,4113
+CADDO,misc,,Hospital,4.77,503654.6,4115
+CADDO,misc,,Downtown Development District,9.04,574582.79,4117
+CADDO,misc,,Forest Acreage,,22361.2,4119
+CADDO,misc,,Fire District #1 Maint. & Oper,12.63,1821131.09,4121
+CADDO,misc,,Fire District #1 Service Fee,,614925.0,4123
+CADDO,misc,,Fire District #3 M&O,17.71,2720657.6,4125
+CADDO,misc,,Fire District #3 Service Fee,,479050.0,4127
+CADDO,misc,,Fire District #4 M&O,10.74,1009519.55,4129
+CADDO,misc,,Fire District #4 A&M,10.07,946550.7,4131
+CADDO,misc,,Fire District #4 Bond,4.5,422988.93,4133
+CADDO,misc,,Fire District #4 Service Fee,,574050.0,4135
+CADDO,misc,,Fire District #5 M&O,22.58,1889951.22,4137
+CADDO,misc,,Fire District #5 Service Fee,,163625.0,4139
+CADDO,misc,,Fire District #6 M&O,10.16,687228.58,4141
+CADDO,misc,,Fire District #6 M&O,5.07,342939.72,4143
+CADDO,misc,,Fire District #6 Service Fee,,214875.0,4145
+CADDO,misc,,Fire District #7 M&O,10.29,697437.54,4147
+CADDO,misc,,Fire District #7,10.0,677785.55,4149
+CADDO,misc,,Fire District #7 Service Fee,,171000.0,4151
+CADDO,misc,,Fire District #8,4.16,156571.92,4153
+CADDO,misc,,Fire District #8 Service Fee,,232950.0,4155
+CADDO,misc,,Fire District #8 Acquis. Oper,12.56,472725.56,4157
+CADDO,misc,,Shreveport City,28.32,49470206.26,4159
+CADDO,misc,,Vivian City,21.53,352195.44,4161
+CADDO,misc,,Mooringsport City,10.12,24275.97,4163
+CADDO,misc,,Oil City,21.85,110373.73,4165
+CADDO,misc,,Blanchard City,10.83,362253.61,4167
+CADDO,misc,,Greenwood City,9.77,299776.96,4169
+CADDO,misc,,Rodessa City,6.68,6289.71,4171
+CADDO,misc,,Bossier City,21.5,127044.23,4173
+CALCASIEU,parish,,"Parish Tax (12345678,8I)",4.31,9350009.03,4202
+CALCASIEU,parish,,Parish Tax (3L4S4W6D7V),2.06,2236279.27,4204
+CALCASIEU,parish,,Calcasieu-Lake Charles Health (All),2.48,8306767.93,4206
+CALCASIEU,parish,,Juvenile Detention Home Maint. (All),3.49,11689737.81,4208
+CALCASIEU,parish,,Mosquito Control (All),2.27,7603358.92,4210
+CALCASIEU,parish,,Assessment District (All),1.25,4186868.23,4212
+CALCASIEU,parish,,Criminal Justice (All),2.98,9981526.29,4214
+CALCASIEU,parish,,Library Maintenance (All),5.99,20063548.71,4216
+CALCASIEU,parish,,Law Enforcement #1 (All),7.09,23747955.88,4218
+CALCASIEU,parish,,Chenlt.-Auth. Maintenance (All),5.38,18020317.87,4220
+CALCASIEU,parish,,Courthouse Jail Maintenance (All),3.27,10952856.09,4222
+CALCASIEU,parish,,Law Enforcement #2 (All),5.62,18824186.57,4224
+CALCASIEU,parish,,Coliseum Maintenance (All),1.5,5024236.25,4226
+CALCASIEU,road,,Road Maintenance (All),4.06,13598931.67,4230
+CALCASIEU,school,,Constitutional School (All),5.06,16981125.04,4234
+CALCASIEU,school,,Special School MT #1,8.64,28995494.02,4236
+CALCASIEU,school,,Special School MT #2,3.3,11074667.85,4238
+CALCASIEU,school,,School 21 Sinking,15.0,853896.77,4240
+CALCASIEU,school,,"School 23 (4,4S,4W)",0.62,689857.29,4242
+CALCASIEU,school,,"School 23 (4,4S,4W)",1.52,1691263.03,4244
+CALCASIEU,school,,"School 23 (4,4S,4W)",2.61,2904076.66,4246
+CALCASIEU,school,,School 24 (5),7.5,347986.75,4248
+CALCASIEU,school,,"School 25 (2,8,8I)",15.0,1032484.38,4250
+CALCASIEU,school,,"School 26 (7,7V)",3.6,421660.21,4252
+CALCASIEU,school,,"School 26 (7,7V)",8.55,1001443.0,4254
+CALCASIEU,school,,School 28 (2) Maintenance,9.61,384254.07,4256
+CALCASIEU,school,,School 28 (2) Sinking,7.25,289889.9,4258
+CALCASIEU,school,,"School 30 (4,4S)",3.0,2546181.2,4260
+CALCASIEU,school,,"School 30 (4,4S)",0.78,532445.4,4262
+CALCASIEU,school,,"School 30 (4,4S)",0.44,300353.82,4264
+CALCASIEU,school,,"School 31 (3,3L)",19.0,3336768.38,4266
+CALCASIEU,school,,"School 33 (3, 3L)",1.85,482134.5,4268
+CALCASIEU,school,,School 34 Sinking,0.76,500184.27,4270
+CALCASIEU,school,,School 34 Sinking,0.04,26325.49,4272
+CALCASIEU,drainage,,Gravity Drainage District #2 Maint,5.75,7672143.64,4276
+CALCASIEU,drainage,,Gravity Drainage District #1,4.51,9062708.13,4278
+CALCASIEU,misc,,Fire District #2 MT,14.34,672678.35,4282
+CALCASIEU,misc,,"Fire Protection #1 MT #1 (8, 8I)",5.01,99649.16,4284
+CALCASIEU,misc,,"Fire Protection #1 MT #2 (8, 8I)",5.01,99649.16,4286
+CALCASIEU,misc,,Fire Protection #1 MT #1,5.05,662975.54,4288
+CALCASIEU,misc,,Fire Protection #1 MT #2,6.43,844145.09,4290
+CALCASIEU,misc,,Fire Protection #1 MT #3,7.0,918976.0,4292
+CALCASIEU,misc,,Fire Protection #2 Maint. (8),11.45,3169050.11,4294
+CALCASIEU,misc,,Community Center #1,4.39,249906.04,4296
+CALCASIEU,misc,,"Community Center #3 Maint.#2 (7, 7v)",7.97,933508.57,4298
+CALCASIEU,misc,,"Community Center #3 Sinking#2 (7, 7v)",6.6,773043.49,4300
+CALCASIEU,misc,,Community Center #2,10.31,10537665.01,4302
+CALCASIEU,misc,,"Community Center #3 MT #2 (7,7V)",2.92,342012.86,4304
+CALCASIEU,misc,,Community Center #4 Maint. #1,4.93,647221.51,4306
+CALCASIEU,misc,,Community Center #4 Maint. #2,9.85,1293130.21,4308
+CALCASIEU,misc,,Community Center #4 Maint. #3,1.97,258626.04,4310
+CALCASIEU,misc,,Recreation District #1 MT,10.9,8359563.76,4312
+CALCASIEU,misc,,Recreation District #1 Sinking,2.55,1955677.76,4314
+CALCASIEU,misc,,Airport Maintenance,0.59,1186961.42,4316
+CALCASIEU,misc,,Vinton Harbor & Terminal,2.35,275250.54,4318
+CALCASIEU,misc,,Lake Charles Harbor & Terminal Maint,2.48,5794342.97,4320
+CALCASIEU,misc,,Fire Protection #2 Maintenance (2),7.12,1418764.82,4322
+CALCASIEU,misc,,Fire Protection #2 Maintenance (2),9.31,1855154.56,4324
+CALCASIEU,misc,,Fire Protection #4 Maint. (4),9.81,779979.05,4326
+CALCASIEU,misc,,Fire Protection #4 Sinking (4),5.5,437297.12,4328
+CALCASIEU,misc,,Fire Protection #3-Mt.#1,6.13,1678370.22,4330
+CALCASIEU,misc,,Fire Protection #3-Mt.#2,4.99,1366242.64,4332
+CALCASIEU,misc,,Fire Protection #1 (2) MT,7.96,333048.09,4334
+CALCASIEU,misc,,Fire Protection #1 (2) SK,4.0,167360.85,4336
+CALCASIEU,misc,,Forest Acres,,16922.26,4338
+CALCASIEU,misc,,Fire Protection #1 MT #6,12.24,496255.99,4340
+CALCASIEU,misc,,Fire Protection #1 MT #6,3.0,121631.37,4342
+CALCASIEU,misc,,Fire Protection #1 SK #6,7.25,293942.48,4344
+CALCASIEU,misc,,Waterworks #2,6.52,861105.15,4346
+CALCASIEU,misc,,Waterworks #12,12.0,748024.27,4348
+CALCASIEU,misc,,Waterworks #9 MT,2.63,622353.39,4350
+CALCASIEU,misc,,Waterworks #8 MT,6.74,209444.35,4352
+CALCASIEU,misc,,Waterworks #11,5.53,472671.69,4354
+CALCASIEU,misc,,Waterworks #10 Sinking,4.25,114554.73,4356
+CALCASIEU,misc,,Waterworks #10,14.88,401076.33,4358
+CALCASIEU,misc,,Waterworks #14 MT,15.3,708429.24,4368
+CALCASIEU,misc,,Waterworks #14 SK,2.5,115756.41,4370
+CALCASIEU,misc,,Waterworks #7 Maintenance,6.66,610669.67,4372
+CALCASIEU,misc,,Waterworks #5,5.14,187107.1,4374
+CALCASIEU,misc,,Sewer #11 MT,8.89,225237.06,4376
+CALCASIEU,misc,,Fire Protection #1 Sinking (7),1.58,170769.2,4378
+CALCASIEU,misc,,Fire Protection #1 Maint. #1 (7),10.03,1084060.21,4380
+CALCASIEU,misc,,Fire Protection #1 MT (5),5.71,264934.72,4382
+CALCASIEU,misc,,Recreation #1 WD 3 Maint,5.39,5898628.27,4384
+CALCASIEU,misc,,Recreation #1 WD 3 SK,1.45,1586829.5,4386
+CALCASIEU,misc,,DeQuincy City Taxes,5.93,120549.96,4388
+CALCASIEU,misc,,L.C. City Taxes EXC General Alimony,5.9,5431020.82,4390
+CALCASIEU,misc,,L.C. City Taxes EXC Play/Rec,1.66,1528049.92,4392
+CALCASIEU,misc,,L.C. City Taxes EXC Police,5.16,4749841.93,4394
+CALCASIEU,misc,,L.C. City Taxes EXC Blds/Sts/Bridges,2.26,2080357.12,4396
+CALCASIEU,misc,,Sulphur City Taxes Fire MT,5.29,1125555.47,4398
+CALCASIEU,misc,,Sulphur City Taxes General Alimony,5.84,1242579.21,4400
+CALCASIEU,misc,,Sulphur City Taxes Street MT,5.29,1125555.47,4402
+CALCASIEU,misc,,Westlake City Police Maintenance,9.18,647352.58,4404
+CALCASIEU,misc,,Westlake City General Alimony,5.88,414644.14,4406
+CALCASIEU,misc,,Westlake City Fire Maintenance,9.18,647352.58,4408
+CALCASIEU,misc,,Vinton City Taxes,5.38,66824.25,4410
+CALCASIEU,misc,,W. Cal-Cam Hospital Maintenance,6.95,13247698.53,4412
+CALCASIEU,misc,,Iowa City Taxes,5.59,128116.03,4414
+CALCASIEU,misc,,"Niblett's Bluff Pk Mt. (7,7V)",6.18,723849.63,4416
+CALDWELL,parish,,General Fund Tax,4.21,327581.34,4438
+CALDWELL,parish,,Library,6.95,540781.18,4440
+CALDWELL,parish,,Courthouse/Jail/Maint,3.21,249770.47,4442
+CALDWELL,parish,,Industrial Plant,2.12,164958.22,4444
+CALDWELL,parish,,Health Unit,2.1,163401.59,4446
+CALDWELL,parish,,Economic Development,3.25,252885.28,4448
+CALDWELL,parish,,Recreation District,5.46,424843.38,4450
+CALDWELL,parish,,Assessment District,7.19,559456.13,4452
+CALDWELL,parish,,Law Enforcement 1,20.14,1567094.92,4454
+CALDWELL,parish,,Law Enforcement 2,10.13,788216.5,4456
+CALDWELL,road,,Roads & Bridges,8.41,654382.84,4460
+CALDWELL,school,,School District Reg,5.3,412394.24,4464
+CALDWELL,school,,School District #1 Con. 023,7.41,576572.85,4466
+CALDWELL,school,,School District #1 Con. 025,5.29,411615.7,4468
+CALDWELL,school,,School District #1 Con. 024,8.74,680061.16,4470
+CALDWELL,school,,School District #1 Con. 027,11.11,864470.45,4472
+CALDWELL,school,,School District #1 Con. 034,13.4,1042655.57,4474
+CALDWELL,levee,,Levee District,4.59,169285.5,4478
+CALDWELL,drainage,,Gravity Drainage,9.63,278842.46,4482
+CALDWELL,misc,,Kelly Water,9.76,56583.98,4486
+CALDWELL,misc,,Col. Hts. Sew. Const-Main-Oper,4.31,60699.12,4488
+CALDWELL,misc,,Columbia General Alimony,8.07,53881.45,4490
+CALDWELL,misc,,Streets Columbia,3.07,20497.71,4492
+CALDWELL,misc,,Grayson General Alimony,5.29,14742.14,4494
+CALDWELL,misc,,Clarks General Alimony,5.93,8812.39,4496
+CALDWELL,misc,,Forestry Tax,,17867.76,4498
+CAMERON,parish,,Parishwide,4.04,2127186.26,4525
+CAMERON,parish,,Courthouse Maintenance,2.64,1390047.62,4527
+CAMERON,parish,,Law Enforcement,13.84,7287208.27,4529
+CAMERON,parish,,Mosquito,9.0,4738792.38,4531
+CAMERON,parish,,Law Enforcement Special 1,9.11,4796712.47,4533
+CAMERON,parish,,Law Enforcement Special 2,0.79,415958.14,4535
+CAMERON,parish,,Special Assessment,2.84,1495354.95,4537
+CAMERON,parish,,Garbage,8.1,4264917.67,4539
+CAMERON,road,,Parish Road,6.61,3480385.5,4543
+CAMERON,school,,School Constitution,4.83,2543155.43,4547
+CAMERON,school,,School Add Aid,10.48,5518054.32,4549
+CAMERON,school,,School District 15-Hackberry,12.28,1654768.91,4551
+CAMERON,school,,School Special Maintenance,8.44,4443934.9,4553
+CAMERON,school,,School Operation,10.48,5518054.32,4555
+CAMERON,drainage,,Drainage District #3,8.08,384274.29,4559
+CAMERON,drainage,,Drainage District #4,3.76,79678.99,4561
+CAMERON,drainage,,Drainage District #7,4.5,1160790.69,4563
+CAMERON,drainage,,Drainage District #5,6.45,162514.68,4565
+CAMERON,drainage,,Drainage District #8,2.17,71296.84,4567
+CAMERON,drainage,,Drainage District #9,4.46,600997.42,4569
+CAMERON,misc,,West Calcasieu Cameron Hospital Mt,6.95,936534.24,4572
+CAMERON,misc,,Cameron Hospital,16.13,1541302.55,4574
+CAMERON,misc,,Cameron Hospital #2,4.0,1016923.48,4576
+CAMERON,misc,,Ambulance #1,4.64,311442.17,4578
+CAMERON,misc,,Ambulance #1-Maintenance,26.44,1774678.89,4580
+CAMERON,misc,,Ambulance #2,9.5,4303724.53,4582
+CAMERON,misc,,W & WW #1 Cameron,7.9,221394.03,4584
+CAMERON,misc,,Water District #2,5.74,773483.39,4586
+CAMERON,misc,,Water District #7 Maintenance,16.16,266606.76,4588
+CAMERON,misc,,Water District #9,6.47,199139.86,4590
+CAMERON,misc,,Water District #10,4.18,1146828.69,4592
+CAMERON,misc,,Water District #11,4.86,173004.19,4594
+CAMERON,misc,,Hackberry Fire District #1 Maint,4.67,629297.62,4596
+CAMERON,misc,,Fire Protection District S Cameron,8.33,627256.68,4598
+CAMERON,misc,,Hackberry Fire District #1,1.2,161702.87,4600
+CAMERON,misc,,Fire District #10,8.04,2205863.46,4602
+CAMERON,misc,,Fire District #14,4.86,173004.19,4604
+CAMERON,misc,,Fire District #15,7.98,31136.18,4606
+CAMERON,misc,,Fire District #16-Maintenance,12.06,31569.94,4608
+CAMERON,misc,,JB Recreation,6.47,1644875.02,4610
+CAMERON,misc,,Hackberry Recreation Maintenance,9.87,1330016.48,4612
+CAMERON,misc,,Hackberry Recreation MP Maint,1.98,266813.44,4614
+CAMERON,misc,,GL Recreation #5,3.51,124946.99,4616
+CAMERON,misc,,Recreation #6,10.49,507357.51,4618
+CAMERON,misc,,Recreation #7,3.02,76044.77,4620
+CAMERON,misc,,Recreation #9,3.02,70777.28,4622
+CATAHOULA,parish,,Parish Tax,3.42,182447.48,4642
+CATAHOULA,parish,,Parish Library Maintenance,8.36,527431.04,4644
+CATAHOULA,parish,,Parish Health Unit,2.07,130593.36,4646
+CATAHOULA,parish,,Parish Tax J,1.71,17200.89,4648
+CATAHOULA,parish,,Law Enforcement O,12.09,762758.52,4650
+CATAHOULA,parish,,P. W. Police Jury Supp,8.0,504717.57,4652
+CATAHOULA,parish,,Law Enforcement V,15.72,991771.42,4654
+CATAHOULA,parish,,Assessor M,7.81,492731.06,4656
+CATAHOULA,school,,Parishwide Constitutional,3.93,247948.18,4660
+CATAHOULA,school,,Parishwide Special Operation,5.53,348885.23,4662
+CATAHOULA,school,,Parishwide Special Leeway,5.85,369071.86,4664
+CATAHOULA,school,,Parishwide Bldg.. Repair Equipment,1.48,93374.92,4666
+CATAHOULA,school,,Cons. School District #1 Maint,4.62,106546.25,4668
+CATAHOULA,school,,School District #2 Maintenance,4.91,52230.97,4670
+CATAHOULA,school,,School District #5 Maintenance,3.53,32375.99,4672
+CATAHOULA,school,,Cons. School District #25 Maint,5.66,25449.91,4674
+CATAHOULA,school,,School District 25 Bond Sinking,12.25,55081.56,4676
+CATAHOULA,levee,,Levee Tax,4.59,218170.74,4687
+CATAHOULA,misc,,Hospital #2 Maintenance,1.0,11381.23,4691
+CATAHOULA,misc,,Mait. Recreation District,5.0,19795.11,4693
+CATAHOULA,misc,,Larto. Recreation District Maint,5.2,32669.79,4695
+CATAHOULA,misc,,Fire District #2 Maint,3.0,31479.57,4697
+CATAHOULA,misc,,Fire Protection Fee,,33240.0,4699
+CATAHOULA,misc,,Forestry Tax,,13217.08,4701
+CATAHOULA,misc,,Fire District #1 Maint. (E),6.41,86936.95,4703
+CATAHOULA,misc,,Fire District #4 Maint,10.0,79047.56,4705
+CATAHOULA,misc,,Fire District #5 Maintenance,10.01,26021.5,4707
+CATAHOULA,misc,,Enterprise Recreation District,15.0,206080.96,4709
+CLAIBORNE,parish,,General Parish Tax Out,3.85,407484.12,4731
+CLAIBORNE,parish,,Library Tax,6.18,654091.4,4733
+CLAIBORNE,parish,,Sled-Legis,4.89,517557.76,4735
+CLAIBORNE,parish,,Sled-Voter,6.29,665733.8,4737
+CLAIBORNE,parish,,C.P. Assessor,4.0,423360.13,4739
+CLAIBORNE,parish,,General Parish Tax In,1.92,32565.6,4741
+CLAIBORNE,parish,,Library,6.18,104820.54,4743
+CLAIBORNE,parish,,Sled-Legis,4.89,82940.52,4745
+CLAIBORNE,parish,,Sled-Voter,6.29,106686.28,4747
+CLAIBORNE,parish,,C.P. Assessor,4.0,67845.01,4749
+CLAIBORNE,road,,Road St. Bridge,7.32,774749.04,4753
+CLAIBORNE,road,,Road Equipment,2.09,221205.67,4755
+CLAIBORNE,road,,Road St. Bridge,7.32,124156.37,4757
+CLAIBORNE,road,,Road Equipment,2.09,35449.02,4759
+CLAIBORNE,school,,School District Maint. Tax,9.0,952560.29,4763
+CLAIBORNE,school,,School District Maint,9.0,152651.27,4765
+CLAIBORNE,school,,Parish Building Maint,2.77,293176.89,4767
+CLAIBORNE,school,,Parish Building Maint,2.77,46982.67,4769
+CLAIBORNE,school,,School Bd. Const,5.39,570477.77,4771
+CLAIBORNE,school,,School Bd. Special,5.22,88537.74,4773
+CLAIBORNE,school,,School Bd. Maintenance,5.22,552484.97,4775
+CLAIBORNE,school,,School Bd. Const,5.39,91421.15,4777
+CLAIBORNE,school,,School Bd. Salaries-Benefits,10.13,1072159.53,4779
+CLAIBORNE,school,,School Bd. Salaries-Benefits,10.13,171817.47,4781
+CLAIBORNE,school,,School Bd. Spec,5.22,552484.97,4783
+CLAIBORNE,school,,School Bd. Maint,5.22,88537.74,4785
+CLAIBORNE,misc,,Forest Tax,,31166.04,4789
+CLAIBORNE,misc,,Evergreen F.D,9.51,2038.19,4791
+CLAIBORNE,misc,,H'ville FD #3,9.97,181959.04,4793
+CLAIBORNE,misc,,ATH-Gen. Operation,8.54,12583.86,4795
+CLAIBORNE,misc,,HMR-Gen. Operation,9.49,131099.58,4797
+CLAIBORNE,misc,,Recreation Tax,4.96,190651.92,4799
+CLAIBORNE,misc,,JC-Gen. Operation,4.62,2499.52,4801
+CLAIBORNE,misc,,Fire District #4,10.09,287292.37,4803
+CLAIBORNE,misc,,Fire District #6,11.33,422476.99,4805
+CLAIBORNE,misc,,S. Claiborne FD #5,10.05,212520.27,4807
+CONCORDIA,parish,,Library Tax,8.25,1430462.37,4827
+CONCORDIA,parish,,Health Service,1.77,306899.2,4829
+CONCORDIA,parish,,Council on Aging,3.92,679686.36,4838
+CONCORDIA,parish,,Parish Tax,2.23,386658.31,4840
+CONCORDIA,parish,,Assessment District,4.26,738638.75,4842
+CONCORDIA,parish,,Law Enforcement,8.45,1465140.07,4844
+CONCORDIA,parish,,Law Enforcement,11.77,2040792.73,4846
+CONCORDIA,parish,,DR-RD-PBD TAX,9.8,1699215.93,4848
+CONCORDIA,school,,School New Const,12.43,2155227.82,4852
+CONCORDIA,school,,Constitutional,2.73,473352.66,4854
+CONCORDIA,school,,Con-Mt-Oprt,24.51,4249770.6,4856
+CONCORDIA,levee,,Levee Acre Tax,50.0,16747.02,4860
+CONCORDIA,levee,,Levee Tax,3.86,669283.34,4862
+CONCORDIA,misc,,Recreation District #1,2.88,156300.33,4866
+CONCORDIA,misc,,Recreation District #2,6.2,96438.36,4868
+CONCORDIA,misc,,Recreation District #3 Maint,3.94,408039.9,4870
+CONCORDIA,misc,,Fire District #1 Maint,9.86,149840.83,4872
+CONCORDIA,misc,,Ad Val Vidalia,3.2,141700.31,4874
+CONCORDIA,misc,,Grass Cutting Fee,,300.0,4876
+CONCORDIA,misc,,Fire District #2 Maint,10.0,1098596.64,4878
+CONCORDIA,misc,,Forest Protection Tax,,8226.52,4880
+DESOTO,parish,,Parish Tax,4.75,4251605.71,4902
+DESOTO,parish,,Sheriff Tax,4.4,3938329.5,4904
+DESOTO,parish,,Sheriff Tax,9.43,8440556.17,4906
+DESOTO,parish,,Assessment District,2.35,2103425.98,4908
+DESOTO,parish,,Ambulance Tax,7.0,6265524.2,4910
+DESOTO,parish,,E911,1.09,975631.63,4912
+DESOTO,parish,,1996 Landfill,5.46,4887108.88,4914
+DESOTO,road,,2004 Road Tax,6.06,5424153.81,4919
+DESOTO,school,,Constitutional School,5.32,4761798.39,4923
+DESOTO,school,,School Tax-87,8.17,7312761.82,4925
+DESOTO,school,,School Maintenance,43.17,38640382.81,4927
+DESOTO,school,,District 1 School (1),1.6,331299.49,4929
+DESOTO,school,,District 1 School (2),11.55,2391568.23,4931
+DESOTO,school,,District 3 School,15.0,865019.24,4933
+DESOTO,school,,District 4 School,4.0,869835.48,4935
+DESOTO,levee,,Levee District,4.7,4583.65,4940
+DESOTO,levee,,Levee Acreage,,780.7,4942
+DESOTO,misc,,Fire District 1 (1),4.93,702970.04,4946
+DESOTO,misc,,Fire District 1 (2),10.69,1524289.99,4948
+DESOTO,misc,,Fire District 2,11.08,1385684.14,4950
+DESOTO,misc,,Fire District 3,9.72,703786.02,4952
+DESOTO,misc,,Fire District 3,,160550.0,4954
+DESOTO,misc,,Fire District 5,10.24,462427.43,4956
+DESOTO,misc,,Fire District 8,14.0,5402904.26,4958
+DESOTO,misc,,Fire District 9,18.37,1847471.06,4960
+DESOTO,misc,,Water District,1.04,908146.55,4962
+DESOTO,misc,,Forestry Tax,,30967.73,4964
+EAST BATON ROUGE,parish,,Parish Tax,2.96,17983874.5,4993
+EAST BATON ROUGE,parish,,Mosquito Abatement District #2,0.35,2126787.07,4995
+EAST BATON ROUGE,parish,,Mosquito Abatement District-#1,1.06,6440180.15,4997
+EAST BATON ROUGE,parish,,Emergency Medical Services,2.94,17862385.0,4999
+EAST BATON ROUGE,parish,,Parish Library,9.89,60088185.3,5001
+EAST BATON ROUGE,parish,,BREC-Maintenance & Operations 3,3.96,24059510.71,5003
+EAST BATON ROUGE,parish,,BREC-Maintenance & Operation 4,0.42,2551789.07,5005
+EAST BATON ROUGE,parish,,BREC-Maintenance & Operations 5,0.63,3827841.54,5007
+EAST BATON ROUGE,parish,,BREC-Maintenance & Operations 6,3.25,19764097.93,5009
+EAST BATON ROUGE,parish,,BREC-Maintenance & Operations 1,2.1,12759005.46,5011
+EAST BATON ROUGE,parish,,BREC-Maintenance & Operations 2,4.1,24910274.72,5013
+EAST BATON ROUGE,parish,,Council on Aging,2.0,12151274.86,5015
+EAST BATON ROUGE,parish,,Mental Health Crisis Center,1.33,8080774.43,5017
+EAST BATON ROUGE,parish,,Special Law Enforcement 1,4.36,26489778.33,5019
+EAST BATON ROUGE,parish,,Additional Law Enforcement 2,3.73,22662289.22,5021
+EAST BATON ROUGE,parish,,Additional Law Enforcement 3,6.9,41922018.12,5023
+EAST BATON ROUGE,parish,,Assessor's Salary & Expense Fund,1.15,6987271.04,5025
+EAST BATON ROUGE,school,,EBR Constitutional School,4.98,26883217.69,5029
+EAST BATON ROUGE,school,,EBR School Maintenance,1.04,5614148.01,5031
+EAST BATON ROUGE,school,,EBR Aid to Public Schools,6.5,35088719.3,5033
+EAST BATON ROUGE,school,,EBR Add'l. Teachers,2.78,15007087.94,5035
+EAST BATON ROUGE,school,,EBR School Emp. Sal. & Benefits 1,1.86,10040703.54,5037
+EAST BATON ROUGE,school,,EBR School Emp. Sal. & Benefits 2,7.14,38543375.25,5039
+EAST BATON ROUGE,school,,EBR School Replace Reduced Payment,5.25,28340973.1,5041
+EAST BATON ROUGE,school,,EBR Employees Salaries & Benefits,5.99,32335523.46,5043
+EAST BATON ROUGE,school,,EBR Support ADAPP,0.72,3886738.24,5045
+EAST BATON ROUGE,school,,EBR Salaries & Benefits 3,7.19,38813366.69,5047
+EAST BATON ROUGE,school,,Baker Constitutional School,4.47,322532.03,5049
+EAST BATON ROUGE,school,,Baker School Millage,34.18,2466247.61,5051
+EAST BATON ROUGE,school,,Central Constitutional School,3.51,879175.16,5053
+EAST BATON ROUGE,school,,Central School Millage,29.18,7308847.38,5055
+EAST BATON ROUGE,school,,Central School Bond Prop. #2,9.25,2316918.71,5057
+EAST BATON ROUGE,school,,Central School Bond Prop. #3,14.4,3606831.0,5059
+EAST BATON ROUGE,school,,Zachary School Bond 1,1.88,666984.5,5061
+EAST BATON ROUGE,school,,Zachary School Bond 2,6.98,2476367.92,5063
+EAST BATON ROUGE,school,,Zachary School Bond 3,6.98,2476367.92,5065
+EAST BATON ROUGE,school,,Zachary School Bond 4,11.16,3959343.57,5067
+EAST BATON ROUGE,school,,Zachary Constituional School,5.0,1773912.22,5069
+EAST BATON ROUGE,school,,Zachary School Millage,38.2,13552587.38,5071
+EAST BATON ROUGE,levee,,Ponchartrain Levee District,3.53,1638912.05,5075
+EAST BATON ROUGE,misc,,Consolidated Road Lighting Dist. #1,1.85,0.0,5079
+EAST BATON ROUGE,misc,,St. George Fire District #2 (3),1.25,2208659.28,5081
+EAST BATON ROUGE,misc,,St. George Fire District #2 (4),1.5,2650330.79,5083
+EAST BATON ROUGE,misc,,St. George Fire District #2 (5),1.25,2208659.28,5085
+EAST BATON ROUGE,misc,,St. George Fire District #2 (6),2.0,3533659.81,5087
+EAST BATON ROUGE,misc,,St. George Fire District #2 (1),6.0,10600966.69,5089
+EAST BATON ROUGE,misc,,St. George Fire District #2 (2),4.0,7067301.09,5091
+EAST BATON ROUGE,misc,,St. George Fire District #2 (7),4.0,7067301.09,5093
+EAST BATON ROUGE,misc,,St. George Fire Dist #2-(6),2.0,146004.49,5095
+EAST BATON ROUGE,misc,,St. George Fire Dist #2- (1),1.25,91254.35,5097
+EAST BATON ROUGE,misc,,St. George Fire Dist #2-(3),6.0,438013.6,5099
+EAST BATON ROUGE,misc,,St. George Fire Dist #2-(2),1.5,109504.69,5101
+EAST BATON ROUGE,misc,,St. George Fire Dist #2- (4),1.25,91254.35,5103
+EAST BATON ROUGE,misc,,St. George Fire Dist #2-(5),4.0,292008.83,5105
+EAST BATON ROUGE,misc,,St. George Fire Dist #2-(7),4.0,292008.83,5107
+EAST BATON ROUGE,misc,,Alsen Fire Protection District #9 (3),10.0,222784.37,5109
+EAST BATON ROUGE,misc,,Alsen Fire Protection District #9 (1),9.82,218774.21,5111
+EAST BATON ROUGE,misc,,Alsen Fire Protection District #9 (2),4.91,109387.3,5113
+EAST BATON ROUGE,misc,,Brownsfield Fire District #3 (1),4.41,176844.31,5115
+EAST BATON ROUGE,misc,,Brownsfield Fire District #3 (2),8.83,354083.38,5117
+EAST BATON ROUGE,misc,,Brownsfield Fire District #3 (3),8.83,354083.38,5119
+EAST BATON ROUGE,misc,,Brownsfield Fire District #3 (4),10.0,401001.5,5121
+EAST BATON ROUGE,misc,,Central Fire District #4 (1),10.0,2625209.82,5123
+EAST BATON ROUGE,misc,,Central Fire District #4 (2),5.0,1312620.29,5125
+EAST BATON ROUGE,misc,,Central Fire District #4 (3),4.25,1115747.07,5127
+EAST BATON ROUGE,misc,,Eastside Fire District #5 (1),10.0,1316490.49,5129
+EAST BATON ROUGE,misc,,Eastside Fire District #5 (2),5.0,658253.02,5131
+EAST BATON ROUGE,misc,,Eastside Fire District #5 (3),7.5,987381.61,5133
+EAST BATON ROUGE,misc,,Eastside Fire District #5 (4),6.5,855728.77,5135
+EAST BATON ROUGE,misc,,Hooper Road Fire District #6 (1),10.0,752731.41,5137
+EAST BATON ROUGE,misc,,Hooper Road Fire District #6 (2),10.0,752731.41,5139
+EAST BATON ROUGE,misc,,Hooper Road Fire District #6 (3),5.0,376374.98,5141
+EAST BATON ROUGE,misc,,Hooper Road Fire District #6 (4),15.0,1129106.4,5143
+EAST BATON ROUGE,misc,,Chaneyville Fire District 7 (1),9.09,130175.25,5145
+EAST BATON ROUGE,misc,,Chaneyville Fire District 7 (2),9.09,130175.25,5147
+EAST BATON ROUGE,misc,,Chaneyville Fire District 7 (3),9.09,130175.25,5149
+EAST BATON ROUGE,misc,,Chaneyville Fire District 7 (4),10.0,143205.38,5151
+EAST BATON ROUGE,misc,,Downtown Development District,10.0,0.0,5153
+EAST BATON ROUGE,misc,,Harveston Road Lighting,0.0,0.0,5155
+EAST BATON ROUGE,misc,,B.R. Fire Dept,6.0,0.0,5157
+EAST BATON ROUGE,misc,,B.R. Police System,0.82,2205845.02,5167
+EAST BATON ROUGE,misc,,City of Baton Rouge General Fund,5.44,14633772.56,5169
+EAST BATON ROUGE,misc,,Pride Fire District #8 (1),8.97,223276.56,5171
+EAST BATON ROUGE,misc,,Pride Fire District #8 (2),13.45,334791.53,5173
+EAST BATON ROUGE,misc,,Weed Lien,,0.0,5175
+EAST BATON ROUGE,misc,,Baker Capital Area Transit System,10.6,0.0,5177
+EAST BATON ROUGE,misc,,B.R. Capital Area Transit System,10.6,0.0,5179
+EAST BATON ROUGE,misc,,Zachary Fire District #1,9.0,0.0,5181
+EAST BATON ROUGE,misc,,Baker General Fund,5.76,0.0,5183
+EAST BATON ROUGE,misc,,Zachary General Fund,5.48,0.0,5185
+EAST CARROLL,parish,,General Fund Tax,6.6,422211.89,5207
+EAST CARROLL,parish,,Library Tax,8.22,525839.27,5209
+EAST CARROLL,parish,,Health Unit Tax,2.0,127942.67,5211
+EAST CARROLL,parish,,Courthouse Tax,2.53,161848.63,5213
+EAST CARROLL,parish,,Hospital Tax,10.57,676178.95,5215
+EAST CARROLL,parish,,Port Commission Tax,2.98,190634.84,5217
+EAST CARROLL,parish,,Council on Aging,1.82,116429.06,5219
+EAST CARROLL,parish,,La Coop Ext. Program,2.74,175282.94,5221
+EAST CARROLL,parish,,Law Enforcement Tax,12.85,822033.95,5223
+EAST CARROLL,parish,,Assessment Tax,8.61,550793.63,5225
+EAST CARROLL,road,,Road Maintenance Tax,8.24,527124.93,5229
+EAST CARROLL,school,,Parish School Tax,8.2,524567.03,5233
+EAST CARROLL,school,,Parish School Special Tax,8.24,527124.93,5235
+EAST CARROLL,levee,,Levee Tax,3.86,246929.91,5240
+EAST CARROLL,levee,,Levee Acreage Tax,,12386.56,5242
+EAST CARROLL,drainage,,Drainage Maintenance Tax,8.24,527124.93,5246
+EAST CARROLL,misc,,Garbage Tax,11.67,605431.56,5250
+EAST CARROLL,misc,,Fire Maintenance Tax,2.76,143186.86,5252
+EAST CARROLL,misc,,Fire Bond Tax,0.81,42022.22,5254
+EAST CARROLL,misc,,Bunches Bend Prot. Dist,311.0,437379.82,5256
+EAST CARROLL,misc,,Bunches Bend Prot. Dist. Fee 1,,177618.0,5258
+EAST CARROLL,misc,,Bunches Bend Prot. Dist. Fee 2,,3544.0,5260
+EAST CARROLL,misc,,Town General Tax,12.17,181942.63,5262
+EAST CARROLL,misc,,Town Fire Tax,3.45,51578.27,5264
+EAST CARROLL,misc,,Town Police Tax,2.76,41261.35,5266
+EAST CARROLL,misc,,Forest Tax,,3768.56,5268
+EAST CARROLL,misc,,911 Telephone System,2.0,127942.67,5270
+EAST CARROLL,misc,,Byerley House,1.0,63975.18,5272
+EAST CARROLL,misc,,EC Community Actions,2.0,127942.67,5274
+EAST CARROLL,misc,,Cotton Museum,2.0,127942.67,5276
+EAST FELICIANA,parish,,Parishwide Jackson,1.38,10470.27,5297
+EAST FELICIANA,parish,,Parishwide Other,2.77,1159608.14,5299
+EAST FELICIANA,parish,,Health Unit Tax,3.0,1278655.63,5301
+EAST FELICIANA,parish,,Library Tax,2.5,1065546.47,5303
+EAST FELICIANA,parish,,Assessment District,6.37,2715008.74,5305
+EAST FELICIANA,parish,,Emergency 911,1.0,426218.55,5307
+EAST FELICIANA,parish,,Law Enforcement,5.25,2237648.29,5309
+EAST FELICIANA,school,,School Constitution,3.34,1423569.51,5320
+EAST FELICIANA,school,,School Employee Salary,17.0,7245715.23,5322
+EAST FELICIANA,misc,,Forest Acreage,,12914.74,5326
+EAST FELICIANA,misc,,Fire District,6.25,2663866.57,5328
+EAST FELICIANA,misc,,Fire Protection Fee #1,,313728.0,5330
+EAST FELICIANA,misc,,Fire Protection Fee #2,,67298.0,5332
+EVANGELINE,parish,,Parish Tax Outside,3.39,923175.31,5350
+EVANGELINE,parish,,Elderly Services,0.93,253260.48,5352
+EVANGELINE,parish,,Library,4.76,1296257.96,5354
+EVANGELINE,parish,,Health Unit,1.9,517413.89,5356
+EVANGELINE,parish,,Law Enforcement,5.05,1375231.66,5358
+EVANGELINE,parish,,Assessment District,2.88,784290.53,5360
+EVANGELINE,parish,,Parish Tax Inside,1.69,76665.01,5362
+EVANGELINE,parish,,Elderly Servcies,0.93,42188.44,5364
+EVANGELINE,parish,,Library,4.76,215932.22,5366
+EVANGELINE,parish,,Health Unit,1.9,86191.43,5368
+EVANGELINE,parish,,Law Enforcement,5.05,229087.75,5370
+EVANGELINE,parish,,Assessment District,2.88,130648.06,5372
+EVANGELINE,parish,,E-911,1.04,330393.16,5374
+EVANGELINE,road,,Road District #1,5.26,619364.96,5378
+EVANGELINE,road,,Road District #2,15.11,487758.91,5380
+EVANGELINE,road,,Road District #3,10.07,301710.99,5382
+EVANGELINE,road,,Road District #4,9.66,698439.49,5384
+EVANGELINE,road,,Road District #5,9.96,646534.34,5386
+EVANGELINE,road,,Road District #5,5.06,328460.22,5388
+EVANGELINE,school,,School District Regular,4.12,1121971.18,5392
+EVANGELINE,school,,Schools Special Tax,9.46,2576176.56,5394
+EVANGELINE,school,,School District Regular,4.12,186899.31,5396
+EVANGELINE,school,,Schools Special Tax,9.46,429142.6,5398
+EVANGELINE,school,,School District #2 Maintenance,11.22,3406491.61,5400
+EVANGELINE,school,,Bassile School District #7 Bond 10,10.23,147850.06,5402
+EVANGELINE,school,,Bas. New School District 7,5.97,86280.95,5404
+EVANGELINE,school,,Bas. School District #7 Maint.6,6.05,87436.73,5406
+EVANGELINE,school,,Bas. Ath. Department,2.0,28897.76,5408
+EVANGELINE,drainage,,D.G.D.D. #4,7.38,94956.22,5412
+EVANGELINE,drainage,,P.M.D.D. #8,3.48,10940.88,5414
+EVANGELINE,drainage,,Vid. G.D. #7,3.66,15663.72,5416
+EVANGELINE,drainage,,Mamou Gravity District,1.53,10845.28,5418
+EVANGELINE,drainage,,E.G.D.D. #9,3.55,6713.23,5420
+EVANGELINE,misc,,Fire Protection District #2,5.57,1129670.13,5424
+EVANGELINE,misc,,A.E.F.P.D. Maint,1.0,17432.13,5426
+EVANGELINE,misc,,A.E.F.P.D. Maint,3.97,69205.56,5428
+EVANGELINE,misc,,M.F.P. District,7.31,333596.47,5430
+EVANGELINE,misc,,Lone Pine FPD,20.0,0.0,5432
+EVANGELINE,misc,,P.P.F. District,5.98,432368.0,5434
+EVANGELINE,misc,,Ward 5 F.P.D,11.53,730074.66,5436
+EVANGELINE,misc,,Cem. #1,0.84,70966.0,5438
+EVANGELINE,misc,,Cem. #1,1.12,94621.34,5440
+EVANGELINE,misc,,Cem. #2,1.05,15454.73,5442
+EVANGELINE,misc,,Cem. #3,1.1,17440.89,5444
+EVANGELINE,misc,,Cem. #4,1.32,95438.72,5446
+EVANGELINE,misc,,Cem. #5,1.0,64910.9,5448
+EVANGELINE,misc,,Cem. #5,1.01,65560.01,5450
+EVANGELINE,misc,,Cem. #6,1.08,20722.76,5452
+EVANGELINE,misc,,Cem. #7,1.03,8282.09,5454
+EVANGELINE,misc,,Forestry Tax,,14432.71,5456
+EVANGELINE,misc,,W.D. #1,12.81,821152.26,5458
+FRANKLIN,parish,,Parish General Tax,2.87,276092.59,5487
+FRANKLIN,parish,,Parish General Tax,1.43,40451.29,5489
+FRANKLIN,parish,,Health Unit,3.27,407092.64,5491
+FRANKLIN,parish,,Library,7.59,944903.11,5493
+FRANKLIN,parish,,Road EQ. & S.A,4.27,531585.81,5495
+FRANKLIN,parish,,Law Enforcement,9.16,1140346.26,5497
+FRANKLIN,parish,,Council on Aging,2.05,255210.98,5499
+FRANKLIN,parish,,Hospital Service District,12.94,1610950.99,5501
+FRANKLIN,parish,,Assessment District,6.93,862746.18,5503
+FRANKLIN,parish,,Courthouse Maintenance,4.03,501707.45,5505
+FRANKLIN,school,,Aid to Education,4.49,558969.93,5509
+FRANKLIN,school,,Constitutional,4.57,568929.31,5511
+FRANKLIN,school,,Maint. & Imp,15.51,1930873.87,5513
+FRANKLIN,levee,,District Levee,4.59,424948.73,5517
+FRANKLIN,drainage,,Drainage Maintenance,11.06,1376894.38,5521
+FRANKLIN,drainage,,Equipment,8.06,1003414.89,5523
+FRANKLIN,misc,,Forestry Tax,,6171.94,5527
+FRANKLIN,misc,,Fire District I-Crowville,4.01,98612.46,5529
+FRANKLIN,misc,,Fire District II,10.47,262905.54,5531
+FRANKLIN,misc,,Fire District III,14.9,116535.17,5533
+FRANKLIN,misc,,Fire District IV,10.62,127671.44,5535
+FRANKLIN,misc,,Fire District V,9.77,210412.77,5537
+GRANT,parish,,General Alimony,4.13,323885.92,5557
+GRANT,parish,,Maintenance Courthouse,2.96,232131.31,5559
+GRANT,parish,,Health Unit,1.9,149003.21,5561
+GRANT,parish,,Library,10.02,785795.87,5563
+GRANT,parish,,Parish Jail Tax,19.0,1490032.08,5565
+GRANT,parish,,Assessment District,6.99,548174.96,5567
+GRANT,parish,,Law Enforcement R-STK,15.84,36860.31,5569
+GRANT,parish,,Law Enforcement District R-STK,11.95,27808.13,5571
+GRANT,parish,,General Alimony R-STK,4.13,9610.68,5573
+GRANT,parish,,Law Enforcement,11.95,937151.76,5575
+GRANT,parish,,Law Enforcement,15.84,1242216.22,5577
+GRANT,parish,,Parish Jail Tax R-STK,19.0,44213.75,5579
+GRANT,parish,,Assessment District R-STK,6.99,16266.01,5581
+GRANT,parish,,Library R-STK,10.02,23316.94,5583
+GRANT,parish,,Health Unit R-STK,1.9,4421.38,5585
+GRANT,parish,,Courthouse Maint R-STK,2.96,6888.04,5587
+GRANT,parish,,Red River Waterway,0.78,61169.74,5589
+GRANT,parish,,Red River Waterway,1.45,113712.97,5591
+GRANT,road,,Road Tax,7.9,619539.66,5595
+GRANT,road,,Road Tax R-STK,7.9,18383.62,5597
+GRANT,school,,Constitutional,5.17,405445.57,5601
+GRANT,school,,General Support,6.34,497200.18,5603
+GRANT,school,,Building & Repair,4.75,372508.02,5605
+GRANT,school,,School Salary Supp,11.38,892450.8,5607
+GRANT,school,,Constitutional R-STK,5.17,12030.8,5609
+GRANT,school,,General Support R-STK,6.34,14753.43,5611
+GRANT,school,,Building & Repair R-STK,4.75,11053.44,5613
+GRANT,school,,School Salary Supp. R-STK,11.38,26481.71,5615
+GRANT,school,,Grant Jr. High Bonds,15.0,293125.72,5617
+GRANT,school,,South Grant Maint. Colfax,1.9,37129.26,5619
+GRANT,school,,District 33 Maintenance Colfax,2.37,46313.86,5621
+GRANT,school,,Building & Repair Colfax,5.94,116077.78,5623
+GRANT,school,,SD33 SD01 Colfax,2.0,39083.43,5625
+GRANT,school,,Grant Jr. High Bonds-Pollock,15.0,461490.2,5635
+GRANT,school,,District 33 Maintenance Pollock,2.5,72915.45,5637
+GRANT,school,,South Grant Maint. Pollock,1.9,58455.43,5639
+GRANT,school,,Building & Repair Pollock,6.0,184596.08,5641
+GRANT,school,,SD33 SD09 Pollock,2.0,61532.03,5643
+GRANT,school,,Grant Jr. High Bonds Dry Prong,15.0,243973.84,5645
+GRANT,school,,SD 33 Maintenance Dry Prong,2.37,38547.87,5647
+GRANT,school,,SD 33 -SD11 Dry Prong,2.0,32529.84,5649
+GRANT,school,,South Grant Maint. Dry Prong,1.9,30903.35,5651
+GRANT,school,,Geo. School District #16 Bldg. & Rep,14.81,78587.41,5653
+GRANT,school,,Geo. School District #16 Bldg. & Rep,3.97,21066.31,5655
+GRANT,school,,Mont. School District #21 Bldg. & Rep,4.09,17236.4,5657
+GRANT,school,,Mont. School District #21 Bond,15.0,63214.16,5659
+GRANT,school,,Verda School District #31 Bldg. & Rep,3.68,8572.31,5661
+GRANT,school,,Verda School District #31 Bond,19.0,44259.19,5663
+GRANT,levee,,19TH Levee District,6.0,92761.12,5667
+GRANT,misc,,Hospital District #1,2.2,67136.41,5671
+GRANT,misc,,Hospital District #7,4.31,23629.66,5673
+GRANT,misc,,Recreation District #2,2.26,32667.83,5675
+GRANT,misc,,Forestry Tax,,14879.62,5677
+GRANT,misc,,Fire District #2,12.56,46302.87,5679
+GRANT,misc,,Fire District #1,20.24,325086.85,5681
+GRANT,misc,,Fire District #3,13.42,118524.92,5683
+GRANT,misc,,Fire District #4,9.2,34385.34,5685
+GRANT,misc,,Fire District #5,11.03,329294.67,5687
+GRANT,misc,,Fire District #6,11.81,170710.33,5689
+GRANT,misc,,Fire District #7,12.26,22019.03,5691
+IBERIA,parish,,Parish Tax Outside,4.04,1698083.79,5713
+IBERIA,parish,,Public Library,2.5,1527518.86,5715
+IBERIA,parish,,Public Bldg. Maintenance,4.65,2841185.07,5717
+IBERIA,parish,,Public Health Unit Maint,2.06,1258675.54,5719
+IBERIA,parish,,Assessment District,3.59,2193517.08,5721
+IBERIA,parish,,Teche Vermilion FW District,1.42,867630.71,5723
+IBERIA,parish,,Law Enforcement District,10.3,6296798.44,5725
+IBERIA,school,,Parishwide School,4.3,2627332.43,5729
+IBERIA,school,,Special Maint. & Oper,6.15,3757696.38,5731
+IBERIA,school,,School District PW Bond,4.7,2871735.45,5733
+IBERIA,school,,Parishwide School Bond,3.87,2364599.19,5735
+IBERIA,school,,Parishwide School Bond,5.8,3543843.74,5737
+IBERIA,school,,Parishwide School Bond,10.63,6495010.17,5739
+IBERIA,levee,,Atchafalaya Levee District,3.89,184892.95,5743
+IBERIA,levee,,Atchafalaya Levee District Partial,3.89,13572.33,5745
+IBERIA,drainage,,Parishwide Drainage,3.91,2389039.49,5749
+IBERIA,misc,,Fire District #1,8.52,3575690.76,5753
+IBERIA,misc,,Exempt Municipalities,2.02,385192.68,5755
+IBERIA,misc,,Squirrel Run Levee District,30.0,118916.42,5757
+IBERIA,misc,,Twin Parish Port 1,4.0,312552.7,5759
+IBERIA,misc,,Twin Parish Port 2,1.0,78137.51,5761
+IBERIA,misc,,Forest Protection Tax,,5308.98,5763
+IBERVILLE,parish,,Parish General Fund City Limits,1.24,445721.34,5791
+IBERVILLE,parish,,Parish General Fund Outside,2.48,2128428.63,5793
+IBERVILLE,parish,,Library Tax,3.99,4858588.76,5795
+IBERVILLE,parish,,Law Enforcement,7.0,8523846.73,5797
+IBERVILLE,parish,,Law Enforcement,5.0,6088461.95,5799
+IBERVILLE,parish,,Law Enforcement,10.0,12176923.89,5801
+IBERVILLE,parish,,Assessors Fund,2.06,2508444.07,5803
+IBERVILLE,school,,School Regular,3.48,4237569.42,5807
+IBERVILLE,school,,Parishwide School,6.21,7561869.57,5809
+IBERVILLE,school,,School Alternative,1.78,2167492.4,5811
+IBERVILLE,school,,School Board,4.84,5881454.11,5813
+IBERVILLE,school,,School District #5 Consolidated,30.94,37675401.67,5815
+IBERVILLE,school,,Parishwide School,10.48,12761415.95,5817
+IBERVILLE,levee,,Atchafalaya Levee District,3.89,3428578.77,5821
+IBERVILLE,levee,,Pontchartrain Levee District,3.53,1178421.77,5823
+IBERVILLE,drainage,,Parishwide Drainage,4.99,6076280.65,5827
+IBERVILLE,misc,,Public Building Maintenance,2.99,3640897.47,5831
+IBERVILLE,misc,,Recreation District,2.99,3640897.47,5833
+IBERVILLE,misc,,General Fund Maringouin,4.22,20242.73,5835
+IBERVILLE,misc,,General Fund Plaquemines,4.85,208665.88,5837
+IBERVILLE,misc,,Plaquemines Police Dept,3.1,133374.06,5839
+IBERVILLE,misc,,Plaquemines Public Bldgs,3.1,133374.06,5841
+IBERVILLE,misc,,White Castle General,7.0,31006.69,5843
+IBERVILLE,misc,,Fire Protection District,6.78,98955.21,5845
+IBERVILLE,misc,,Fire Protection District,3.9,366102.69,5847
+IBERVILLE,misc,,Grass Cutting Fee- City,,3123.38,5849
+IBERVILLE,misc,,Parish Grass Cutting Fee,,4395.0,5851
+IBERVILLE,misc,,Timber,,18457.86,5853
+JACKSON,parish,,General Fund Tax,5.9,1144604.95,5873
+JACKSON,parish,,Ambulance Service,5.88,1140725.46,5875
+JACKSON,parish,,Recreation Tax,5.07,983581.02,5877
+JACKSON,parish,,Law Enforcement Regular,13.71,2659747.63,5879
+JACKSON,parish,,Law Enforcement Special,9.23,1790625.14,5881
+JACKSON,parish,,Hospital Operation,12.38,2401728.66,5883
+JACKSON,parish,,Council on Aging,2.93,568422.92,5885
+JACKSON,parish,,Library Operation,5.25,1018501.05,5887
+JACKSON,parish,,Health Unit,0.88,170723.57,5889
+JACKSON,parish,,J.P. Assessor,1.87,362780.35,5891
+JACKSON,road,,Roads & Bridges,5.6,1086404.34,5895
+JACKSON,road,,Paving Roads,4.87,944783.78,5897
+JACKSON,school,,Parish Schools,5.45,1057308.34,5901
+JACKSON,school,,Maintenance & Operation,8.42,1633482.38,5903
+JACKSON,school,,Add. Supp. M/O,5.98,1160121.69,5905
+JACKSON,school,,Add. Supp. M/O,8.33,1616022.36,5907
+JACKSON,misc,,Fire District WD1,12.01,280122.95,5911
+JACKSON,misc,,Fire District WD2,19.72,230836.27,5913
+JACKSON,misc,,Fire District WD4,9.84,492734.5,5915
+JACKSON,misc,,Fire District WD3,10.74,311671.35,5917
+JACKSON,misc,,Forestry Tax,,25427.2,5919
+JEFFERSON,parish,,Parish of Jefferson,1.21,4856522.82,5946
+JEFFERSON,parish,,Library Maintenance,5.72,26673754.45,5948
+JEFFERSON,parish,,Health Unit,2.15,10025949.85,5950
+JEFFERSON,parish,,Juvenile Detention Home,3.34,15575230.8,5952
+JEFFERSON,parish,,Coroner's Foren. Fac,1.0,4663248.93,5954
+JEFFERSON,parish,,Coroner's Office,0.54,2518154.42,5956
+JEFFERSON,parish,,Sheriff,8.28,38611657.56,5958
+JEFFERSON,parish,,Sheriff JPSO Protection,7.0,32642705.67,5960
+JEFFERSON,school,,School District C,2.7,12590760.71,5964
+JEFFERSON,school,,Schools District,7.32,34134951.26,5966
+JEFFERSON,school,,Schools Parishwide M,6.48,30217825.71,5968
+JEFFERSON,school,,School District #1,3.71,17300637.87,5970
+JEFFERSON,school,,School District J,8.34,38891460.87,5972
+JEFFERSON,levee,,E. Jefferson Levee District,3.82,12060171.45,5976
+JEFFERSON,levee,,W. Jefferson Levee District,4.74,6633219.21,5978
+JEFFERSON,levee,,W. Jefferson Levee District-Special,4.48,6269371.75,5980
+JEFFERSON,levee,,Lafitte Area Ind. Levee District,4.17,182889.81,5982
+JEFFERSON,levee,,Grand Isle Levee District,4.58,253969.14,5984
+JEFFERSON,drainage,,Consolidated Drainage Dist. #2 M,4.3,19747687.09,5988
+JEFFERSON,drainage,,Consolidated Drainage Dist. #2 SELA,4.77,21906155.21,5990
+JEFFERSON,misc,,Transportation System,1.85,8627024.97,5994
+JEFFERSON,misc,,"Transport. System, Disabled, etc",0.92,4290190.1,5996
+JEFFERSON,misc,,Ambulance Service,9.82,544534.22,5998
+JEFFERSON,misc,,Garbage District #1,3.8,13723622.7,6000
+JEFFERSON,misc,,Cons. Sewerage District #1 E&W,4.75,17253300.95,6002
+JEFFERSON,misc,,East Bank Cons. Fire Prot,23.76,52329233.76,6004
+JEFFERSON,misc,,Fire Prot. District #3,18.93,4083993.89,6006
+JEFFERSON,misc,,Fire Prot. District #5,25.0,5627057.39,6008
+JEFFERSON,misc,,Fire Prot. District #9,18.98,1052469.34,6010
+JEFFERSON,misc,,Fire Prot. District #6 M,24.81,6183602.64,6012
+JEFFERSON,misc,,Fire Prot. District #7 M,23.23,6338934.74,6014
+JEFFERSON,misc,,Fire Prot. District #8 M,23.6,9727869.35,6016
+JEFFERSON,misc,,Cons. Water #2,4.76,20807042.86,6018
+JEFFERSON,misc,,Cons. Rec. & CCPD,9.22,33283703.96,6020
+JEFFERSON,misc,,Court & Judicial/Comm Park,0.9,4196918.87,6022
+JEFFERSON,misc,,Special Service Dist,2.23,8076214.38,6024
+JEFFERSON,misc,,Comm. Cen. Play. District #16,9.89,548415.95,6026
+JEFFERSON,misc,,Parish Con. Road Light District,2.68,9654734.89,6028
+JEFFERSON,misc,,Road Lighting District #7,4.91,272266.8,6030
+JEFFERSON,misc,,Grand Isle Port Commission,4.51,277059.4,6032
+JEFFERSON,misc,,Inspector General,0.47,1693170.65,6034
+JEFFERSON,misc,,SNIBD,44.34,1042010.96,6036
+JEFFERSON,misc,,Plantation Est. Sec. Dist,,208500.0,6038
+JEFFERSON,misc,,Demolition Charge,,528577.82,6040
+JEFFERSON,misc,,Demolition Collection Fee,,81860.69,6042
+JEFFERSON,misc,,Weed Control Collection Charge,,46994.98,6044
+JEFFERSON,misc,,Weed Control Liens,,338660.3,6046
+JEFFERSON,misc,,Harahan,21.07,2312964.5,6048
+JEFFERSON,misc,,Kenner Only War,0.59,383251.34,6050
+JEFFERSON,misc,,MCG Security Fee,,338520.0,6051
+JEFFERSON,misc,,TNIBD,,1014000.0,6053
+JEFFERSON,misc,,Grand Isle Mosquito Control,,3803.28,6055
+JEFFERSON,misc,,Harahan Fire Protection,,63735.0,6057
+JEFFERSON,misc,,Harahan Garbage Fees,,277767.0,6059
+JEFFERSON,misc,,Stonebridge Special District,,450401.0,6061
+JEFFERSON,misc,,Fire Protection District #4,13.21,673226.19,6063
+JEFFERSON DAVIS,parish,,General,4.02,884779.33,6087
+JEFFERSON DAVIS,parish,,Courthouse Maintenance,2.53,776691.33,6089
+JEFFERSON DAVIS,parish,,Library,5.66,1737600.28,6091
+JEFFERSON DAVIS,parish,,Mosquito District,7.6,2333180.07,6101
+JEFFERSON DAVIS,parish,,Law Enforcement Constitutional,6.08,1866549.89,6103
+JEFFERSON DAVIS,parish,,Law Enforcement Voted Issue,5.83,1789793.52,6105
+JEFFERSON DAVIS,parish,,Assessment District,2.46,755207.41,6107
+JEFFERSON DAVIS,parish,,Cooperative Ex,0.94,288578.68,6109
+JEFFERSON DAVIS,parish,,General In,2.01,174672.31,6111
+JEFFERSON DAVIS,road,,Road District #10,11.33,1001917.48,6115
+JEFFERSON DAVIS,road,,Road District #11,11.5,128793.08,6117
+JEFFERSON DAVIS,road,,Road District #12,10.2,869260.59,6119
+JEFFERSON DAVIS,road,,Sub Road District #1,10.37,348911.07,6121
+JEFFERSON DAVIS,school,,Constitutional,6.48,1989346.2,6125
+JEFFERSON DAVIS,school,,School Voted,10.77,3306360.11,6127
+JEFFERSON DAVIS,school,,School District #1 Maint,11.29,504973.18,6129
+JEFFERSON DAVIS,school,,School District #1 Bond (2024),4.0,178910.9,6131
+JEFFERSON DAVIS,school,,School District #1 Special Maint,7.85,351112.35,6133
+JEFFERSON DAVIS,school,,School District #2 Maint,11.85,1067297.3,6135
+JEFFERSON DAVIS,school,,School District #2 Bond (2019),13.0,1170872.55,6137
+JEFFERSON DAVIS,school,,School District #3 Maint,14.98,299179.86,6139
+JEFFERSON DAVIS,school,,School District #22 Bond (2020),19.5,288531.07,6141
+JEFFERSON DAVIS,school,,School District #3 SPL Maint,3.53,70499.89,6143
+JEFFERSON DAVIS,school,,School District #22 Maint,12.04,178149.59,6145
+JEFFERSON DAVIS,school,,School District #5 Maint,4.15,139631.45,6147
+JEFFERSON DAVIS,school,,School District #5 Bond (2022),3.15,105985.06,6149
+JEFFERSON DAVIS,school,,School District #8 Bond (2016),7.3,380299.32,6151
+JEFFERSON DAVIS,school,,School Welsh-Roan Maint,11.66,580923.75,6153
+JEFFERSON DAVIS,school,,School Welsh-Roan Bond,12.0,597866.74,6155
+JEFFERSON DAVIS,school,,School District #8 Maint,8.88,462612.57,6157
+JEFFERSON DAVIS,drainage,,D.D. #1 Sub A,11.39,125346.79,6161
+JEFFERSON DAVIS,drainage,,D.D. #1 Consolidated,7.62,186785.78,6163
+JEFFERSON DAVIS,drainage,,G. Marais D.D,6.7,195248.75,6165
+JEFFERSON DAVIS,drainage,,Broadmore D.D,8.8,361522.13,6167
+JEFFERSON DAVIS,drainage,,Nezpique D.D,9.0,190950.3,6169
+JEFFERSON DAVIS,drainage,,D.D. #5,10.78,25783.45,6171
+JEFFERSON DAVIS,drainage,,D.D. #6,5.48,192322.78,6173
+JEFFERSON DAVIS,drainage,,D.D. #7,4.22,100628.27,6175
+JEFFERSON DAVIS,drainage,,Welsh D.D,4.86,128369.63,6177
+JEFFERSON DAVIS,drainage,,Lake Arthur Drainage,5.51,62552.55,6179
+JEFFERSON DAVIS,drainage,,Marsh Bayou Drainage,9.93,17124.93,6181
+JEFFERSON DAVIS,drainage,,D.D. #9,9.21,219524.29,6183
+JEFFERSON DAVIS,misc,,Central WW District,10.24,631741.79,6187
+JEFFERSON DAVIS,misc,,Fire District #1-Maint,9.84,55250.58,6189
+JEFFERSON DAVIS,misc,,Fire District #1-Special Maint,10.49,58900.01,6191
+JEFFERSON DAVIS,misc,,Fire District #2-Maint,11.04,568689.49,6193
+JEFFERSON DAVIS,misc,,Fire District #3-Maint,4.85,386085.63,6195
+JEFFERSON DAVIS,misc,,Fire District #3-Special Maint,3.59,285788.57,6197
+JEFFERSON DAVIS,misc,,Fire District #4-Maint,6.99,258063.15,6199
+JEFFERSON DAVIS,misc,,Fire District #4-Special Maint,5.0,184594.73,6201
+JEFFERSON DAVIS,misc,,Fire District #5 Maintenance,5.15,164398.21,6203
+JEFFERSON DAVIS,misc,,Fire District #5 Special Maintenance,5.14,164077.67,6205
+JEFFERSON DAVIS,misc,,Fire District #5 Special-Maint. 2,10.0,319215.6,6207
+JEFFERSON DAVIS,misc,,Fire District #6 Maintenance,8.71,128879.15,6209
+JEFFERSON DAVIS,misc,,Fire District #6 Special Maintenance,5.56,82267.92,6211
+JEFFERSON DAVIS,misc,,Fire District #6 Bond,4.0,59185.86,6213
+JEFFERSON DAVIS,misc,,Fire District #7 Maintenance,9.54,16452.84,6215
+JEFFERSON DAVIS,misc,,Fenton Gen. Alimony,7.63,12243.85,6217
+JEFFERSON DAVIS,misc,,Jennings Gen. Alimony,7.24,533143.73,6219
+JEFFERSON DAVIS,misc,,Jennings Street Maintenance,8.96,659809.74,6221
+JEFFERSON DAVIS,misc,,Jennings Library,4.01,295296.27,6223
+JEFFERSON DAVIS,misc,,Welsh Gen. Alimony,6.31,127044.74,6225
+JEFFERSON DAVIS,misc,,Lake Arthur Gen. Alimony,8.14,92406.8,6227
+JEFFERSON DAVIS,misc,,Lake Arthur Street,5.51,62552.55,6229
+JEFFERSON DAVIS,misc,,Lake Arthur Bond,4.1,46543.96,6231
+JEFFERSON DAVIS,misc,,Lake Arthur Recreation,2.82,32012.48,6233
+JEFFERSON DAVIS,misc,,Elton Gen. Alimony,5.48,27960.27,6235
+JEFFERSON DAVIS,misc,,Forestry Tax,,4624.34,6237
+LAFAYETTE,parish,,Parish Tax,3.25,1579869.86,6258
+LAFAYETTE,parish,,Parish Tax City,1.63,3842611.55,6268
+LAFAYETTE,parish,,Courthouse Complex,2.51,7155476.52,6270
+LAFAYETTE,parish,,Library 2017-2026,3.12,8894450.73,6272
+LAFAYETTE,parish,,Library 2023-2032,1.84,5245445.55,6274
+LAFAYETTE,parish,,Roads/Hwys/Bridges Bonds,1.85,5273968.76,6276
+LAFAYETTE,parish,,Detention Correctional Fac,2.21,6300244.03,6278
+LAFAYETTE,parish,,Juvenile Det. & Rehab,1.25,3563572.94,6280
+LAFAYETTE,parish,,Airport Regional,1.71,4874850.83,6282
+LAFAYETTE,parish,,Teche-Ver Water District,1.42,4048121.76,6284
+LAFAYETTE,parish,,Economic Development,1.8,5131429.9,6286
+LAFAYETTE,parish,,Assessment District,1.67,4760816.26,6288
+LAFAYETTE,parish,,Law Enforcement L,8.6,24516777.19,6290
+LAFAYETTE,parish,,Law Enforcement,8.76,24972887.8,6292
+LAFAYETTE,parish,,Bayou Vermilion Dist. Bonds,0.1,285093.97,6294
+LAFAYETTE,parish,,Bayou Vermilion Maintenance,0.75,2138126.08,6296
+LAFAYETTE,parish,,Downtown Dev. Comm Sub District,15.17,639783.96,6298
+LAFAYETTE,parish,,"Health Unit, Mosquito, etc",3.81,10861498.23,6300
+LAFAYETTE,road,,Road and Bridges,4.47,12743019.08,6304
+LAFAYETTE,school,,School,4.92,14025873.15,6308
+LAFAYETTE,school,,School District #1 Consolidated Special,7.79,22207628.21,6310
+LAFAYETTE,school,,School District #1 Consolidated Improve,5.0,14254178.26,6312
+LAFAYETTE,school,,School District #1 Consolidated Operational,17.88,50972055.54,6314
+LAFAYETTE,drainage,,Drainage Maint,3.58,10205818.19,6318
+LAFOURCHE,parish,,Parish Council,2.74,2179485.98,6339
+LAFOURCHE,parish,,Criminal,0.69,34430.77,6341
+LAFOURCHE,parish,,"Health, Lib",3.69,3119293.33,6343
+LAFOURCHE,parish,,Public Building,2.52,2130249.11,6345
+LAFOURCHE,parish,,Library,1.67,1411712.7,6347
+LAFOURCHE,parish,,Library,4.11,3474334.85,6349
+LAFOURCHE,parish,,Parish Recreation,1.67,1411712.7,6351
+LAFOURCHE,parish,,Juvenile Justice,3.22,2705078.23,6353
+LAFOURCHE,parish,,Council on Aging,2.03,1716034.0,6355
+LAFOURCHE,parish,,Health Unit,0.83,701629.67,6357
+LAFOURCHE,parish,,Law Enforcement,10.5,8876037.94,6359
+LAFOURCHE,parish,,Assessment District,2.5,2113342.37,6361
+LAFOURCHE,school,,Schools Const,3.68,3110839.96,6365
+LAFOURCHE,school,,Schools Special Maint,7.59,6416107.43,6367
+LAFOURCHE,school,,Schools Salary,7.59,6416107.43,6369
+LAFOURCHE,school,,Schools A/C,7.59,6416107.43,6371
+LAFOURCHE,school,,Schools Safety,4.05,3423614.64,6373
+LAFOURCHE,school,,Schools Bond,12.1,10228577.06,6375
+LAFOURCHE,school,,Schools-Retirement,2.03,1716034.0,6377
+LAFOURCHE,levee,,South Lafourche Levee Const,4.86,1895703.78,6381
+LAFOURCHE,levee,,South Lafourche Levee 1988,5.0,1950312.54,6383
+LAFOURCHE,levee,,North Lafourche Levee 2018 RB,5.58,1469251.25,6385
+LAFOURCHE,levee,,North Lafourche Levee Const. RB,5.0,1316533.37,6387
+LAFOURCHE,levee,,North Lafourche Levee 2018 LB,5.58,1064177.02,6389
+LAFOURCHE,levee,,North Lafourche Levee Const. LB,5.0,953563.64,6391
+LAFOURCHE,drainage,,Drainage Works & Roads,8.1,6847229.27,6395
+LAFOURCHE,misc,,Fire District 1,9.29,647109.62,6399
+LAFOURCHE,misc,,Fire District 2,5.24,278876.63,6401
+LAFOURCHE,misc,,Fire District 3,8.97,3569317.53,6403
+LAFOURCHE,misc,,Fire District 4,4.81,87207.02,6405
+LAFOURCHE,misc,,Fire District 5-Maintenance,21.84,80656.82,6407
+LAFOURCHE,misc,,Fire District 3 Maintenance,7.0,2785419.67,6409
+LAFOURCHE,misc,,Fire District 6 Bond,1.55,130650.71,6411
+LAFOURCHE,misc,,Fire District 6 Maintenance,5.82,490572.34,6413
+LAFOURCHE,misc,,Fire District 7,13.72,155598.39,6415
+LAFOURCHE,misc,,Fire District 9,10.42,38631.71,6417
+LAFOURCHE,misc,,Fire T&L #6,16.05,42553.33,6419
+LAFOURCHE,misc,,Laf. Ambulance,3.58,1315062.36,6429
+LAFOURCHE,misc,,Hospital District 1 Bond,0.8,293869.77,6431
+LAFOURCHE,misc,,Hospital District 1 Maintenance,3.86,1417921.66,6433
+LAFOURCHE,misc,,Hospital District 2,1.79,281326.54,6435
+LAFOURCHE,misc,,Water District 1,3.67,2618010.83,6437
+LAFOURCHE,misc,,Special Service #1,1.85,1306197.27,6439
+LAFOURCHE,misc,,Bayou Lafourche Fresh Water,2.11,1781015.57,6441
+LAFOURCHE,misc,,Greater Lafourche Port,6.54,2402371.42,6443
+LAFOURCHE,misc,,Central Lafourche Ambulance,3.0,471496.01,6445
+LAFOURCHE,misc,,Fire District 8-C (Trailers),0.0,16425.0,6447
+LAFOURCHE,misc,,Special Education District,2.2,808141.31,6449
+LAFOURCHE,misc,,Recreation #2,2.77,192391.55,6451
+LAFOURCHE,misc,,Recreation #11,9.0,409179.63,6453
+LAFOURCHE,misc,,Recreation #1,2.0,147952.22,6455
+LAFOURCHE,misc,,Recreation #8,10.35,41477.21,6457
+LAFOURCHE,misc,,Bayou Blue Fire Dist,20.0,782400.24,6459
+LAFOURCHE,misc,,Veterans District,0.98,359991.16,6461
+LAFOURCHE,misc,,Abatement,,207267.94,6463
+LAFOURCHE,misc,,Fire Dist 8-A,,30825.0,6465
+LAFOURCHE,misc,,Fire Dist 8-B,,24900.0,6467
+LAFOURCHE,misc,,Fire Dist 8-A Multiple Structure,,750.0,6469
+LAFOURCHE,misc,,Fire Dist 8-B Multiple Structure,,1650.0,6471
+LAFOURCHE,misc,,Fire Dist 8-C,,150900.0,6473
+LAFOURCHE,misc,,Forestry Tax,,4844.43,6475
+LASALLE,parish,,Assessors District,8.03,1033545.56,6495
+LASALLE,parish,,Parish General Fund,3.14,404151.27,6497
+LASALLE,parish,,Library M&O,5.82,749094.38,6499
+LASALLE,parish,,Library Tax - Maint. & Construction,1.98,254847.98,6501
+LASALLE,parish,,Ambulance Tax,3.86,496821.14,6503
+LASALLE,parish,,Road & Bridge,8.16,1050279.32,6505
+LASALLE,parish,,Health Unit,0.91,117383.38,6507
+LASALLE,parish,,Courthouse Maintenance,6.53,840477.84,6509
+LASALLE,parish,,Council on Aging,0.8,102968.48,6511
+LASALLE,parish,,Law Enforcement Maintenance,10.25,1319285.89,6513
+LASALLE,parish,,Law Enforcement Maintenance,7.47,961467.24,6515
+LASALLE,parish,,Law Enforcement AF,12.99,1671951.78,6517
+LASALLE,road,,Road District #1,7.71,61122.5,6521
+LASALLE,road,,Road District #2,6.36,85031.2,6523
+LASALLE,road,,Road District #3,4.74,129523.4,6525
+LASALLE,road,,Road District #3 New,3.03,82796.37,6527
+LASALLE,road,,Road District #4,7.19,60810.77,6529
+LASALLE,road,,Road District #5,7.23,50876.95,6531
+LASALLE,road,,Road District #6,8.31,97615.94,6533
+LASALLE,road,,Road District #7,7.39,109544.15,6535
+LASALLE,road,,Road District #8,5.74,152433.41,6537
+LASALLE,road,,Road District #9,6.74,42387.75,6539
+LASALLE,road,,Road District #10,4.45,21185.5,6541
+LASALLE,school,,School Operating & Maint,16.58,2134022.52,6545
+LASALLE,school,,Constitution 1A,4.06,522565.04,6547
+LASALLE,school,,Special Leeway #1AM,8.3,1068299.95,6549
+LASALLE,school,,Special B&C #1-A,4.35,559891.82,6551
+LASALLE,school,,Special District 1AR,4.35,559891.82,6553
+LASALLE,school,,Special Dist. 1AR,1.98,254847.98,6555
+LASALLE,levee,,Levee District,4.59,8686.8,6559
+LASALLE,misc,,Eden Fire,10.55,77291.24,6563
+LASALLE,misc,,Hospital District #1,8.28,376592.2,6565
+LASALLE,misc,,Hospital District #2,4.16,343580.27,6567
+LASALLE,misc,,Sewer District #1,9.69,80684.12,6569
+LASALLE,misc,,Rogers-Nebo Fire District #1,4.75,93497.21,6571
+LASALLE,misc,,Rogers-Nebo Fire District #2,4.82,94874.57,6573
+LASALLE,misc,,WWHall Fire District Maint. #1,7.16,37434.65,6575
+LASALLE,misc,,WWHall Fire District Maint. #2,7.16,37434.65,6577
+LASALLE,misc,,Recreation District #5,4.69,96377.83,6579
+LASALLE,misc,,Recreation District #22,6.42,271354.93,6581
+LASALLE,misc,,Recreation District #10,14.51,74441.91,6583
+LASALLE,misc,,Forestry Tax,,24644.95,6585
+LASALLE,misc,,Sumv-Rose FD,15.48,128011.37,6595
+LASALLE,misc,,Fire District Little Creek,14.69,92741.09,6597
+LINCOLN,parish,,General Alimony In,1.68,446147.29,6617
+LINCOLN,parish,,Library Operation,3.8,2137952.31,6619
+LINCOLN,parish,,Parishwide Construction,4.1,2481190.71,6621
+LINCOLN,parish,,Law Enforcement Dist. OP,7.47,4202831.98,6623
+LINCOLN,parish,,Law Enforcement Dist. CM,4.41,2481190.71,6625
+LINCOLN,parish,,Parishwide Assessment District,1.95,1097126.96,6627
+LINCOLN,parish,,General Alimony Out,3.37,1001107.67,6629
+LINCOLN,road,,Parishwide Road & Maintenance,4.41,2481190.71,6633
+LINCOLN,school,,School District #1,16.75,6452951.43,6637
+LINCOLN,school,,Maintenance & Operation District #1,2.53,974684.01,6639
+LINCOLN,school,,School District #3,11.5,854952.12,6641
+LINCOLN,school,,Maintenance & Operation District #3,3.33,247564.58,6643
+LINCOLN,school,,School District #5,2.85,129443.79,6645
+LINCOLN,school,,Maintenance & Operation District #6,2.69,153045.66,6647
+LINCOLN,school,,School District #6,14.0,796519.65,6649
+LINCOLN,school,,Parishwide M&0,9.54,5367472.68,6651
+LINCOLN,school,,Parishwide M&0,8.09,4551659.87,6653
+LINCOLN,school,,Parishwide Special Repair & Equip,4.69,2638724.88,6655
+LINCOLN,school,,Parishwide Special M&O,4.69,2638724.88,6657
+LINCOLN,school,,Parishwide Constitutional,3.73,2098604.1,6659
+LINCOLN,misc,,Forestry Tax,,18059.92,6663
+LINCOLN,misc,,Fire Fee,,710568.0,6665
+LINCOLN,misc,,Ruston General Fund,4.63,1318216.36,6667
+LINCOLN,misc,,Ruston Recreation Tax,2.58,734558.38,6669
+LINCOLN,misc,,Dubach Handling Fee,,1521.0,6671
+LINCOLN,misc,,Dubach General Maintenance,6.89,30800.85,6673
+LINCOLN,misc,,Grambling Capital Outlay,5.4,106211.02,6675
+LINCOLN,misc,,Grambling Fire Protection,14.97,294442.34,6677
+LINCOLN,misc,,Grambling Police Dept,3.82,75135.21,6679
+LINCOLN,misc,,Grambling Public Imp. Bond,7.31,143778.82,6681
+LINCOLN,misc,,Grambling Public Streets,4.52,88903.03,6683
+LINCOLN,misc,,Grambling Water System,4.27,83985.97,6685
+LINCOLN,misc,,Simsboro Handling Fee,,1095.75,6687
+LINCOLN,misc,,Simsboro General Fund,5.08,20711.64,6689
+LIVINGSTON,parish,,Parish Law Enforcement City Regular,10.87,2327224.55,6709
+LIVINGSTON,parish,,Parish Tax,2.32,1651293.57,6711
+LIVINGSTON,parish,,Health Unit-City,1.5,321159.18,6713
+LIVINGSTON,parish,,Health Unit,1.5,1067744.52,6715
+LIVINGSTON,parish,,Library-City,7.53,1612144.55,6717
+LIVINGSTON,parish,,Library,7.53,5359624.02,6719
+LIVINGSTON,parish,,Juv. Dention Center,2.49,2305405.04,6721
+LIVINGSTON,parish,,Council on Aging,2.0,1851723.29,6723
+LIVINGSTON,parish,,Assessors Tax District City L Outside,6.52,4640723.05,6725
+LIVINGSTON,parish,,Assessors City V Outside,0.48,341656.38,6727
+LIVINGSTON,parish,,Assessors Tax District L,6.52,1395903.4,6729
+LIVINGSTON,parish,,Assessors Tax District V,0.48,102765.89,6731
+LIVINGSTON,parish,,City Parish City,1.16,248351.59,6732
+LIVINGSTON,parish,,Law Enforcement Regular Outside,10.87,7736919.78,6734
+LIVINGSTON,parish,,Law Enforcement,10.45,9675316.04,6736
+LIVINGSTON,road,,Road & Equipment Maintenance-City,5.0,1070496.97,6740
+LIVINGSTON,road,,Road & Equipment Maintenance,5.0,3558956.65,6749
+LIVINGSTON,school,,S/P/W Const. Tax-City,3.29,704381.08,6753
+LIVINGSTON,school,,P/W School Special Maintenance (City),7.18,1537211.5,6755
+LIVINGSTON,school,,S/P/W District #5-City,5.0,1070496.97,6757
+LIVINGSTON,school,,P/W School Sp. Maintenance,7.0,1498673.73,6759
+LIVINGSTON,school,,P/W School Const. Tax,3.29,2341715.44,6761
+LIVINGSTON,school,,P/W School Add Maint. Outside,7.18,5110512.46,6763
+LIVINGSTON,school,,S/P/W District #5,5.0,3558956.65,6765
+LIVINGSTON,school,,P/W School Maintenance,7.0,4982400.65,6767
+LIVINGSTON,school,,School District #1,7.64,2804675.22,6769
+LIVINGSTON,school,,School District #4-1,10.25,2281067.76,6771
+LIVINGSTON,school,,School District #22,8.0,953474.91,6773
+LIVINGSTON,drainage,,Drainage,3.79,1107577.78,6777
+LIVINGSTON,misc,,Fire District #1,8.24,362817.63,6781
+LIVINGSTON,misc,,Fire District #2,10.0,525628.08,6783
+LIVINGSTON,misc,,Fire District #4,9.0,3745426.68,6785
+LIVINGSTON,misc,,Fire District #4-2,12.5,5202045.2,6787
+LIVINGSTON,misc,,Fire District #5,10.14,1848971.39,6789
+LIVINGSTON,misc,,Fire District #7,7.6,127541.63,6791
+LIVINGSTON,misc,,Fire District #8,13.11,254226.07,6793
+LIVINGSTON,misc,,Fire District #9,8.19,233052.69,6795
+LIVINGSTON,misc,,Fire District #10,9.68,239162.12,6797
+LIVINGSTON,misc,,Fire District #11,10.0,36854.92,6799
+LIVINGSTON,misc,,Recreation District #2,10.57,1259782.73,6801
+LIVINGSTON,misc,,Recreation District #3,10.72,3132766.23,6803
+LIVINGSTON,misc,,City of Denham Springs,2.9,372758.8,6805
+LIVINGSTON,misc,,City of Walker,1.83,143688.62,6807
+LIVINGSTON,misc,,Fire Fee - 11,32.0,18496.0,6809
+LIVINGSTON,misc,,Fire User - FF4,32.0,885728.0,6811
+LIVINGSTON,misc,,Fire User - FF5,32.0,323424.0,6813
+LIVINGSTON,misc,,Fire User - FF7,32.0,43840.0,6815
+LIVINGSTON,misc,,Fire User - FF9,32.0,68320.0,6817
+LIVINGSTON,misc,,SP. MTC Fee,,232150.0,6819
+LIVINGSTON,misc,,The Retreat,,27200.0,6820
+LIVINGSTON,misc,,Juban Trails CDD,,399756.24,6822
+LIVINGSTON,misc,,Forestry Tax,,22636.41,6824
+MADISON,parish,,Parish Tax In,1.63,21123.64,6845
+MADISON,parish,,Parish Tax,3.27,329577.2,6847
+MADISON,parish,,Hospital Maintenance,13.11,1491216.07,6849
+MADISON,parish,,Port Commission,2.81,319622.66,6851
+MADISON,parish,,Law Enforcement,8.4,955469.58,6853
+MADISON,parish,,Health Unit,1.18,134218.87,6855
+MADISON,parish,,Library,3.56,404938.31,6857
+MADISON,parish,,Garbage,9.03,1027130.05,6859
+MADISON,parish,,Courthouse & Jail,2.71,308251.89,6861
+MADISON,parish,,Courthouse & Jail 2007,7.0,796225.56,6863
+MADISON,parish,,Assessment District,4.4,500483.86,6865
+MADISON,parish,,E911,2.96,336691.08,6867
+MADISON,parish,,"Road, Bridges, Drainage",17.1,1945065.58,6869
+MADISON,parish,,Fire,2.0,227492.69,6871
+MADISON,parish,,Library 2002,1.94,220668.64,6873
+MADISON,parish,,Health Unit 2002,1.5,170619.07,6875
+MADISON,parish,,Council on Aging,1.0,113747.02,6877
+MADISON,parish,,Assessment District 1999,1.5,170619.07,6879
+MADISON,school,,School Bond,12.0,1364957.77,6883
+MADISON,school,,Regular School Tax,4.36,495935.23,6885
+MADISON,school,,School District #2,5.08,577830.51,6887
+MADISON,levee,,Levee Tax,3.86,436451.64,6891
+MADISON,misc,,Maintenance on Flood Control,,16094.25,6895
+MADISON,misc,,Public Transportation,1.0,113747.02,6897
+MADISON,misc,,Forestry Tax,,11789.65,6899
+MOREHOUSE,parish,,Parish Tax General,4.44,624562.79,6927
+MOREHOUSE,parish,,Parish Tax General (City),2.22,105472.03,6929
+MOREHOUSE,parish,,Public Building Maintenance,1.02,191939.26,6931
+MOREHOUSE,parish,,Library Tax,3.31,622790.18,6933
+MOREHOUSE,parish,,Health Unit & Other,0.6,112907.05,6935
+MOREHOUSE,parish,,Health Unit Construction,1.0,188185.34,6937
+MOREHOUSE,parish,,Assessment District,3.5,658628.21,6939
+MOREHOUSE,parish,,Agriculture Center,0.57,107262.13,6941
+MOREHOUSE,parish,,Law Enforcement District Tax,5.46,1027448.7,6943
+MOREHOUSE,road,,Road Maintenance Tax,5.58,1050029.52,6947
+MOREHOUSE,school,,School Constitutional,5.96,1121536.18,6951
+MOREHOUSE,school,,School Special Maintenance,6.45,1213744.31,6953
+MOREHOUSE,school,,School Special Leeway,6.01,1130943.66,6955
+MOREHOUSE,school,,Special Cap. Improvements,9.68,1821554.35,6957
+MOREHOUSE,school,,School District #12,10.0,228155.42,6959
+MOREHOUSE,school,,East Morehouse School District,9.95,624191.52,6961
+MOREHOUSE,school,,Bond Debt Service,10.0,1881771.23,6963
+MOREHOUSE,levee,,Tensas Basin Levee,4.59,359790.13,6967
+MOREHOUSE,drainage,,Drainage,2.55,479854.11,6971
+MOREHOUSE,drainage,,Bonne Dee Drainage District,1.16,25958.2,6973
+MOREHOUSE,misc,,Ward 6 Fire District #1 Tax,6.93,175021.72,6977
+MOREHOUSE,misc,,Bastrop Area Fire District #2 Tax,6.31,330485.8,6979
+MOREHOUSE,misc,,Ward 10 Fire District #1,3.88,46733.96,6981
+MOREHOUSE,misc,,Ward 5 Fire District #1,4.5,65754.19,6983
+MOREHOUSE,misc,,Ward 8 Fire District #1 (22),5.73,50213.15,6985
+MOREHOUSE,misc,,Ward 2 Fire District #1,6.49,148263.73,6987
+MOREHOUSE,misc,,Bastrop Fire #2 M/H Fee,,178150.0,6989
+MOREHOUSE,misc,,Hospital Service District,8.0,1505416.13,6991
+MOREHOUSE,misc,,Hospital Service District #2,5.0,940923.48,6993
+MOREHOUSE,misc,,Bastrop Fire #2 BD. Fee,,722575.0,6995
+MOREHOUSE,misc,,Forestry Fee,,13118.96,6997
+MOREHOUSE,misc,,Bastrop General Fund,13.67,754657.19,6999
+MOREHOUSE,misc,,Building Maintenance,0.65,35884.69,7001
+MOREHOUSE,misc,,Cemetery,0.65,35884.69,7003
+MOREHOUSE,misc,,Fire Tax #1,4.82,266090.43,7005
+MOREHOUSE,misc,,Fire Tax #2,3.23,178313.67,7007
+MOREHOUSE,misc,,Police,9.62,531075.66,7009
+MOREHOUSE,misc,,Sewer Maintenance,9.62,531075.66,7011
+MOREHOUSE,misc,,Street Improvement,9.62,531075.66,7013
+MOREHOUSE,misc,,Recreation,2.56,141325.07,7015
+MOREHOUSE,misc,,Bonita General Fund,8.5,13146.61,7017
+MOREHOUSE,misc,,Collinston General Fund,8.03,13127.7,7019
+MOREHOUSE,misc,,Mer Rouge General Fund,7.13,64855.88,7021
+MOREHOUSE,misc,,Street Tax,3.76,34201.51,7023
+MOREHOUSE,misc,,Oak Ridge General Fund,8.84,18402.44,7025
+MOREHOUSE,misc,,"Sewer, Water & Roads",5.03,10471.15,7027
+MOREHOUSE,misc,,Bastrop-Fire #3,1.38,76184.77,7029
+NATCHITOCHES,parish,,General Tax,1.73,261920.36,7049
+NATCHITOCHES,parish,,General Tax Outside,3.47,1046483.49,7051
+NATCHITOCHES,parish,,Public Buildings,3.0,1358931.29,7053
+NATCHITOCHES,parish,,Library,7.76,3515102.27,7062
+NATCHITOCHES,parish,,Health Unit,3.0,1358931.29,7064
+NATCHITOCHES,parish,,CRW/W Maintenance,3.4,1540122.13,7066
+NATCHITOCHES,parish,,Law Enforcement 1,8.18,3705352.66,7068
+NATCHITOCHES,parish,,Law Enforcement 2,9.96,4511651.89,7070
+NATCHITOCHES,parish,,Ambulance,5.31,2405308.39,7072
+NATCHITOCHES,parish,,Assessment District,3.61,1635247.32,7074
+NATCHITOCHES,road,,Road District #40,5.0,1514346.35,7078
+NATCHITOCHES,school,,General School,4.65,2106343.5,7082
+NATCHITOCHES,school,,Special School,7.0,3170839.68,7084
+NATCHITOCHES,school,,SD #9 Bond,6.6,1728848.29,7086
+NATCHITOCHES,school,,SD #9 Maintenance,7.0,1833626.97,7088
+NATCHITOCHES,school,,CSD #7 Bond,8.0,688701.39,7090
+NATCHITOCHES,school,,CSD #7 Special Goldonna,10.0,860876.74,7092
+NATCHITOCHES,school,,CSD #7 Special,12.0,1033052.08,7094
+NATCHITOCHES,school,,CSD #11,8.0,535671.15,7096
+NATCHITOCHES,school,,CSD #8 Bond,22.0,242477.01,7098
+NATCHITOCHES,school,,CSD #10,20.0,892370.7,7100
+NATCHITOCHES,levee,,Levee Tax R/R,,5630.9,7104
+NATCHITOCHES,levee,,Levee Tax,,5096.5,7106
+NATCHITOCHES,levee,,Levee Tax,,9971.67,7108
+NATCHITOCHES,levee,,Natchitoches Levee,4.22,1135047.74,7110
+NATCHITOCHES,misc,,RRW/W Cof,1.45,653741.67,7114
+NATCHITOCHES,misc,,RRW/W Maint,0.78,351667.94,7116
+NATCHITOCHES,misc,,Forestry Tax,,31358.28,7118
+NATCHITOCHES,misc,,Fire District #10,8.63,37447.76,7120
+NATCHITOCHES,misc,,Fire District #1,6.53,353716.15,7122
+NATCHITOCHES,misc,,Fire District #2,6.79,77224.22,7124
+NATCHITOCHES,misc,,Fire District #3,9.11,83682.73,7126
+NATCHITOCHES,misc,,Fire District #4,20.0,227144.71,7128
+NATCHITOCHES,misc,,Fire District #5,7.19,189892.36,7130
+NATCHITOCHES,misc,,Fire District #6,9.49,724343.3,7132
+NATCHITOCHES,misc,,Fire District #7,9.95,449421.19,7134
+NATCHITOCHES,misc,,Fire District #8,13.94,56602.69,7136
+NATCHITOCHES,misc,,Fire District #9,4.97,355081.93,7138
+ORLEANS,parish,,Parish Tax,13.28,74968019.75,7156
+ORLEANS,school,,School Tax,45.31,255783205.94,7161
+ORLEANS,levee,,Levee Board-Orleans East,10.79,60911516.05,7165
+ORLEANS,misc,,Fire & Police,5.62,31725924.02,7169
+ORLEANS,misc,,Public Library,4.32,24387187.15,7171
+ORLEANS,misc,,Board of Liquidation,14.5,81855142.05,7173
+ORLEANS,misc,,Sewerage & Water Board,14.26,80500298.31,7175
+ORLEANS,misc,,Audubon Commission & Aquarium,1.71,9653261.58,7177
+ORLEANS,misc,,Law Enforcement District,2.46,13887148.24,7179
+ORLEANS,misc,,N.O. Recreation Development,1.71,9653261.58,7181
+ORLEANS,misc,,Parks & Parkways,1.59,8975839.71,7183
+ORLEANS,misc,,City Park Improvement Assoc,0.54,3048398.39,7185
+ORLEANS,misc,,Police & Fire (Not Covered by Homestead Exemption),11.51,64976047.24,7188
+OUACHITA,parish,,Assessment District,1.83,2602927.55,7217
+OUACHITA,parish,,Cooley Hospital,1.38,1962866.15,7219
+OUACHITA,parish,,Law Enforcement-Voter Approval,8.23,11706021.94,7221
+OUACHITA,parish,,Law Enforcement-Statutory,3.88,5518756.39,7223
+OUACHITA,parish,,Mosquito Abatement,1.97,2802059.77,7225
+OUACHITA,parish,,Detention Home Maintenance,2.9,4124876.48,7227
+OUACHITA,parish,,Health Unit,1.75,2489173.58,7229
+OUACHITA,parish,,Correctional Center,9.2,13085700.05,7231
+OUACHITA,parish,,Library Maintenance,7.64,10866819.26,7233
+OUACHITA,parish,,General Fund Out,4.14,3155409.3,7235
+OUACHITA,parish,,General Fund In,2.07,1366582.3,7237
+OUACHITA,school,,City School Maintenance,13.93,6250139.1,7241
+OUACHITA,school,,City School Operational,6.83,3064497.49,7243
+OUACHITA,school,,City School Additional Support,5.94,2665170.58,7245
+OUACHITA,school,,City School Bond,10.12,4540661.65,7247
+OUACHITA,school,,Parish School,5.18,5043656.88,7249
+OUACHITA,school,,East Ouachita School Bond,5.88,2312416.03,7251
+OUACHITA,school,,East Ouachita School Bond,1.84,723613.18,7253
+OUACHITA,school,,East Ouachita School Bond,2.06,810132.15,7255
+OUACHITA,school,,East Ouachita School Bond,7.21,2835462.52,7257
+OUACHITA,school,,East Ouachita School Bond,1.98,778670.7,7259
+OUACHITA,school,,East Ouachita School Bond,5.58,2194435.62,7261
+OUACHITA,school,,East Ouachita School Bond,2.06,810132.15,7263
+OUACHITA,school,,East Ouachita School Bond,9.39,3692786.83,7265
+OUACHITA,school,,School Maintenance/Operation,24.15,23514329.65,7267
+OUACHITA,levee,,Tensas Basin Levee District,4.59,4756696.66,7271
+OUACHITA,misc,,Forestry Fee,,13047.6,7275
+OUACHITA,misc,,Road Light District #1,0.5,48262.35,7277
+OUACHITA,misc,,Road Lighting District Fees,,185949.75,7279
+OUACHITA,misc,,Drainage District Fees,,21058.95,7281
+OUACHITA,misc,,City of Monroe Abatement Fees,,92637.31,7283
+OUACHITA,misc,,OPPJ Abatement Fees,,45420.0,7285
+OUACHITA,misc,,City of West Monroe Abatement Fees,,32767.0,7287
+OUACHITA,misc,,Fire Maintenance,19.11,15199116.75,7289
+OUACHITA,misc,,East Ouachita Recreation Maintenance,7.2,2431841.54,7291
+OUACHITA,misc,,Monroe General Fund,10.18,5009242.68,7293
+OUACHITA,misc,,Monroe Rec. Facilities,1.88,925086.07,7295
+OUACHITA,misc,,Monroe Safety Services,1.07,526511.75,7297
+OUACHITA,misc,,Monroe Drainage Facilities,1.31,644607.85,7299
+OUACHITA,misc,,Monroe Civic Center,2.43,1195722.96,7301
+OUACHITA,misc,,La. Purchase Gardens & Zoo,2.43,1195722.96,7303
+OUACHITA,misc,,Monroe Capital Improvements,3.17,1559852.58,7305
+OUACHITA,misc,,Monroe Police Dept,1.46,718417.91,7307
+OUACHITA,misc,,Monroe Fire Dept,1.46,718417.91,7309
+OUACHITA,misc,,Monroe Airport,0.98,482225.72,7311
+OUACHITA,misc,,West Monroe General Fund,0.69,1317809.48,7313
+OUACHITA,misc,,Highland Park Development District,0.5,271.82,7315
+OUACHITA,misc,,Sterlington General Fund,9.03,306674.55,7317
+OUACHITA,misc,,Richwood General Fund,6.26,38838.82,7319
+OUACHITA,misc,,"Richwood Police, Maint & Rec",20.69,128366.75,7321
+PLAQUEMINES,parish,,Parish,4.33,4074766.69,7342
+PLAQUEMINES,parish,,Water,2.36,2220889.0,7344
+PLAQUEMINES,parish,,Library,1.19,1119855.05,7346
+PLAQUEMINES,parish,,Pollution Control,2.36,2220889.0,7348
+PLAQUEMINES,parish,,Public Health,1.19,1119855.05,7350
+PLAQUEMINES,parish,,Waste Disposal,3.53,3321922.96,7352
+PLAQUEMINES,parish,,Incinerator,1.19,1119855.05,7354
+PLAQUEMINES,parish,,Law Enforcement Tax,4.31,4055945.6,7356
+PLAQUEMINES,parish,,Law Enforcement Jail,7.37,6935572.86,7358
+PLAQUEMINES,parish,,Law Enforcement Add,7.76,7302584.16,7360
+PLAQUEMINES,parish,,Hospital,2.89,2719647.97,7362
+PLAQUEMINES,parish,,Hospital Additional,3.0,2823163.99,7364
+PLAQUEMINES,parish,,Assessment District,1.28,1204549.97,7366
+PLAQUEMINES,road,,Road Maintenance,1.79,1684487.85,7378
+PLAQUEMINES,school,,Regular School,7.12,6700309.2,7382
+PLAQUEMINES,school,,Employee Health Ins,1.91,1797414.41,7384
+PLAQUEMINES,school,,Salaries #1,2.66,2503205.4,7386
+PLAQUEMINES,school,,Maintenance/Operation,5.29,4978179.16,7388
+PLAQUEMINES,school,,Salaries #2,7.62,7170836.53,7390
+PLAQUEMINES,school,,Technology,1.02,959875.76,7392
+PLAQUEMINES,school,,Capital Imp/Operation,1.02,0.0,7394
+POINTE COUPEE,parish,,Parish Tax,3.48,1061323.02,7416
+POINTE COUPEE,parish,,Parish Assessment District,2.67,999914.15,7418
+POINTE COUPEE,parish,,Parish Tax in Livonia,3.48,31689.54,7420
+POINTE COUPEE,parish,,Parish Tax in New Roads,1.74,105121.68,7422
+POINTE COUPEE,parish,,Law Enforcement District,15.63,5849683.08,7424
+POINTE COUPEE,parish,,Library Maintenance Tax,5.08,1902455.85,7426
+POINTE COUPEE,school,,Parishwide School,4.61,1726447.6,7430
+POINTE COUPEE,school,,Special Parishwide School,12.14,4546426.95,7432
+POINTE COUPEE,school,,Special Parishwide School 2,9.64,3610176.72,7434
+POINTE COUPEE,levee,,Atchafalaya Levee District,3.89,1437193.14,7438
+POINTE COUPEE,misc,,Fordoche Corp. Gen. Municipal,5.7,30369.12,7442
+POINTE COUPEE,misc,,Fordoche Corp. Gen. Alimony,6.86,25233.81,7444
+POINTE COUPEE,misc,,New Roads Corp,5.94,403005.39,7446
+POINTE COUPEE,misc,,Livonia Corp,4.83,58485.13,7448
+POINTE COUPEE,misc,,Morganza Corp,6.61,23269.45,7450
+POINTE COUPEE,misc,,Fire District #1 Acq. & Maint,6.8,239472.68,7452
+POINTE COUPEE,misc,,Fire District #1 Maint. & Ops,6.21,218694.91,7454
+POINTE COUPEE,misc,,Fire District #2 Add. Funding,1.43,27143.86,7456
+POINTE COUPEE,misc,,Fire District #2 Maint. & Ops,4.04,76686.15,7458
+POINTE COUPEE,misc,,Fire District #3 Equipment,15.0,1232111.29,7460
+POINTE COUPEE,misc,,Fire District #3 Maint. & Ops,2.89,237386.77,7462
+POINTE COUPEE,misc,,Fire District #3 Add. Funding,2.92,239851.0,7464
+POINTE COUPEE,misc,,Fire District #4 M&O,11.3,746144.26,7466
+POINTE COUPEE,misc,,Fire District #4 Additional,11.39,752087.01,7468
+POINTE COUPEE,misc,,Fire District #5 Additional Fund,4.99,833774.92,7470
+POINTE COUPEE,misc,,Fire District #5 Additional M&O,3.0,501267.48,7472
+POINTE COUPEE,misc,,Sewerage District #1 Maint,4.82,23224.52,7474
+POINTE COUPEE,misc,,Spillway Fee,0.0,35025.89,7476
+POINTE COUPEE,misc,,Timber Tax,,10197.88,7478
+RAPIDES,parish,,Parish I,1.95,1029288.26,7500
+RAPIDES,parish,,Parish II,3.91,2461833.97,7502
+RAPIDES,parish,,Parish Library Maintenance,7.08,8194653.97,7504
+RAPIDES,parish,,Renaissance Maintenance,1.99,2303336.92,7506
+RAPIDES,parish,,Sheriff Maintenance A,7.86,9097458.74,7508
+RAPIDES,parish,,Sheriff Maintenance B,9.6,11111395.25,7510
+RAPIDES,parish,,Health Unit Maintenance,1.03,1192190.99,7512
+RAPIDES,parish,,Assessor Maintenance,2.03,2349627.64,7514
+RAPIDES,parish,,Coliseum-Maint,0.97,1122744.46,7516
+RAPIDES,parish,,Coliseum-Bond,1.55,1794130.9,7518
+RAPIDES,parish,,Senior Citizens Maintenance,1.03,1192190.99,7520
+RAPIDES,road,,Road District 1A-Maintenance,24.64,555159.35,7524
+RAPIDES,road,,Road District 1B-Maintenance,15.32,587224.46,7533
+RAPIDES,road,,Road District 2B-Maintenance,14.4,227669.65,7535
+RAPIDES,road,,"Road District 2-C, Maintenance",24.48,1274624.05,7537
+RAPIDES,road,,"Road District 3-A, Maintenance",32.07,1050971.64,7539
+RAPIDES,road,,"Road District 6-A, Maintenance",29.55,124938.34,7541
+RAPIDES,road,,"Road District 6-A, Maintenance B",61.8,261290.88,7543
+RAPIDES,road,,"Road District 7-A, Maintenance",5.57,841452.76,7545
+RAPIDES,road,,"Road District 36-A, Maintenance",10.11,1333281.87,7547
+RAPIDES,road,,"Road District 9-B, Maintenance",10.98,393099.37,7549
+RAPIDES,road,,"Road District 10-A, Maintenance",9.49,1787105.71,7551
+RAPIDES,school,,Constitutional,4.93,5706193.89,7555
+RAPIDES,school,,General Maintenance A,7.45,8623009.0,7557
+RAPIDES,school,,General Maintenance B,12.06,13958693.08,7559
+RAPIDES,school,,General Maintenance C,2.13,2465371.87,7561
+RAPIDES,school,,School District #11-Maint,2.1,395459.85,7563
+RAPIDES,school,,School District #11-Maint,5.22,982999.29,7565
+RAPIDES,school,,School District #11-Maint,5.16,971699.98,7567
+RAPIDES,school,,School District #11-Maint,3.08,580006.9,7569
+RAPIDES,school,,School District #11-Bond,20.0,3766278.86,7571
+RAPIDES,school,,School District #16-Maint,7.07,73766.05,7573
+RAPIDES,school,,School District #16-Bond,22.0,229537.88,7575
+RAPIDES,school,,School District #22-Maint. A,3.26,492483.7,7577
+RAPIDES,school,,School District #22-Maint. A,11.05,1669311.3,7579
+RAPIDES,school,,School District #27-Maint,12.86,155547.35,7581
+RAPIDES,school,,School District #27-Bond,30.5,368910.39,7583
+RAPIDES,school,,School District #50-Maint,6.36,291631.97,7585
+RAPIDES,school,,School District #50-Maint,10.15,465425.18,7587
+RAPIDES,school,,School District #50-Maint,4.21,193047.4,7589
+RAPIDES,school,,School District #50-Maint,3.67,168286.8,7591
+RAPIDES,school,,School District #51-Maint,6.97,133618.22,7593
+RAPIDES,school,,School District #51-Maint,7.5,143778.88,7595
+RAPIDES,school,,School District #52-Maint,6.96,668451.05,7597
+RAPIDES,school,,School District #52-Maint,7.41,711672.66,7599
+RAPIDES,school,,School District #52-Bond,17.0,1632711.02,7601
+RAPIDES,school,,School District #55-Maint,3.13,44227.5,7603
+RAPIDES,school,,School District #55-Maint,4.71,66552.75,7605
+RAPIDES,school,,School District #55-Maint,4.17,58922.8,7607
+RAPIDES,school,,School District #55-Maint,2.09,29532.34,7609
+RAPIDES,school,,School District #55-Bond,10.0,141300.63,7611
+RAPIDES,school,,School District #56-Maint,5.01,59754.91,7613
+RAPIDES,school,,School District #56-Maint,3.78,45083.85,7615
+RAPIDES,school,,School District #56-Maint,2.02,24092.52,7617
+RAPIDES,school,,School District #57-Maint,4.88,202755.73,7619
+RAPIDES,school,,School District #57-Bond,30.0,1246446.93,7621
+RAPIDES,school,,School District #58-Bond,38.0,160664.38,7623
+RAPIDES,school,,School District #58-Maint,19.05,80544.29,7625
+RAPIDES,school,,School District#61-Maint,4.8,363200.8,7627
+RAPIDES,school,,School District #62-Bond,14.5,7731280.03,7629
+RAPIDES,school,,School District #62-Maint,4.27,2276739.22,7631
+RAPIDES,school,,School District #62-Maint,4.25,2266110.72,7633
+RAPIDES,levee,,Levee District,3.71,2572080.23,7637
+RAPIDES,levee,,Levee District Acreage,,30273.7,7639
+RAPIDES,levee,,Levee District Special Contributions,,7242.0,7641
+RAPIDES,drainage,,Gravity Drainage #1 Maintenance,1.01,345930.26,7645
+RAPIDES,drainage,,Gravity Drainage #2 Maintenance,9.43,1195385.49,7647
+RAPIDES,misc,,Waterworks #11 Maintenance,4.4,102937.15,7651
+RAPIDES,misc,,Waterworks #11 Bond,2.8,65505.27,7653
+RAPIDES,misc,,Recreational Ward 9- Maint,9.24,887426.23,7655
+RAPIDES,misc,,Recreational Ward 9- Bond,5.5,528231.22,7657
+RAPIDES,misc,,Recreational Ward 10- Maint,5.0,941572.37,7659
+RAPIDES,misc,,Buckeye Recreation District Maint,5.87,184830.1,7661
+RAPIDES,misc,,Red River Waterways,1.45,1678386.74,7663
+RAPIDES,misc,,Red River Waterways,0.78,902804.47,7665
+RAPIDES,misc,,Forestry,,31596.65,7667
+RAPIDES,misc,,Fire District #2 Maintenance,15.01,5904479.49,7669
+RAPIDES,misc,,"Fire District #2, SA#1-Maint",16.05,770840.03,7671
+RAPIDES,misc,,Fire District #3 Maintenance,22.57,2730910.04,7673
+RAPIDES,misc,,Fire District #4 Maintenance,14.76,1291988.4,7675
+RAPIDES,misc,,Fire District #5 Maintenance,41.66,798635.91,7677
+RAPIDES,misc,,Fire District #6 Maintenance,19.24,649959.03,7679
+RAPIDES,misc,,Fire District #7 Maintenance,25.38,602631.41,7681
+RAPIDES,misc,,Fire District #7 Maintenance,13.9,330046.43,7683
+RAPIDES,misc,,Fire District #8 Maintenance,44.82,662031.58,7685
+RAPIDES,misc,,Fire District #9 Maintenance,23.19,164518.06,7687
+RAPIDES,misc,,Fire District #9 Bond,13.0,92226.56,7689
+RAPIDES,misc,,Fire District #10 Maintenance,23.91,101091.86,7691
+RAPIDES,misc,,Fire District #10 Maintenance,28.52,120582.8,7693
+RAPIDES,misc,,Fire District #11 Maintenance,38.06,218227.3,7695
+RAPIDES,misc,,"Fire District #11, SA #1-Maint",53.23,146234.56,7697
+RAPIDES,misc,,"Fire District #11, SA#2-Maint",53.67,61185.86,7699
+RAPIDES,misc,,Fire District #12 Maintenance,14.96,351494.2,7701
+RAPIDES,misc,,Fire District #14 Maintenance,21.72,117198.16,7711
+RAPIDES,misc,,Fire District #15 Maintenance,25.0,167821.01,7713
+RAPIDES,misc,,Fire District #16 Maintenance,15.0,59287.1,7715
+RAPIDES,misc,,Fire District #18 Maintenance,20.0,440240.16,7717
+RAPIDES,misc,,Fire District #19 Maintenance,26.48,160589.14,7719
+RED RIVER,parish,,Parish Tax,4.41,1090214.41,7740
+RED RIVER,parish,,Parish Tax City,2.22,24395.12,7742
+RED RIVER,parish,,Library Tax,8.13,2100009.1,7744
+RED RIVER,parish,,Assessment District,9.3,2402224.6,7746
+RED RIVER,parish,,Council on Aging,1.5,297047.11,7748
+RED RIVER,parish,,Health Unit,2.42,625091.85,7750
+RED RIVER,parish,,Public Facilities,3.63,937643.76,7752
+RED RIVER,parish,,Sheriff Tax,10.22,2634693.74,7754
+RED RIVER,parish,,Sheriff Tax,6.75,1743548.58,7756
+RED RIVER,school,,School Const,6.0,1549820.09,7760
+RED RIVER,school,,School Cre,6.79,1753882.59,7762
+RED RIVER,school,,School M&O,16.95,4378240.18,7764
+RED RIVER,school,,School S&B,16.8,4339496.68,7766
+RED RIVER,school,,School Bond,9.6,2479711.5,7768
+RED RIVER,levee,,RR Levee District,4.7,726551.97,7772
+RED RIVER,levee,,RR Levee,,3753.37,7774
+RED RIVER,levee,,RR Levee Per Mile,,3352.8,7776
+RED RIVER,levee,,Bossier Levee,3.77,4613.6,7778
+RED RIVER,misc,,RR Waterway,1.45,372247.79,7782
+RED RIVER,misc,,RR Waterway,0.78,200245.57,7784
+RED RIVER,misc,,Forestry Tax,,9113.66,7786
+RED RIVER,misc,,John K. Kelly Grand Bayou,1.21,312544.34,7788
+RED RIVER,misc,,Fire District,4.66,1203694.74,7790
+RED RIVER,misc,,Fire District,4.32,1115868.63,7792
+RICHLAND,parish,,General Fund Tax Outside,5.92,1268395.3,7814
+RICHLAND,parish,,General Fund,2.96,124406.86,7816
+RICHLAND,parish,,Library Maintenance 1,4.0,1025140.28,7818
+RICHLAND,parish,,Health,1.17,299854.13,7820
+RICHLAND,parish,,Law Enforcement District,11.93,3057482.55,7822
+RICHLAND,parish,,Assessment District,7.0,1793998.19,7824
+RICHLAND,school,,Parish School Const,9.7,2485969.19,7828
+RICHLAND,school,,Parish School Maintenance,9.57,2452650.7,7830
+RICHLAND,school,,School District #1,16.0,2097844.93,7832
+RICHLAND,school,,School District #2,10.0,158698.47,7834
+RICHLAND,school,,School District #3,18.0,1262884.86,7836
+RICHLAND,school,,School District #4,23.0,900214.21,7838
+RICHLAND,levee,,Levee Tax,4.59,1176348.91,7842
+RICHLAND,misc,,Forestry Tax,,4763.44,7846
+RICHLAND,misc,,Arch-Alto Fire District,0.0,120500.0,7848
+RICHLAND,misc,,444-Fire District #8,0.0,65300.0,7850
+RICHLAND,misc,,Mangham Fire District,0.0,97800.0,7852
+RICHLAND,misc,,Start-Gir Fire District,0.0,104100.0,7854
+RICHLAND,misc,,Hollyridge Fire District,0.0,84100.0,7863
+RICHLAND,misc,,Ward l-C Fire District,6.55,750461.49,7865
+RICHLAND,misc,,Delhi Municipal,11.75,234108.02,7867
+RICHLAND,misc,,Rayville Municipal,12.65,359437.97,7869
+RICHLAND,misc,,General Alimony Mangham,8.62,28829.34,7871
+RICHLAND,misc,,General Fund Mangham,7.85,26254.09,7873
+RICHLAND,misc,,Street Maint. Mangham,2.24,7491.68,7875
+RICHLAND,misc,,Water Plant Mangham,3.35,11204.1,7877
+RICHLAND,misc,,Hospital District #1A,7.9,1035811.66,7879
+RICHLAND,misc,,H.S.D#1-B,10.96,1100897.04,7881
+SABINE,parish,,Parishwide Assessment District,5.72,2117963.66,7903
+SABINE,parish,,Parishwide General Alimony,4.8,1777312.6,7905
+SABINE,parish,,Humane Society,1.68,622059.61,7907
+SABINE,parish,,Parishwide Law Enforcement,15.14,5605941.39,7909
+SABINE,road,,Road District #1,17.22,467632.44,7913
+SABINE,road,,Road District #16,7.87,319953.8,7915
+SABINE,road,,Road District #9,7.61,421179.8,7917
+SABINE,road,,Road District #17,9.64,817085.36,7919
+SABINE,road,,Road District #15,10.66,410896.82,7921
+SABINE,road,,Road District #18,10.01,405368.09,7923
+SABINE,road,,Road District #19,15.51,231324.06,7925
+SABINE,road,,Road District #20,22.58,305916.44,7927
+SABINE,road,,Road District #11,25.64,453371.48,7929
+SABINE,school,,Parishwide School Const,5.97,2210533.03,7933
+SABINE,school,,Parishwide School Maintenance,10.03,3713842.84,7935
+SABINE,school,,S. Sabine SD B&E,6.73,482126.41,7937
+SABINE,school,,Zwolle SD Bonds,10.93,454571.57,7939
+SABINE,school,,Negreet SD B&E,4.86,340711.46,7941
+SABINE,school,,Many SD B&E,6.7,566004.5,7943
+SABINE,school,,Many SD Bond,12.12,1023875.82,7945
+SABINE,school,,EBARD SD B&E,13.51,108896.06,7947
+SABINE,school,,EBARD SD Bond,9.95,80201.03,7949
+SABINE,school,,Conv. SD B&E,22.17,1016220.77,7951
+SABINE,school,,S Sabine SD Bonds,4.89,350311.09,7953
+SABINE,school,,P. Hill SD B&E,25.81,1223675.5,7955
+SABINE,school,,Zwolle SD B&E,9.51,395514.75,7957
+SABINE,misc,,Forestry Tax,,34477.04,7961
+SABINE,misc,,Fire District #1A (WD1&2),8.67,703662.28,7963
+SABINE,misc,,Fire District #1B (WD1&2New),7.2,584355.88,7965
+SABINE,misc,,Fire District #1 (WD3&4),5.11,715860.53,7967
+SABINE,misc,,N. Sabine Fire District #1,5.39,806864.94,7969
+SABINE,misc,,N. Sabine Fire District #2,7.0,1047883.91,7971
+SABINE,misc,,Converse General Alimony,4.53,10106.61,7973
+SABINE,misc,,Converse Street Maintenance,6.25,13944.37,7975
+SABINE,misc,,Fisher General Alimony,6.78,7170.82,7977
+SABINE,misc,,Florien General Alimony,7.26,114355.83,7979
+SABINE,misc,,Many General Alimony,4.95,156178.12,7981
+SABINE,misc,,Noble General Alimony,4.52,4143.64,7983
+SABINE,misc,,Pleasant Hill General Alimony,4.01,9951.67,7985
+SABINE,misc,,Pleasant Hill Street Maintenance,4.22,10473.19,7987
+SABINE,misc,,Zwolle General Alimony,5.79,84481.68,7989
+SABINE,misc,,Many SD Bonds WLM,12.12,695.95,7991
+SABINE,misc,,Many SD Bonds WLM,10.93,682.6,7993
+ST. BERNARD,parish,,Assessment District,1.9,980267.2,8022
+ST. BERNARD,parish,,Garbage District,3.12,1609702.11,8024
+ST. BERNARD,parish,,Health District,0.63,325039.86,8026
+ST. BERNARD,parish,,Library 1,1.26,650072.23,8028
+ST. BERNARD,parish,,Library 2,2.52,1300144.46,8030
+ST. BERNARD,parish,,Council on Aging Senior Citizen,0.96,495294.96,8032
+ST. BERNARD,parish,,Road Lighting,1.25,642067.33,8034
+ST. BERNARD,parish,,Parish Constitutional,2.87,1480724.69,8036
+ST. BERNARD,parish,,Fire District Parishwide,20.85,10757156.61,8038
+ST. BERNARD,parish,,Law Enforcement 1,10.9,5623646.52,8040
+ST. BERNARD,parish,,Law Enforcement 2,4.89,2522901.97,8042
+ST. BERNARD,parish,,Law Enforcement 3,15.31,7898901.66,8044
+ST. BERNARD,parish,,Law Enforcement 4,11.75,6062186.3,8046
+ST. BERNARD,parish,,"Drainage, Pumps, Levee",8.0,4127446.13,8048
+ST. BERNARD,parish,,Port Harbor & Terminal,3.73,1924421.6,8050
+ST. BERNARD,parish,,Recreation,2.22,1145369.23,8052
+ST. BERNARD,road,,Road District,3.12,1609702.11,8056
+ST. BERNARD,school,,School District 1-Constitutional,3.91,2017289.55,8060
+ST. BERNARD,school,,School District 2-Operating,9.64,4973573.22,8062
+ST. BERNARD,school,,School District 3,3.13,1614863.51,8064
+ST. BERNARD,school,,School District 4,19.81,10220589.79,8066
+ST. BERNARD,school,,School District Maintenance,5.62,2899531.28,8068
+ST. BERNARD,school,,School Board Bonds,5.5,588.13,8070
+ST. BERNARD,levee,,Lake Bourne Levee District 1,3.99,2056360.15,8074
+ST. BERNARD,levee,,Lake Bourne Levee District 3,3.13,1613134.66,8076
+ST. BERNARD,levee,,LBBLD R.R,,757.2,8078
+ST. BERNARD,misc,,Fire District #1 Maint,2.79,1267905.94,8082
+ST. BERNARD,misc,,Fire District #1 Maint,4.79,2176799.09,8084
+ST. BERNARD,misc,,2023 St. B.P. BAA Lien,,58800.0,8086
+ST. BERNARD,misc,,2024 St. B.P. Grass Lien,,77568.0,8088
+ST. BERNARD,misc,,Fire District #2,8.53,519744.16,8090
+ST. CHARLES,parish,,Assessor,0.9,2285842.9,8112
+ST. CHARLES,parish,,General Parish Tax,2.92,7416282.99,8114
+ST. CHARLES,parish,,Hospital Bonds,0.38,972750.36,8116
+ST. CHARLES,parish,,Hospital Bonds,0.49,1249592.49,8118
+ST. CHARLES,parish,,Hospital District Bond,0.61,1556911.18,8120
+ST. CHARLES,parish,,Hospital District Bond,0.57,1452778.83,8122
+ST. CHARLES,parish,,Hospital District Cont,2.23,5663806.2,8124
+ST. CHARLES,parish,,Health Unit,0.54,1371507.54,8126
+ST. CHARLES,parish,,Law Enforcement,16.25,41272126.05,8128
+ST. CHARLES,parish,,Law Enforcement 2,3.6,9143363.1,8130
+ST. CHARLES,parish,,Mosquito Control,0.86,2184249.4,8132
+ST. CHARLES,parish,,Parish Council on Aging,0.83,2108053.24,8134
+ST. CHARLES,parish,,Council on Aging,0.69,1752474.0,8136
+ST. CHARLES,parish,,Recreation Fac. & Prog,2.71,6882919.22,8138
+ST. CHARLES,parish,,Library,3.8,9651327.41,8140
+ST. CHARLES,parish,,Road Lighting,0.81,2051983.0,8142
+ST. CHARLES,parish,,E-911 Telephone Ser. M&O,0.89,2260442.49,8144
+ST. CHARLES,parish,,Fire Protection M&O,1.4,3555748.8,8146
+ST. CHARLES,road,,Roads & Bridges,5.26,13359469.65,8150
+ST. CHARLES,school,,School District No. 1 Bond,1.61,4089114.52,8154
+ST. CHARLES,school,,School District No. 1 Bond,2.2,5587614.82,8156
+ST. CHARLES,school,,School Bond #1,1.2,3047790.01,8158
+ST. CHARLES,school,,School District Regular,3.87,9829117.57,8160
+ST. CHARLES,school,,School Const. & Imp,4.16,10565664.73,8162
+ST. CHARLES,school,,School Maintenance,33.92,86150805.08,8164
+ST. CHARLES,levee,,Lafourche Levee,3.75,4213322.09,8168
+ST. CHARLES,levee,,Levees & Flood Protection,3.56,9041771.14,8170
+ST. CHARLES,levee,,Pontchartrain Levee,3.53,4933634.58,8172
+ST. CHARLES,misc,,Wastewater Facilities,2.03,5155834.85,8183
+ST. CHARLES,misc,,ARC,0.59,1498495.97,8185
+ST. HELENA,parish,,General Fund,2.32,136659.1,8205
+ST. HELENA,parish,,Assessment District,7.46,439429.69,8207
+ST. HELENA,parish,,Parish Library,2.47,145494.82,8209
+ST. HELENA,parish,,Hospital Maintenance,5.0,294523.92,8211
+ST. HELENA,parish,,Hospital Service Maintenance,6.92,407621.11,8213
+ST. HELENA,parish,,Hospital Nursing Home,9.88,581979.27,8215
+ST. HELENA,parish,,Law Enforcement,9.2,541924.02,8217
+ST. HELENA,parish,,Juvenile Dent. C,2.49,146672.91,8219
+ST. HELENA,parish,,Council on Aging,3.51,206755.79,8221
+ST. HELENA,parish,,Sheriff's Operation,10.62,625568.81,8223
+ST. HELENA,road,,Road District #1 CM,8.27,124389.75,8227
+ST. HELENA,road,,Road District #1,10.36,155825.88,8229
+ST. HELENA,road,,Road District #3 032,8.29,112086.83,8231
+ST. HELENA,road,,Road District #3 015,5.62,75986.89,8233
+ST. HELENA,road,,Road District #4 050,10.32,118741.67,8235
+ST. HELENA,road,,Road District #5,7.05,48974.62,8237
+ST. HELENA,road,,Road District #4 -CM,5.09,58565.05,8239
+ST. HELENA,road,,Sub Road District #2 CM,9.76,60735.71,8241
+ST. HELENA,road,,Sub Road -2 Maintenance,5.86,36466.21,8243
+ST. HELENA,road,,Roads & Bridges,4.94,290989.64,8245
+ST. HELENA,road,,Roads,4.94,290989.64,8247
+ST. HELENA,road,,Road District #5,5.04,35012.32,8249
+ST. HELENA,road,,Road District #6,14.68,48716.53,8251
+ST. HELENA,road,,Sub Road #2 Sub 1,9.66,22683.44,8253
+ST. HELENA,road,,Sub Road-2 Sub 1,4.96,11647.2,8255
+ST. HELENA,school,,School Constitution #1,3.38,199098.17,8259
+ST. HELENA,school,,School Bond,10.25,603774.04,8261
+ST. HELENA,school,,School District -SB,16.4,966038.46,8263
+ST. HELENA,school,,Special Maint/L,9.48,558417.36,8265
+ST. HELENA,school,,School Construction,5.0,294523.92,8267
+ST. HELENA,misc,,Fire PR No 1 Ward 5 014,10.31,71622.22,8271
+ST. HELENA,misc,,Fire PR No 1 Ward 5 041,15.08,104759.19,8273
+ST. HELENA,misc,,Fire -2 AM 026,9.31,76426.7,8275
+ST. HELENA,misc,,Fire -3 AM 033,5.64,98075.42,8277
+ST. HELENA,misc,,Fire Protection District #3-CM,5.67,98597.38,8279
+ST. HELENA,misc,,Fire Protection District #4-Bond,5.75,75748.29,8281
+ST. HELENA,misc,,Fire Protection 4-AM,22.71,299173.39,8283
+ST. HELENA,misc,,Fire Protection 4-AM 035,6.81,89711.93,8285
+ST. HELENA,misc,,South Fire #2 037,9.75,34141.7,8287
+ST. HELENA,misc,,South Fire #2 039,9.75,34141.7,8289
+ST. HELENA,misc,,Fire Protection Ward-6 AM,14.68,48716.53,8291
+ST. HELENA,misc,,Forestry Tax,,14569.72,8293
+ST. HELENA,misc,,Fifth Ward Recreation,15.08,104759.19,8295
+ST. HELENA,misc,,City Tax-GB Gen Ali,6.37,24606.21,8297
+ST. JAMES,parish,,Law Enforcement District 1,8.46,6441219.22,8318
+ST. JAMES,parish,,Law Enforcement District 2,12.5,9517187.57,8320
+ST. JAMES,parish,,Police Jury-General Fund,3.19,2428782.84,8322
+ST. JAMES,parish,,Hospital District,4.71,3586070.29,8324
+ST. JAMES,parish,,Library Maintenance,2.98,2268895.6,8326
+ST. JAMES,parish,,Human Resources,3.89,2961743.62,8328
+ST. JAMES,parish,,Courthouse Maintenance,4.93,3753571.89,8337
+ST. JAMES,parish,,Assessment District,1.3,989790.21,8339
+ST. JAMES,parish,,Assessment District-Add't. Fund,0.95,723306.7,8341
+ST. JAMES,parish,,Enhanced 911 System Maint,1.25,951724.67,8343
+ST. JAMES,parish,,Fire Dept. & Emg,3.91,2976971.51,8345
+ST. JAMES,parish,,General Obligation Bond (2004),0.5,380697.77,8347
+ST. JAMES,parish,,Juvenile Det. Center,0.6,456825.78,8349
+ST. JAMES,road,,Road Maintenance,4.93,3753571.89,8353
+ST. JAMES,school,,School Constitution,3.84,2923673.73,8357
+ST. JAMES,school,,School Maintenance,6.02,4583466.42,8359
+ST. JAMES,school,,Child. Develop,2.99,2276507.29,8361
+ST. JAMES,school,,Bldg. School Debt Service,6.6,5025067.26,8363
+ST. JAMES,school,,2021 Additional Support,3.39,2581057.22,8365
+ST. JAMES,school,,Salaries & Benefits School 1994,6.0,4568241.24,8367
+ST. JAMES,school,,Salaries & Benefits School 1997,8.97,6829520.03,8369
+ST. JAMES,school,,Salaries & Benefits School 2003,6.97,5306772.9,8371
+ST. JAMES,levee,,Levee District East,3.53,1434802.47,8375
+ST. JAMES,levee,,Levee District West,3.75,1330818.62,8377
+ST. JAMES,drainage,,Parish Drainage,2.98,2268895.6,8382
+ST. JAMES,misc,,Recreation-Gra,4.61,390449.95,8386
+ST. JAMES,misc,,District 5 Recreation,1.0,322221.38,8388
+ST. JAMES,misc,,District 5 Recreation,0.7,225554.81,8390
+ST. JAMES,misc,,Grass/Demo Ordinance,,121849.2,8392
+ST. JAMES,misc,,Fire District 2,0.74,485608.01,8394
+ST. JAMES,misc,,Road Light District #3A,1.01,662785.71,8396
+ST. JAMES,misc,,Forest Protection Tax,,3925.13,8398
+ST. JOHN THE BAPTIST,parish,,Parishwide,4.09,3906074.21,8418
+ST. JOHN THE BAPTIST,parish,,Parish Bond 2014-2015,4.0,3838870.47,8420
+ST. JOHN THE BAPTIST,parish,,Parish Bond 2022,3.25,3119141.12,8422
+ST. JOHN THE BAPTIST,parish,,Parish Bond 2013,2.0,1919435.0,8424
+ST. JOHN THE BAPTIST,parish,,Parish Obl 2016,2.0,1919435.0,8426
+ST. JOHN THE BAPTIST,parish,,Courthouse & Jail,0.99,950141.18,8428
+ST. JOHN THE BAPTIST,parish,,Library,9.89,9491644.37,8430
+ST. JOHN THE BAPTIST,parish,,Public Health Unit,0.95,911782.45,8432
+ST. JOHN THE BAPTIST,parish,,Mosquito Abatement District,0.48,460673.51,8434
+ST. JOHN THE BAPTIST,parish,,Juvenile Detention Center,0.99,950141.18,8436
+ST. JOHN THE BAPTIST,parish,,Assessment District,3.02,2898346.18,8438
+ST. JOHN THE BAPTIST,parish,,Law Enforcement,16.0,15454876.73,8440
+ST. JOHN THE BAPTIST,parish,,Law Enforcement,16.99,16411169.38,8442
+ST. JOHN THE BAPTIST,parish,,Council on Aging,0.99,950141.18,8444
+ST. JOHN THE BAPTIST,parish,,Public Bldg. Mental Retarded,0.96,921310.6,8446
+ST. JOHN THE BAPTIST,parish,,Animal Control Facilities,0.75,719854.6,8448
+ST. JOHN THE BAPTIST,parish,,Recreation Facilities,2.24,2149786.46,8450
+ST. JOHN THE BAPTIST,parish,,General Alimony,4.07,25284.04,8452
+ST. JOHN THE BAPTIST,parish,,Parish Bond 2014 2015,4.0,24849.16,8454
+ST. JOHN THE BAPTIST,parish,,Parish Bond Ref 2022,3.25,20189.97,8456
+ST. JOHN THE BAPTIST,parish,,Parish Bond 2013,2.0,12424.58,8458
+ST. JOHN THE BAPTIST,parish,,Parish Obl 2016,2.0,12424.58,8460
+ST. JOHN THE BAPTIST,parish,,Courthouse & Jail,0.99,6150.17,8462
+ST. JOHN THE BAPTIST,parish,,Library,9.89,61439.55,8464
+ST. JOHN THE BAPTIST,parish,,Public Health Unit,0.95,5901.7,8466
+ST. JOHN THE BAPTIST,parish,,Mosquito Abatement District,0.48,2981.9,8468
+ST. JOHN THE BAPTIST,parish,,Juvenile Detention Center,0.99,6150.17,8470
+ST. JOHN THE BAPTIST,parish,,Road Lighting District #1,3.81,3656563.25,8472
+ST. JOHN THE BAPTIST,parish,,Assessment District,3.02,18761.11,8474
+ST. JOHN THE BAPTIST,parish,,Public Bldg. Mental Retarded,0.96,5963.8,8476
+ST. JOHN THE BAPTIST,parish,,Animal Control Facilities,0.75,4659.25,8478
+ST. JOHN THE BAPTIST,parish,,Flood Protection Levee,6.96,43237.54,8480
+ST. JOHN THE BAPTIST,parish,,Flood Protection Levee,6.96,6679615.19,8482
+ST. JOHN THE BAPTIST,parish,,Recreation Facilities,2.24,13915.54,8484
+ST. JOHN THE BAPTIST,parish,,Council on Aging,0.99,6150.17,8486
+ST. JOHN THE BAPTIST,school,,School Constitutional,3.69,3541385.25,8490
+ST. JOHN THE BAPTIST,school,,School Gen Obl 2009 2010 2011,5.62,34913.06,8500
+ST. JOHN THE BAPTIST,school,,School Maintenance,4.31,4136415.75,8502
+ST. JOHN THE BAPTIST,school,,School Obl Refunding 2012,0.19,1180.34,8504
+ST. JOHN THE BAPTIST,school,,School Obl Series 2014,1.77,10995.77,8506
+ST. JOHN THE BAPTIST,school,,School Obl Series 2013,1.65,10250.3,8508
+ST. JOHN THE BAPTIST,school,,School Obl Series 2015,1.77,10995.77,8510
+ST. JOHN THE BAPTIST,school,,School Ret. Ben Academic Imp Salary,7.96,49449.83,8512
+ST. JOHN THE BAPTIST,school,,School Salaries,3.45,3311095.73,8514
+ST. JOHN THE BAPTIST,school,,School Salaries/Health Care,10.56,10134597.78,8516
+ST. JOHN THE BAPTIST,school,,School Constitutional,3.69,22923.36,8518
+ST. JOHN THE BAPTIST,school,,School Gen Obl 2009 2010 2011,5.62,5393600.02,8520
+ST. JOHN THE BAPTIST,school,,School Maintenance,4.31,26774.98,8522
+ST. JOHN THE BAPTIST,school,,School Obl Refunding 2012,0.19,182367.97,8524
+ST. JOHN THE BAPTIST,school,,School Obl Series 2014,1.77,1698716.77,8526
+ST. JOHN THE BAPTIST,school,,School Obl Series 2013,1.65,1583591.9,8528
+ST. JOHN THE BAPTIST,school,,School Obl Series 2015,1.77,1698716.77,8530
+ST. JOHN THE BAPTIST,school,,School Ret. Ben Academic Imp Salary,7.96,7639346.92,8532
+ST. JOHN THE BAPTIST,school,,School Salaries,3.45,21432.43,8534
+ST. JOHN THE BAPTIST,school,,School Salaries/Health Care,10.56,65601.78,8536
+ST. JOHN THE BAPTIST,levee,,Lafourche Levee District,3.75,45939.02,8540
+ST. JOHN THE BAPTIST,levee,,Pontchartrain Levee,3.53,3360284.09,8542
+ST. JOHN THE BAPTIST,misc,,Parish Demolition and T,,218202.95,8546
+ST. JOHN THE BAPTIST,misc,,Parish Board & Secure,,307.0,8548
+ST. JOHN THE BAPTIST,misc,,Parish Vehicle Lien,,417.12,8550
+ST. JOHN THE BAPTIST,misc,,Parish Grass Cutting,,59610.3,8552
+ST. JOHN THE BAPTIST,misc,,Parish Judgement Lien,,12819.5,8554
+ST. LANDRY,parish,,Police Jury In,1.89,648541.25,8575
+ST. LANDRY,parish,,Health Unit In,2.17,744621.44,8577
+ST. LANDRY,parish,,Law Enforcement In,4.12,1413751.3,8579
+ST. LANDRY,parish,,Jail In,1.0,343143.52,8581
+ST. LANDRY,parish,,Assessment District In,2.03,696581.35,8583
+ST. LANDRY,parish,,Police Jury Out,3.78,1987952.36,8585
+ST. LANDRY,parish,,Health Unit,2.17,1141231.91,8587
+ST. LANDRY,parish,,Law Enforcement,4.12,2166762.89,8589
+ST. LANDRY,parish,,Jail,1.0,525913.32,8591
+ST. LANDRY,parish,,Assessment District,2.03,1067604.04,8593
+ST. LANDRY,road,,Road District #12 W2,4.8,326248.74,8597
+ST. LANDRY,road,,Road District #1 W3,10.26,386673.8,8599
+ST. LANDRY,road,,Rd. D 11A Sub 1,9.56,354040.45,8601
+ST. LANDRY,road,,Road 5 PW Comm,14.75,1971483.72,8603
+ST. LANDRY,road,,Road District #6 PW Comm,14.56,2719849.26,8605
+ST. LANDRY,school,,School Const. T. In,4.37,1499537.18,8609
+ST. LANDRY,school,,School Salary,11.78,4042230.67,8611
+ST. LANDRY,school,,School Maint,4.37,1499537.18,8613
+ST. LANDRY,school,,School Const. T,4.37,2298241.22,8615
+ST. LANDRY,school,,School Salary,11.78,6195258.93,8617
+ST. LANDRY,school,,School Maint,4.37,2298241.22,8619
+ST. LANDRY,levee,,R.R. Levee,3.71,452560.94,8623
+ST. LANDRY,levee,,R.R. Levee Ac,,32811.84,8625
+ST. LANDRY,levee,,Levee Millage Tax,0.0,3300.0,8627
+ST. LANDRY,levee,,A.B. Levee,3.89,420220.89,8629
+ST. LANDRY,drainage,,Plaquemine #12,18.94,276256.42,8633
+ST. LANDRY,drainage,,Eunice Drainage,3.55,60809.29,8635
+ST. LANDRY,drainage,,Bayou Mal. Plaquemine D Maint,11.62,317734.97,8637
+ST. LANDRY,drainage,,Bayou Mal. Plaquemine D Maint,9.68,264687.99,8639
+ST. LANDRY,drainage,,C.C. Drainage #22,8.89,141240.99,8641
+ST. LANDRY,drainage,,Prairie Basse,5.32,81054.25,8643
+ST. LANDRY,drainage,,Bell. C.C. Drainage,7.59,189372.09,8645
+ST. LANDRY,drainage,,Cons. Drain 1 WD3 M,9.33,960865.04,8647
+ST. LANDRY,drainage,,St. Landry Cons. #1,10.74,226533.07,8649
+ST. LANDRY,drainage,,St. Landry #14,4.5,75978.74,8651
+ST. LANDRY,drainage,,Lawtell Drainage,4.97,91061.45,8653
+ST. LANDRY,drainage,,Drainage District 1 WD2,7.27,361551.74,8663
+ST. LANDRY,drainage,,WD 1 S G Drainage-Maint,3.21,287103.48,8665
+ST. LANDRY,misc,,S. Library District,5.75,394903.35,8669
+ST. LANDRY,misc,,Acadia St. Landry Hospital,9.87,146755.62,8671
+ST. LANDRY,misc,,Fire District #1,21.1,1838593.49,8673
+ST. LANDRY,misc,,Fire District #2,17.51,2250161.28,8675
+ST. LANDRY,misc,,Fire District #3-Oper. Maint,10.32,2625864.23,8677
+ST. LANDRY,misc,,Fire District #3-Spec. Maint,6.43,1636076.26,8679
+ST. LANDRY,misc,,C.C. Fire District #4,9.45,206546.21,8681
+ST. LANDRY,misc,,Fire District #5,14.25,610517.13,8683
+ST. LANDRY,misc,,Fire District #6-Maint,5.16,185961.55,8685
+ST. LANDRY,misc,,Fire District #6-Maint,5.55,200016.78,8687
+ST. LANDRY,misc,,Washington General ALI,6.55,12530.55,8689
+ST. LANDRY,misc,,Fire Protection 7,10.16,132580.81,8691
+ST. LANDRY,misc,,Forestry Tax,,13542.3,8693
+ST. MARTIN,parish,,General Parish Tax,2.09,822273.44,8714
+ST. MARTIN,parish,,Corporation Criminal Tax,0.91,116724.02,8716
+ST. MARTIN,parish,,Health Unit Tax,2.46,1281996.34,8718
+ST. MARTIN,parish,,Fire Department Maintenance,5.34,2782870.56,8720
+ST. MARTIN,parish,,Library Tax,3.67,1912565.13,8722
+ST. MARTIN,parish,,Library Tax,3.6,1876088.01,8724
+ST. MARTIN,parish,,Courthouse Tax,1.96,1021429.22,8726
+ST. MARTIN,parish,,Recreations & Operations Tax,0.96,500291.84,8728
+ST. MARTIN,parish,,Industrial Park Maintenance Tax,1.42,740015.13,8730
+ST. MARTIN,parish,,Teche-Vermilion Fresh Water District,1.42,740015.13,8732
+ST. MARTIN,parish,,Law Enforcement District,9.97,5195733.87,8734
+ST. MARTIN,parish,,Law Enforcement District,7.94,4137819.76,8736
+ST. MARTIN,parish,,"Drains, Canals, Levees, Park, Recreation, etc",4.4,2292997.58,8738
+ST. MARTIN,parish,,Assessment District,3.17,1652007.85,8740
+ST. MARTIN,road,,Road & Bridge Maint,3.41,1777075.8,8744
+ST. MARTIN,road,,S/R/D 1 of 1 Maint,6.16,155837.72,8746
+ST. MARTIN,road,,Road District #2 Maintenance,11.18,2058694.77,8748
+ST. MARTIN,school,,School District Bonds,21.5,11204490.63,8752
+ST. MARTIN,school,,Regular School Constitutional,2.28,1188194.05,8754
+ST. MARTIN,school,,Special School Operations & Maint,1.49,776489.17,8756
+ST. MARTIN,school,,Special School Maintenance,7.44,3877247.8,8758
+ST. MARTIN,levee,,Atchafalaya Basin Levee District,3.89,663896.75,8762
+ST. MARTIN,drainage,,Drainage Tax,4.83,2517085.06,8766
+ST. MARTIN,misc,,Water & Sewerage Commission #1,4.56,115360.46,8770
+ST. MARTIN,misc,,Water & Sewerage Commission #1,7.38,186701.98,8772
+ST. MARTIN,misc,,Water & Sewerage District #1,4.67,118142.95,8774
+ST. MARTIN,misc,,Water & Sewerage District #1-Maint,1.83,46296.66,8776
+ST. MARTIN,misc,,Recreation District #1-Bonds,3.8,96134.17,8778
+ST. MARTIN,misc,,Recreation District #1,2.38,60210.59,8780
+ST. MARTIN,misc,,Hospital District #2 (Bonds),8.65,1226228.11,8782
+ST. MARTIN,misc,,Public Improvement Bonds,4.11,112353.41,8784
+ST. MARTIN,misc,,Water Works Tax-Arnaudville,6.73,7053.61,8786
+ST. MARTIN,misc,,General Alimony Tax-St. Martinville,3.9,106614.4,8788
+ST. MARTIN,misc,,General Alimony Tax-Breaux Bridge,3.88,318674.0,8790
+ST. MARTIN,misc,,General Alimony Tax-Henderson,1.62,20615.68,8792
+ST. MARTIN,misc,,General Alimony Tax-Arnaudville,5.5,5764.61,8794
+ST. MARTIN,misc,,Forest Protection Tax,,20314.32,8796
+ST. MARY,parish,,Parish Tax,7.6,3101104.92,8825
+ST. MARY,parish,,Criminal Tax,3.8,879695.63,8827
+ST. MARY,parish,,Assessment District,3.02,1931393.29,8829
+ST. MARY,parish,,Law Enforcement District,11.33,7245990.28,8831
+ST. MARY,school,,Consol. School District #5,11.82,7559366.8,8835
+ST. MARY,school,,Constitutional School Tax,8.83,5647139.64,8837
+ST. MARY,school,,School District #1 Bonds,8.0,1232730.52,8839
+ST. MARY,school,,School District #2 Maint,12.73,2164974.93,8841
+ST. MARY,school,,School District #3 Maint,12.42,3058905.1,8843
+ST. MARY,school,,Fifth Ward School Dist. Maint,20.0,1561040.31,8845
+ST. MARY,school,,Sixth Ward School Dist. Maint,12.53,2773087.45,8847
+ST. MARY,school,,Spec. School Dist. #4 Bonds,4.0,368783.27,8849
+ST. MARY,levee,,Levee District,5.0,3197688.39,8853
+ST. MARY,drainage,,Consol. Gravity Drainage #1,7.81,1923509.06,8857
+ST. MARY,drainage,,Consol. Gravity Drainage #2 Bonds,4.26,588295.42,8859
+ST. MARY,drainage,,Consol. Gravity Drainage #2 Maint,5.58,770584.13,8861
+ST. MARY,drainage,,Consol. Gravity Drainage #2 Bonds,1.69,233384.8,8863
+ST. MARY,drainage,,Consol. Gravity Drainage #2 Maint,2.79,385292.07,8865
+ST. MARY,drainage,,Consol. Gravity Drainage #2 Bonds,3.3,455721.8,8867
+ST. MARY,drainage,,Wax Lake East Drainage District Maint,3.22,482864.96,8869
+ST. MARY,drainage,,Wax Lake East Drainage District Maint,2.0,299916.12,8871
+ST. MARY,drainage,,Wax Lake East Drainage District Bonds,1.45,217439.19,8873
+ST. MARY,drainage,,Grav. Sub Drain District #1,12.46,330537.73,8875
+ST. MARY,drainage,,Gravity Drainage District #6,6.68,299954.09,8877
+ST. MARY,misc,,Public Library District,5.72,2891217.58,8881
+ST. MARY,misc,,Public Library Bonds,0.46,232479.89,8883
+ST. MARY,misc,,Water & Sewer Commission #1,9.99,695893.22,8885
+ST. MARY,misc,,Water & Sewer Commission #2,11.0,878573.8,8887
+ST. MARY,misc,,Water & Sewer Commission #4 Bonds,3.0,117266.83,8889
+ST. MARY,misc,,Water & Sewer Commission #4 Maint,15.35,600015.3,8891
+ST. MARY,misc,,Water & Sewer Commission #4 Bonds,10.54,411997.48,8893
+ST. MARY,misc,,Water & Sewer Commission #5,9.87,520407.21,8895
+ST. MARY,misc,,Water & Sewer Commission #3,9.08,1223056.33,8897
+ST. MARY,misc,,Morgan City Harbor & Terminal,4.45,1499947.39,8899
+ST. MARY,misc,,W.St.Mary Port Commission,3.72,916180.79,8901
+ST. MARY,misc,,Law Enforcement Sub Dist. #1,4.99,149202.49,8903
+ST. MARY,misc,,Recreation District #1 Maint,3.0,185437.72,8905
+ST. MARY,misc,,Recreation District #2,13.36,364587.02,8907
+ST. MARY,misc,,Recreation District #2 Bonds,13.36,364587.03,8909
+ST. MARY,misc,,Recreation District #3 Maint,9.32,767684.09,8911
+ST. MARY,misc,,Recreation District #4,2.2,119418.36,8913
+ST. MARY,misc,,W&S Comm#4(WW#6 Bonds),10.54,148390.0,8915
+ST. MARY,misc,,Recreation District #5,7.48,478692.61,8917
+ST. MARY,misc,,Fire Protection District #1,1.97,58945.77,8919
+ST. MARY,misc,,Fire Protection District #2,3.9,359563.78,8921
+ST. MARY,misc,,Fire Protection District #3,9.93,463820.19,8923
+ST. MARY,misc,,Fire Protection District #11,12.76,585536.54,8925
+ST. MARY,misc,,Fire Protection District #7 Bonds,2.0,133363.29,8927
+ST. MARY,misc,,Fire Protection District #7 Maint,4.96,330740.95,8929
+ST. MARY,misc,,Mosquito Control Dist. #1,5.11,152923.16,8931
+ST. MARY,misc,,Hospital Service District #1 Maint,9.92,2443182.66,8933
+ST. MARY,misc,,Hospital Service District #1 Maint,3.1,763494.58,8935
+ST. MARY,misc,,Timberland Fire Protection Fee,,7974.06,8937
+ST. TAMMANY,parish,,Alimony 1,2.89,6621349.23,8958
+ST. TAMMANY,parish,,Alimony 2,1.44,1170282.83,8960
+ST. TAMMANY,parish,,Law Enforcement,10.31,31999351.36,8962
+ST. TAMMANY,parish,,Library,5.35,16604913.77,8964
+ST. TAMMANY,parish,,Assessment District,2.31,7169610.67,8966
+ST. TAMMANY,parish,,City of Covington,19.49,3853113.01,8968
+ST. TAMMANY,parish,,City of Slidell,25.05,8612683.93,8970
+ST. TAMMANY,parish,,Animal Shelter,0.93,2886469.69,8972
+ST. TAMMANY,parish,,Council on Aging/STARC,1.69,5245290.36,8982
+ST. TAMMANY,parish,,City of Mandeville,8.21,2216642.98,8984
+ST. TAMMANY,parish,,Coroner's Millage,2.66,8255901.37,8986
+ST. TAMMANY,parish,,Town of Abita Springs,14.49,452980.31,8988
+ST. TAMMANY,parish,,Town of Pearl River,5.35,282345.12,8990
+ST. TAMMANY,parish,,Town of Madisonville,8.3,160911.49,8992
+ST. TAMMANY,parish,,Flordia Parish Juv. Center,2.49,7728264.51,8994
+ST. TAMMANY,school,,School Debt Service,13.8,42831352.85,8998
+ST. TAMMANY,school,,School Const. Tax,3.22,9993971.37,9000
+ST. TAMMANY,school,,School Additional Support,4.09,12694211.48,9002
+ST. TAMMANY,school,,School Maintenance Operation,2.91,9031842.26,9004
+ST. TAMMANY,school,,School Security SRO MHP,1.76,5462539.93,9006
+ST. TAMMANY,school,,School Additional Support,2.55,7914502.26,9008
+ST. TAMMANY,school,,Operation & Maint. Schools,30.01,93142555.79,9010
+ST. TAMMANY,drainage,,Drainage Maintenance,1.56,4841795.3,9014
+ST. TAMMANY,drainage,,Drainage District 4,,301070.0,9016
+ST. TAMMANY,drainage,,Drainage District 5 Phase I,,76020.0,9018
+ST. TAMMANY,drainage,,Drainage District II Phase II,,80361.25,9020
+ST. TAMMANY,drainage,,Sub-Drain District #3 of G,,59800.0,9022
+ST. TAMMANY,drainage,,Sub-Drain District #2,,118000.0,9024
+ST. TAMMANY,misc,,Fire District #1,32.41,27991411.64,9028
+ST. TAMMANY,misc,,Fire District #2,19.09,6663016.31,9030
+ST. TAMMANY,misc,,Fire District #3,34.95,3463908.68,9032
+ST. TAMMANY,misc,,Fire District #4,26.0,20165507.36,9034
+ST. TAMMANY,misc,,Fire District #5,27.48,1386541.18,9036
+ST. TAMMANY,misc,,Fire District #6,18.63,816589.33,9038
+ST. TAMMANY,misc,,Fire District #7,18.58,1125703.51,9040
+ST. TAMMANY,misc,,Fire District #8,31.65,1758925.42,9042
+ST. TAMMANY,misc,,Fire District #9,35.0,1296856.46,9044
+ST. TAMMANY,misc,,Fire District #11,43.0,2658985.08,9046
+ST. TAMMANY,misc,,Fire District #12,25.0,9168589.57,9048
+ST. TAMMANY,misc,,Fire District #13,27.74,4502584.3,9050
+ST. TAMMANY,misc,,Water District #2,4.02,194788.33,9052
+ST. TAMMANY,misc,,Mosquito District #2,3.1,9621546.49,9054
+ST. TAMMANY,misc,,Recreation District #1,6.75,6213058.7,9056
+ST. TAMMANY,misc,,Recreation District #4,9.26,530538.14,9058
+ST. TAMMANY,misc,,Recreation District #11,9.26,1117016.89,9060
+ST. TAMMANY,misc,,Recreation District #12,9.26,466154.03,9062
+ST. TAMMANY,misc,,Recreation District #14,8.86,4655086.05,9064
+ST. TAMMANY,misc,,Lighting District #6,1.94,156298.33,9066
+ST. TAMMANY,misc,,Tamanend CDD,,84543.83,9068
+ST. TAMMANY,misc,,Timberland Fire Protection Fee,,1270.08,9070
+ST. TAMMANY,misc,,Road Lighting District #10,,1550.0,9072
+ST. TAMMANY,misc,,Lighting District #9,,78912.0,9074
+ST. TAMMANY,misc,,Lighting District #11,,4925.0,9076
+ST. TAMMANY,misc,,Covington Tree Removal,,5953.6,9078
+ST. TAMMANY,misc,,Lighting District #14,,21600.0,9080
+ST. TAMMANY,misc,,Fire District 1 Parcel Fees,,1335438.0,9082
+ST. TAMMANY,misc,,Lakeshore Village Dev. Division,,4159296.58,9084
+ST. TAMMANY,misc,,Slidell Grass Cutting,,4355.0,9086
+ST. TAMMANY,misc,,Slidell Demolition,,10505.38,9088
+ST. TAMMANY,misc,,Recreation Dist. 2,4.0,124589.8,9090
+ST. TAMMANY,misc,,Recreation Dist. 6,10.31,438898.61,9092
+ST. TAMMANY,misc,,Parish Code Enforcement,,33755.0,9094
+ST. TAMMANY,misc,,Hospital District,6.75,7325869.4,9096
+TANGIPAHOA,parish,,Assessment District,4.48,3548750.31,9116
+TANGIPAHOA,parish,,Parish Alimony-Cities,1.53,577114.11,9118
+TANGIPAHOA,parish,,Parish Alimony Rural,3.06,1269657.16,9120
+TANGIPAHOA,parish,,Sheriff's Operational Tax,10.0,7921228.07,9122
+TANGIPAHOA,parish,,Health Unit Tax,4.0,3168487.33,9124
+TANGIPAHOA,parish,,Library Board,3.0,2376385.0,9126
+TANGIPAHOA,parish,,Library Board,2.81,2225853.4,9128
+TANGIPAHOA,parish,,Florida Parishes Juvenile D,2.49,1972370.1,9130
+TANGIPAHOA,parish,,Law Enforcement #1,7.81,6186468.83,9132
+TANGIPAHOA,road,,Road District #101 Skg,2.5,30552.31,9136
+TANGIPAHOA,road,,Sub-Road District #101 Skg,2.5,27371.59,9138
+TANGIPAHOA,school,,School District #100,4.06,3215990.32,9149
+TANGIPAHOA,school,,Hammond Magnet Schools,15.0,5182533.48,9151
+TANGIPAHOA,drainage,,Drainage District #1 Maint,4.81,3180692.53,9155
+TANGIPAHOA,drainage,,Drainage District #4 Maint,3.0,151893.32,9157
+TANGIPAHOA,drainage,,Drainage District #5 Maint,4.09,76044.93,9159
+TANGIPAHOA,drainage,,Drainage District #4 Maint,2.0,101261.95,9161
+TANGIPAHOA,drainage,,Drainage District #1 Maint,4.81,3180692.53,9163
+TANGIPAHOA,misc,,Garbage District #1 Maint,10.0,4093879.39,9167
+TANGIPAHOA,misc,,Hammond Alternate School,3.0,1036504.01,9169
+TANGIPAHOA,misc,,Road Light District #1,2.0,3372.83,9171
+TANGIPAHOA,misc,,Road Light District #2,6.0,48788.59,9173
+TANGIPAHOA,misc,,Road Light District #4,5.0,31707.87,9175
+TANGIPAHOA,misc,,Road Light District #5,6.5,163331.98,9177
+TANGIPAHOA,misc,,Road Light District #6,6.5,454488.61,9179
+TANGIPAHOA,misc,,Road Light District #7,5.0,59392.46,9181
+TANGIPAHOA,misc,,Fire Protection District #1,10.0,469722.09,9183
+TANGIPAHOA,misc,,Fire Protection District #1,10.0,469722.09,9185
+TANGIPAHOA,misc,,Fire Protection District #2,10.0,3877644.13,9187
+TANGIPAHOA,misc,,Fire Protection District #2,10.0,3877644.13,9189
+TANGIPAHOA,misc,,Hospital District #2,5.0,539015.15,9191
+TANGIPAHOA,misc,,Downtown Development District,14.13,430992.31,9193
+TANGIPAHOA,misc,,Recreation District #3,14.41,541054.53,9195
+TANGIPAHOA,misc,,Hammond Recreation District #1,10.0,4011310.48,9197
+TANGIPAHOA,misc,,Ponchatoula Recreation,3.83,740550.27,9199
+TANGIPAHOA,misc,,Ponchatoula Recreation District,9.57,1850408.24,9201
+TANGIPAHOA,misc,,Independance Recreation District,14.8,387856.6,9203
+TANGIPAHOA,misc,,Mosquito Abatement,4.98,3248187.0,9205
+TANGIPAHOA,misc,,Forestry Tax,,15895.36,9207
+TENSAS,parish,,Parish,4.35,299961.33,9229
+TENSAS,parish,,Sheriff,11.46,790231.17,9231
+TENSAS,parish,,Health,3.36,231689.97,9233
+TENSAS,parish,,Library,4.87,335814.08,9235
+TENSAS,parish,,Assessor,6.59,454420.33,9237
+TENSAS,parish,,Special Sheriff,11.29,778510.92,9239
+TENSAS,parish,,Communications District,3.21,221347.65,9241
+TENSAS,parish,,Council on Aging,2.15,148259.45,9243
+TENSAS,parish,,Sheriff DC,9.99,688869.7,9245
+TENSAS,parish,,PJ Sp. Maintenance,13.7,944695.06,9247
+TENSAS,parish,,Fire District #1,7.31,504066.0,9249
+TENSAS,school,,Constitutional,5.44,375119.23,9253
+TENSAS,school,,Special Maintenance,8.45,582679.27,9255
+TENSAS,school,,District 3 Special Maintenance,11.84,816434.52,9257
+TENSAS,school,,Parishwide #3,12.09,833675.14,9259
+TENSAS,levee,,Levee Tax,3.86,218783.15,9263
+TENSAS,levee,,Levee Acreage Tax,,16955.05,9265
+TENSAS,drainage,,Drainage #1,9.58,92789.89,9269
+TENSAS,drainage,,Drainage #2,3.0,97162.05,9271
+TENSAS,drainage,,Drainage #3 A,2.31,32177.11,9273
+TENSAS,drainage,,Drainage #3 B,1.63,22705.56,9275
+TENSAS,misc,,Newellton Municipal,24.91,110060.66,9279
+TENSAS,misc,,St. Joseph Municipal,9.48,57246.71,9281
+TENSAS,misc,,Waterproof Municipal,13.33,14175.31,9283
+TENSAS,misc,,Waterproof Municipal,13.99,14877.09,9285
+TENSAS,misc,,Lake Bruin Fee,,22600.0,9287
+TENSAS,misc,,Forestry Tax,,9677.28,9289
+TERREBONNE,parish,,Parish Tax Parish-City,1.51,364715.36,9316
+TERREBONNE,parish,,Parish Tax Parish,3.03,2597449.46,9318
+TERREBONNE,parish,,Assessor District Maintenance,1.96,2153607.76,9320
+TERREBONNE,parish,,Health Unit Maintenance & School Safety,1.66,1823973.92,9322
+TERREBONNE,parish,,Recreation Tax Maintenance,2.21,2428302.63,9324
+TERREBONNE,parish,,Law Enforcement Maintenance,7.58,8328748.39,9326
+TERREBONNE,parish,,Council on Aging Maintenance,7.5,8240846.03,9328
+TERREBONNE,parish,,Sanitation District Maintenance,10.97,12053610.8,9330
+TERREBONNE,parish,,Mental Health Maintenance,0.42,461487.38,9332
+TERREBONNE,road,,Road & Bridges Bond,0.75,824084.6,9336
+TERREBONNE,road,,Road District #6,0.82,32534.06,9338
+TERREBONNE,school,,Regular School Tax,3.86,4241288.76,9342
+TERREBONNE,school,,Special School Tax Maintenance,5.41,5944396.94,9344
+TERREBONNE,school,,TARC Tax Maintenance,5.21,5724641.04,9346
+TERREBONNE,levee,,Terrebonne Levee District,4.89,5373031.61,9350
+TERREBONNE,drainage,,Drainage Tax Bonds,0.75,824084.6,9354
+TERREBONNE,drainage,,Drainage Tax Maintenance,7.15,7856273.21,9356
+TERREBONNE,misc,,Light District #1 Maintenance,5.5,813108.63,9360
+TERREBONNE,misc,,Light District #2 Maintenance,0.5,118693.36,9362
+TERREBONNE,misc,,Light District #3A Maintenance,2.25,577657.36,9364
+TERREBONNE,misc,,Light District #4 Maintenance,2.25,218983.36,9366
+TERREBONNE,misc,,Light District #5 Maintenance,2.0,109232.06,9368
+TERREBONNE,misc,,Light District #6 Maintenance,4.25,168632.6,9370
+TERREBONNE,misc,,Light District #7 Maintenance,6.0,277244.34,9372
+TERREBONNE,misc,,Light District #8 Maintenance,2.5,113771.51,9374
+TERREBONNE,misc,,Light District #9 Maintenance,4.25,186502.3,9376
+TERREBONNE,misc,,Light District #10 Maintenance,4.5,204497.84,9378
+TERREBONNE,misc,,Bayou Blue Fire District - Maintenance,20.0,681690.67,9380
+TERREBONNE,misc,,Bayou Cane Fire District - Maintenance,20.0,5705592.92,9382
+TERREBONNE,misc,,Coteau Fire District - Maintenance,18.0,982695.11,9384
+TERREBONNE,misc,,Schriever Fire District - Bonds,1.5,188683.02,9386
+TERREBONNE,misc,,Schriever Fire District - Maintenance,15.0,1886830.19,9388
+TERREBONNE,misc,,Village East Fire District - Maint,15.0,448594.03,9390
+TERREBONNE,misc,,Fire District #4A Maintenance,17.87,1644182.41,9392
+TERREBONNE,misc,,Fire District #6 Maintenance,16.05,636843.68,9394
+TERREBONNE,misc,,Fire District #5 Maintenance,21.84,782093.3,9396
+TERREBONNE,misc,,Fire District #7 Maintenance,22.51,1018789.01,9398
+TERREBONNE,misc,,Fire District #8 Maintenance,10.52,478750.88,9400
+TERREBONNE,misc,,Fire District #9 Maintenance,16.46,393141.2,9402
+TERREBONNE,misc,,Fire District #10 Maintenance,23.0,1045207.0,9404
+TERREBONNE,misc,,Bayou Lafourche Water,2.11,2318424.68,9406
+TERREBONNE,misc,,Recreation District #1 Maintenance,7.0,1413371.07,9408
+TERREBONNE,misc,,Recreation District #2-3 Maintenance,4.8,1659318.19,9410
+TERREBONNE,misc,,Recreation District #3 Maintenance,8.36,195404.4,9412
+TERREBONNE,misc,,Recreation District #4 Maintenance,6.91,672525.02,9414
+TERREBONNE,misc,,Recreation District #5 Maintenance,11.0,600776.77,9416
+TERREBONNE,misc,,Recreation District #5 Bonds,1.65,90116.51,9418
+TERREBONNE,misc,,Recreation District #6 Maintenance,15.0,595182.88,9420
+TERREBONNE,misc,,Recreation District #6 2008 Bonds,3.5,138876.01,9422
+TERREBONNE,misc,,Recreation District #6 2015 Bonds,1.8,71421.95,9424
+TERREBONNE,misc,,Recreation District #7 Maintenance,9.5,438969.66,9426
+TERREBONNE,misc,,Recreation District #8 Maintenance,9.0,409577.76,9428
+TERREBONNE,misc,,Recreation District #9 Maintenance,14.77,680132.26,9430
+TERREBONNE,misc,,Recreation District #10,11.45,520330.18,9432
+TERREBONNE,misc,,Sewerage Tax Bond,0.75,824084.6,9434
+TERREBONNE,misc,,Recreation District #11 Maintenance,10.0,1464420.89,9436
+TERREBONNE,misc,,Youth Detention Center #1,0.96,1054828.29,9438
+TERREBONNE,misc,,Youth Detention Center #2,0.94,1032852.7,9440
+TERREBONNE,misc,,City Ad Valorem Tax,6.2,1840848.63,9442
+TERREBONNE,misc,,City Police Protection,5.08,1508302.53,9444
+TERREBONNE,misc,,City Fire Protection,5.08,1508302.53,9446
+TERREBONNE,misc,,Grass & Condemnation,,117131.2,9448
+TERREBONNE,misc,,Veterans Memorial,0.5,549389.74,9450
+UNION,parish,,General Fund Tax,2.79,505187.35,9479
+UNION,parish,,Public Library-Support,1.0,180994.58,9481
+UNION,parish,,Public Library,2.4,434570.38,9483
+UNION,parish,,Law Enforcement Tax,5.7,1032101.88,9485
+UNION,parish,,Council on Aging,1.63,295140.6,9487
+UNION,parish,,U P Assessor,4.97,899917.74,9489
+UNION,road,,Const. Rds/Bgs,5.13,928889.7,9493
+UNION,road,,Maint. Rds/Bgs,6.15,1113581.31,9495
+UNION,school,,School Const,3.55,642800.12,9499
+UNION,school,,School Consolidated District #1,15.0,2716089.86,9501
+UNION,school,,School Bond,19.0,3440336.41,9503
+UNION,misc,,E. U. Hosptial District,5.56,840678.24,9507
+UNION,misc,,T-W Hosptial Maint. #1,5.11,152166.87,9509
+UNION,misc,,T-W Hosptial Maint. #2,5.47,162887.97,9511
+UNION,misc,,Ward 5 F. D,10.0,392031.88,9513
+UNION,misc,,Forestry Tax,,34093.44,9515
+UNION,misc,,Bernice Area Fire Protection Dist,8.0,100004.67,9517
+UNION,misc,,District 1 Fire Pro,6.0,259814.82,9519
+UNION,misc,,District 1 FD Fee,,105900.0,9521
+UNION,misc,,Rocky Branch/Crossroads Fire,8.0,128989.7,9523
+UNION,misc,,Northeast Union Fire District,10.0,104092.18,9525
+UNION,misc,,North Union Fire District,10.26,38416.66,9527
+UNION,misc,,Spearsville Fire District,6.0,34202.1,9529
+UNION,misc,,Spearsville Alimony,7.76,6092.75,9531
+UNION,misc,,Junction City Alimony,4.63,4852.44,9533
+UNION,misc,,Farmerville Alimony,8.8,303888.43,9535
+UNION,misc,,Farmerville Special Millage,7.9,272810.24,9537
+UNION,misc,,Bernice Alimony,5.47,28830.14,9539
+UNION,misc,,Marion Alimony,8.89,87341.26,9541
+UNION,misc,,Sadie-Tiger Bend Fire District,8.55,18150.05,9543
+UNION,misc,,Spearsville Fire District Fire Fee,,27700.0,9545
+VERMILLION,parish,,Parish (ex A&K),4.14,1262460.52,9565
+VERMILLION,parish,,Parish (A&K),2.07,137831.33,9567
+VERMILLION,parish,,Library Maintenance,4.46,1656974.35,9569
+VERMILLION,parish,,Health Unit Maintenance,2.62,973404.45,9571
+VERMILLION,parish,,Teche Vermilion Fresh Water District,1.42,527574.43,9573
+VERMILLION,parish,,Law Enforcement,9.52,3536947.76,9575
+VERMILLION,parish,,Assessment District,2.52,936250.65,9577
+VERMILLION,road,,Parish Road Maintenance,3.34,1240901.52,9581
+VERMILLION,road,,Road District #1 Maintenance,5.94,151576.09,9583
+VERMILLION,road,,Sub Road 1 of 2 Maintenance,5.2,447707.49,9585
+VERMILLION,road,,Sub Road 2 of 2 Maintenance,6.46,8987.86,9587
+VERMILLION,road,,Sub Road 3 of 2 Maintenance,4.87,310166.35,9589
+VERMILLION,road,,Sub Road 4 of 2 Maintenance,8.59,367063.34,9591
+VERMILLION,road,,Sub Road 5 of 2 Maintenance,5.8,220843.57,9593
+VERMILLION,road,,Road District #3 Maintenance,6.02,151093.57,9595
+VERMILLION,road,,Road District 4A Maintenance,7.39,203856.15,9597
+VERMILLION,road,,Road District #6 Maintenance,6.64,123596.71,9599
+VERMILLION,road,,Road District #7 Maintenance,8.69,371288.22,9601
+VERMILLION,school,,Parish School Maintenance,4.54,1686740.19,9605
+VERMILLION,school,,Consolidated Schools Maintenance,10.0,3581530.85,9607
+VERMILLION,school,,Consolidated Schools Maintenance,24.09,8950109.21,9609
+VERMILLION,drainage,,Gravity DD#1 Maintenance,15.86,693729.22,9613
+VERMILLION,drainage,,Prairie Gregg Maintenance,21.16,491308.08,9615
+VERMILLION,drainage,,Prairie Gregg Maintenance-B,16.35,379626.09,9617
+VERMILLION,drainage,,Gravity DD#2 Maintenance,8.22,494973.4,9627
+VERMILLION,drainage,,Coulee Kinney Maintenance,13.51,1303291.95,9629
+VERMILLION,drainage,,Gueydan Sub DD#5 Maintenance,13.99,280985.71,9631
+VERMILLION,drainage,,Gueydan Sub DD#5,3.63,71501.78,9633
+VERMILLION,drainage,,Gueydan Sub DD#5 Maintenance,7.62,153045.69,9635
+VERMILLION,drainage,,Coulee Des Jonc Maintenance,16.0,466304.52,9637
+VERMILLION,drainage,,Isle Maronne Maintenance,35.31,403779.88,9639
+VERMILLION,drainage,,Coulee Baton DD,18.66,106416.86,9641
+VERMILLION,drainage,,7th Ward Gravity DD#2 Maintenance,19.26,552178.8,9643
+VERMILLION,drainage,,Gravity DD #2A,16.6,446665.43,9645
+VERMILLION,misc,,Ward 8 Public Cemetery,1.21,30876.88,9649
+VERMILLION,misc,,Abbeville Harbor & Terminal Maint,3.28,433891.43,9651
+VERMILLION,misc,,Hospital Service District 3,8.29,211542.72,9653
+VERMILLION,misc,,Kaplan Hospital Maintenance,7.24,540680.12,9655
+VERMILLION,misc,,Fire Pecan Island #16,15.28,169062.49,9657
+VERMILLION,misc,,7th Ward Fire Maintenance,10.28,247477.6,9659
+VERMILLION,misc,,Twin Parish Port,1.0,53430.31,9661
+VERMILLION,misc,,Twin Parish Port,,213700.55,9663
+VERMILLION,misc,,Woodland Tax,,1706.48,9665
+VERNON,parish,,Parish Tax,3.25,564934.97,9686
+VERNON,parish,,P.W. C & J,5.92,1337974.55,9688
+VERNON,parish,,PW-C&J&JDG&GOV,2.25,508520.73,9690
+VERNON,parish,,Library O&M,7.87,1778692.51,9692
+VERNON,parish,,PW Health Unit,3.22,727749.67,9694
+VERNON,parish,,Assessor,5.77,1304073.16,9696
+VERNON,parish,,Parish Tax Leesville,1.62,84533.31,9698
+VERNON,parish,,PW Pub. Bldg,4.25,960539.16,9700
+VERNON,parish,,Elderly Services-VCOA,1.04,235049.58,9702
+VERNON,parish,,Law Enforcement,12.32,2784436.59,9704
+VERNON,parish,,Law Enforcement Renewable,7.89,1783214.67,9706
+VERNON,road,,Roads & Bridges Maint.-Leesville,5.84,1012573.49,9710
+VERNON,road,,Roads Ward 1 M,5.27,152202.3,9712
+VERNON,road,,Roads Ward 1 C,2.09,60361.07,9714
+VERNON,road,,Roads Ward 2 M,13.17,369270.07,9716
+VERNON,road,,Roads Ward 2 C,2.03,56918.62,9718
+VERNON,road,,Roads Ward 3 C,4.74,209708.94,9720
+VERNON,road,,Roads Ward 3 M,11.81,522502.66,9722
+VERNON,road,,Roads Ward 4 M,5.74,85232.18,9724
+VERNON,road,,Roads Ward 4 C,2.31,34300.76,9726
+VERNON,road,,Roads Ward 5 M,9.18,177677.27,9728
+VERNON,road,,Roads Ward 5 C,3.68,71225.74,9730
+VERNON,road,,Roads Ward 6 M,15.36,86055.3,9732
+VERNON,road,,Roads Ward 6 C,2.05,11485.24,9734
+VERNON,road,,Roads Ward 7 M,7.34,191067.94,9736
+VERNON,road,,Roads Ward 7 C,2.94,76531.3,9738
+VERNON,road,,Roads Ward 8 M &C,19.01,114651.75,9740
+VERNON,school,,School G F SP,8.09,1828418.11,9744
+VERNON,school,,School G F Reg,4.16,940200.17,9746
+VERNON,school,,Orange School SF,11.35,211738.99,9748
+VERNON,school,,Orange School M,13.08,244012.87,9750
+VERNON,school,,Ward 1 School M,12.98,1003638.78,9752
+VERNON,school,,Lees Sch SF,22.52,1741290.1,9754
+VERNON,school,,Hornbeck School Dist. 143 C&M,10.27,92619.71,9756
+VERNON,school,,Hornbeck School M,13.66,123192.33,9758
+VERNON,school,,Ward 3 School M,18.64,824677.07,9760
+VERNON,school,,Ward 3 School SF,3.72,164581.47,9762
+VERNON,school,,Pick School SF 2016,9.85,181570.42,9764
+VERNON,school,,Ward 4 School M,14.57,268576.75,9766
+VERNON,school,,Pick School SF,15.64,288300.65,9768
+VERNON,school,,Ward 5 School M,19.11,369869.94,9770
+VERNON,school,,Ward 6 School M Reg,12.68,71040.56,9772
+VERNON,school,,Ward 6 School District 161,9.75,54625.04,9774
+VERNON,school,,Ward 6 School SF,2.79,15631.17,9776
+VERNON,school,,Ward 7 School M,17.33,451121.41,9778
+VERNON,school,,Ward 7 School SF,19.03,495374.53,9780
+VERNON,school,,Ward 8 School District 151,10.21,61578.12,9782
+VERNON,school,,Ward 8 School M,14.32,86366.18,9784
+VERNON,school,,Ward 8 School SF,22.68,136786.65,9786
+VERNON,misc,,Forest Tax,,39199.8,9798
+VERNON,misc,,SVW Water District -Oper. & Mt,10.1,150374.28,9800
+VERNON,misc,,WVP Water District -Oper. & Mt,9.91,106974.33,9802
+WASHINGTON,parish,,Parish & Local Taxes Out,3.7,485424.27,9823
+WASHINGTON,parish,,Library Tax Out,4.6,603500.45,9825
+WASHINGTON,parish,,Health Unit Out,3.11,408018.78,9827
+WASHINGTON,parish,,Courthouse Maintenance Out,1.03,135131.62,9829
+WASHINGTON,parish,,Parish & Local Taxes In,1.85,234755.59,9831
+WASHINGTON,parish,,Library Tax In,4.6,583716.6,9833
+WASHINGTON,parish,,Health Unit In,3.11,394643.18,9835
+WASHINGTON,parish,,Courthouse Maintenance In,1.03,130701.76,9837
+WASHINGTON,parish,,Law Enforcement,10.96,2828667.49,9839
+WASHINGTON,parish,,Assessor,5.37,1385948.15,9841
+WASHINGTON,parish,,Council on Aging,2.8,722653.78,9843
+WASHINGTON,parish,,F.P. Juvenile,2.49,642646.91,9845
+WASHINGTON,road,,Roads Out,10.0,1311957.5,9849
+WASHINGTON,road,,Roads In,10.0,1268949.14,9851
+WASHINGTON,road,,Road Maintenance Out,4.13,541838.44,9853
+WASHINGTON,road,,Road Maintenance In,4.13,524075.99,9855
+WASHINGTON,school,Washington Schools,Constitutional Tax,3.9,509673.69,9860
+WASHINGTON,school,Washington Schools,Special Maintenance Operation,5.11,667803.21,9862
+WASHINGTON,school,Washington Schools,School Board SP,5.11,667803.21,9864
+WASHINGTON,school,Washington Schools,School Board C/M,4.83,631211.26,9866
+WASHINGTON,school,Bogalusa Schools,Special,6.4,815396.85,9869
+WASHINGTON,school,Bogalusa Schools,Maintenance Tax,6.43,819219.02,9871
+WASHINGTON,school,Bogalusa Schools,Construction/Operation/Maintenance,5.02,639576.91,9873
+WASHINGTON,school,Bogalusa Schools,Maintenance/Operation,3.11,396231.91,9875
+WASHINGTON,school,Bogalusa Schools,Maintenance Tax,7.75,987394.62,9877
+WASHINGTON,school,Bogalusa Schools,SM,11.99,1527595.04,9879
+WASHINGTON,school,Bogalusa Schools,Boga/School C/M 22,22.05,2809290.62,9881
+WASHINGTON,school,Bogalusa Schools,Angie School,5.17,49298.58,9883
+WASHINGTON,misc,,Forestry Tax,,20995.86,9887
+WASHINGTON,misc,,Hospital Tax,17.91,1883648.75,9889
+WASHINGTON,misc,,B/C Fire District #1 C/M,7.75,93287.17,9891
+WASHINGTON,misc,,B/C Fire District #1 A/M,4.58,55129.71,9893
+WASHINGTON,misc,,B/C Fire District #1 Bond,4.0,48148.22,9895
+WASHINGTON,misc,,Hayes CR Fire District,16.91,126100.09,9897
+WASHINGTON,misc,,Springhill #8F District Maint/Oper,6.02,79971.07,9899
+WASHINGTON,misc,,Springhill #8F District Oper./Maint,6.02,79971.07,9901
+WASHINGTON,misc,,Springhill #8F District MIL BD,5.0,66421.15,9903
+WASHINGTON,misc,,Washington Parish Fire/District #9,16.08,100915.91,9905
+WASHINGTON,misc,,Washington Parish Fire/District #9,4.11,25793.81,9907
+WASHINGTON,misc,,Pine Fire District #4,15.24,151251.28,9909
+WASHINGTON,misc,,Richardson Fire District-Operating,7.96,126320.01,9911
+WASHINGTON,misc,,Richardson Fire District-Operating,2.0,31738.69,9913
+WASHINGTON,misc,,Angie F/D #5,9.96,102055.0,9915
+WASHINGTON,misc,,Angie F/D #5,5.01,51334.9,9917
+WASHINGTON,misc,,Varn. F/D #6 Maint,9.97,173739.44,9919
+WASHINGTON,misc,,Varn. F/D #6,9.97,173739.44,9921
+WASHINGTON,misc,,F/D #7-A/M,12.99,409586.35,9923
+WASHINGTON,misc,,F/D #7-A/M,5.0,157654.48,9925
+WASHINGTON,misc,,F/D #7-A/M,5.0,157654.48,9927
+WEBSTER,parish,,Law Enforcement District,14.61,4591916.31,9956
+WEBSTER,parish,,Parish Outside,4.27,885065.65,9958
+WEBSTER,parish,,Parish Inside,2.13,227958.42,9960
+WEBSTER,parish,,Assessor,7.32,2300672.65,9962
+WEBSTER,parish,,Library,11.68,3671018.66,9964
+WEBSTER,parish,,"Courthouse, Health, Ag. Ext",2.77,870609.73,9966
+WEBSTER,road,,Road District #A,2.62,515689.18,9970
+WEBSTER,road,,Road District #B,3.95,457542.4,9972
+WEBSTER,school,,School District Reg. Support,3.98,1250912.18,9976
+WEBSTER,school,,Parishwide Support,5.78,1816651.36,9978
+WEBSTER,school,,Parishwide Support,2.65,832893.79,9980
+WEBSTER,school,,Parishwide Schools,2.48,779462.87,9982
+WEBSTER,school,,Consolidated #1,12.0,299649.68,9984
+WEBSTER,school,,School District #6,35.7,4546234.37,9986
+WEBSTER,school,,School District #6,11.1,1413535.05,9988
+WEBSTER,school,,School District #7,44.0,1143839.6,9990
+WEBSTER,school,,School District #7,5.19,134921.08,9992
+WEBSTER,school,,School District #8,28.5,1479746.39,9994
+WEBSTER,school,,School District #8,7.31,379541.97,9996
+WEBSTER,school,,School District #8,12.75,661991.8,9998
+WEBSTER,school,,School District #12,5.06,154318.52,10000
+WEBSTER,school,,School District #35,33.0,329025.69,10002
+WEBSTER,school,,School District #35,24.25,241784.03,10004
+WEBSTER,school,,Consolidated #3,25.21,1057290.36,10006
+WEBSTER,misc,,N.W. Ind. District,4.98,576852.36,10010
+WEBSTER,misc,,CVFD #8,12.66,359200.08,10012
+WEBSTER,misc,,Cullen FD #6,11.34,272065.64,10014
+WEBSTER,misc,,Cullen FD #6,11.5,275904.31,10016
+WEBSTER,misc,,Sarepta FD #5,12.04,125240.26,10018
+WEBSTER,misc,,Shong. FD #9,10.95,170303.92,10020
+WEBSTER,misc,,Shong. FD #9,11.41,177458.23,10022
+WEBSTER,misc,,Fire District #7,14.62,255372.69,10024
+WEBSTER,misc,,Dubberly FD #4,10.66,155554.54,10026
+WEBSTER,misc,,Minden FD #10,4.74,210049.82,10028
+WEBSTER,misc,,Minden FD #10,5.0,221571.55,10030
+WEBSTER,misc,,Springhill FD #11,9.37,228135.66,10032
+WEBSTER,misc,,Heflinn FD #12,15.87,119564.84,10034
+WEBSTER,misc,,Evergreen FD,9.51,125249.92,10036
+WEBSTER,misc,,Fire District #3,15.59,177746.12,10038
+WEBSTER,misc,,Minden DDD,1.89,17883.78,10040
+WEBSTER,misc,,Cotton Valley,6.84,19078.4,10042
+WEBSTER,misc,,Cullen,8.51,20540.32,10044
+WEBSTER,misc,,Sibley Fire #2,6.0,68459.21,10046
+WEBSTER,misc,,Doyline,5.31,16390.57,10048
+WEBSTER,misc,,Sarepta,7.42,32575.36,10050
+WEBSTER,misc,,Sarepta,13.19,57906.87,10052
+WEBSTER,misc,,Minden,5.05,531396.62,10054
+WEBSTER,misc,,Forest Tax,,19274.59,10056
+WEST BATON ROUGE,parish,,General Fund,3.19,2624983.18,10076
+WEST BATON ROUGE,parish,,Council on Aging,1.5,1234318.11,10078
+WEST BATON ROUGE,parish,,Health Unit,0.75,617159.05,10080
+WEST BATON ROUGE,parish,,Library,3.6,2962363.46,10082
+WEST BATON ROUGE,parish,,Museum,2.0,1645757.48,10084
+WEST BATON ROUGE,parish,,Community Center,3.0,2468636.22,10086
+WEST BATON ROUGE,parish,,Recreation,4.5,3702954.32,10088
+WEST BATON ROUGE,parish,,Assessment District,1.24,0.0,10090
+WEST BATON ROUGE,parish,,Central Communications,2.0,1645757.48,10092
+WEST BATON ROUGE,parish,,Law Enforcement,16.1,13248355.91,10094
+WEST BATON ROUGE,school,,Constitutional Tax,4.39,3612438.2,10098
+WEST BATON ROUGE,school,,Bond & Interest,9.0,7405909.74,10100
+WEST BATON ROUGE,school,,Salary Fund 1,10.87,8944693.21,10102
+WEST BATON ROUGE,school,,General Fund,15.0,12343182.9,10104
+WEST BATON ROUGE,school,,Salary Fund 2,10.87,8944693.21,10106
+WEST BATON ROUGE,levee,,Atchafalaya Levee District,3.89,3190935.46,10118
+WEST BATON ROUGE,drainage,,Drainage,6.2,5101848.17,10122
+WEST BATON ROUGE,misc,,Timberland Fee,,3961.19,10126
+WEST CARROLL,parish,,Assessment District,5.42,389183.88,10147
+WEST CARROLL,parish,,General Fund,6.06,435137.75,10149
+WEST CARROLL,parish,,Health Unit,1.01,72523.67,10151
+WEST CARROLL,parish,,Library,4.78,343227.8,10153
+WEST CARROLL,parish,,Law Enforcement,13.56,973674.75,10155
+WEST CARROLL,road,,Roads & Bridges,10.55,757547.03,10159
+WEST CARROLL,school,,School Constitutional,7.53,540694.01,10163
+WEST CARROLL,school,,School District Regular,6.51,467451.34,10165
+WEST CARROLL,school,,Maintenance Parishwide Tax,11.83,849454.43,10167
+WEST CARROLL,school,,Ward l School Maintenance,4.6,136237.73,10169
+WEST CARROLL,levee,,Levee,4.59,117298.35,10173
+WEST CARROLL,drainage,,Parishwide Drainage,1.45,104123.5,10177
+WEST CARROLL,misc,,Forestry Fee,,3448.24,10181
+WEST FELICIANA,parish,,General Fund Tax,3.57,1740616.67,10201
+WEST FELICIANA,parish,,Library Tax,1.5,731352.85,10203
+WEST FELICIANA,parish,,Library Tax Bond,0.3,146271.84,10205
+WEST FELICIANA,parish,,Health Unit Tax,1.0,487569.99,10207
+WEST FELICIANA,parish,,Hospital,0.5,243786.55,10209
+WEST FELICIANA,parish,,Law Enforcement Tax 1,8.43,4110188.64,10211
+WEST FELICIANA,parish,,Law Enforcement Tax 2,5.77,2813262.8,10213
+WEST FELICIANA,parish,,Assessment District,3.11,1516336.28,10215
+WEST FELICIANA,parish,,General Obligation Bond,7.2,3510477.19,10217
+WEST FELICIANA,parish,,"Roads Bridges, Bldgs. Etc",8.89,4334468.57,10219
+WEST FELICIANA,parish,,911 Communication,2.0,975132.11,10221
+WEST FELICIANA,school,,Consolidated School District #1,14.75,7191611.73,10225
+WEST FELICIANA,school,,School Const,4.46,2174548.18,10227
+WEST FELICIANA,school,,Consolidated School District #1,3.75,1828386.59,10229
+WEST FELICIANA,school,,Consolidated School District #1,11.0,5363233.11,10231
+WEST FELICIANA,misc,,Fire Protection District,6.0,2727269.79,10235
+WEST FELICIANA,misc,,Forestry Tax,,14235.94,10237
+WINN,parish,,General Alimony,3.95,356032.55,10267
+WINN,parish,,Library 1,5.06,456074.04,10269
+WINN,parish,,Health Unit,3.24,292030.08,10271
+WINN,parish,,Library 2,3.03,273105.89,10273
+WINN,parish,,Assessor Expense,5.09,458784.92,10275
+WINN,parish,,Law Enforcement #1,11.19,1008606.82,10277
+WINN,parish,,Law Enforcement #2,9.41,848156.25,10279
+WINN,road,,Road District 2,5.16,350269.92,10283
+WINN,road,,Road District 1 (W),1.94,40951.61,10285
+WINN,school,,School District Regular,4.93,444364.56,10289
+WINN,school,,School Board Additional,7.57,682313.66,10291
+WINN,school,,Parishwide Maintenance Tax,9.25,833739.46,10293
+WINN,school,,School #11 Maint,3.44,87489.95,10295
+WINN,school,,Winnfield School District,3.11,159024.96,10297
+WINN,school,,School District #11,15.0,381493.28,10299
+WINN,misc,,Forestry Fee,,36213.37,10303
+WINN,misc,,Fire Protection District 3,12.04,873808.2,10305

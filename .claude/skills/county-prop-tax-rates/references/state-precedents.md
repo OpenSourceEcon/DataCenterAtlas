@@ -2,7 +2,7 @@
 
 How each state already in the repo was handled. Each state's `data/XX/README.md` and `code/XX/*.py` are the authoritative versions; this is a quick index for choosing a template. Status as of Dec. 2026. Re-check with `ls data/*/cnty_prop_tax_rates_*.csv`.
 
-**Dec. 2026 redo.** Every finished state was redone under the 20/80 rule (see SKILL.md). Each now has the standard columns, `county_fips`, `pop_county`, and a population-weighted Statewide row, all built with `code/all/cnty_tools.py`. OK is the reference implementation. The cross-state statistics live in `data/all/cnty_prop_tax_rate_stats.csv`.
+**Dec. 2026 redo.** AZ, CO, LA, MT, NM, and OH were added the same month (bottom six rows). Every finished state was redone under the 20/80 rule (see SKILL.md). Each now has the standard columns, `county_fips`, `pop_county`, and a population-weighted Statewide row, all built with `code/all/cnty_tools.py`. OK is the reference implementation. The cross-state statistics live in `data/all/cnty_prop_tax_rate_stats.csv`.
 
 | State | Year | 20/80 case | Effect of the redo on county rates | Column renames | Pop-weighted statewide | Cross-state flags |
 |---|---|---|---|---|---|---|
@@ -19,8 +19,45 @@ How each state already in the repo was handled. Each state's `data/XX/README.md`
 | TX | 2025 | 1 (BPP at 100% of market value) | none | `avg_eff_prop_tax_rate_pct` → `avg_eff_prop_tax_pct`; levy ratio kept as `levy_per_txbl_val` | 1.90% | state flag (median z = 2.2); Throckmorton 3.64%, Willacy 3.06%, Knox 3.00% |
 | UT | 2025 | 1 (≤$25k PP exemption only) | none (new standard file; script no longer rewrites its input) | old `avg_proptax_rate_by_cnty_ut_2025.csv` kept for `presentations/UT` | 0.98% | none |
 | WA | 2025 | 1 | none | `_2025` suffixes dropped; Table 27 rate kept as `eff_rate_tab27_pct` | 0.83% | none |
+| AZ | 2025 | 2 (class 1 at 16% for both; buildings on capped LPV) | new | — | 1.59% | none |
+| CO | 2025 | 1 (nonresidential 27% for both) | new | — | 2.42% | **state flag** (highest median; classified state: commercial assessed ~4× residential) |
+| LA | 2024 | 2 (real 14.5% = 10% land at 10% + 90% improvements at 15%; personal 15%) | new | — | 1.69% | none |
+| MT | 2024 | 1 under class 17 (0.9% for all data center property; user decision Dec. 2026); standard classes would be case 2 | new | — | 0.53% | Madison, Carter just below the fence (lowest mills) |
+| NM | 2026 | 1 (1/3 for both, nonresidential rates) | new | — | 1.13% | none |
+| OH | 2024 | **3** (general business TPP taxed at 0% since TY 2009) | new | — | 0.46% | Lawrence just below the fence |
 
 ## Finished: `cnty_prop_tax_rates_xx_YYYY.csv` exists
+
+### AZ: Tier B (ADOR average total rate × class 1 ratio, LPV-adjusted for buildings)
+- **Source:** ADOR "State and County Abstract of the Assessment Roll" (`PROPERTY_AbstractAssessmentRoll.pdf`, overwritten at the same URL every year; save each year's copy). Page VII has the average primary + secondary rates by county (per $100 of net assessed value, all jurisdictions; no state levy since 2022). County legal-class pages give class 01.12 (commercial real) and 01.13 (commercial personal) LPV and FCV. `code/AZ/az_extract_pdfs.py` rebuilds the extracted CSVs.
+- **Method:** class 1 ratio 16% (TY 2025; 15.5% in 2026, 15% from 2027, A.R.S. § 42-15001). Real AR = 0.16 × the county's class 01.12 LPV/FCV, because new construction's LPV is set comparable to similar property (§ 42-13302). Personal AR = 0.16 (LPV = FCV).
+- **Gotchas:** Yavapai's printed total ≠ its components. Greenlee is low because mines dominate. The BPP exemption ($270k–$535k) is negligible for a data center. The unadjusted rate is kept as `rate_no_lpv_adj`.
+
+### CO: Tier B (revenue ÷ assessed value, school and local split, × 27%)
+- **Source:** DPT "Annual Report to the Governor and the General Assembly" (2025 = 55th), linked from dpt.colorado.gov/annual-reports to Google Drive. DPT returns 403 to WebFetch; use curl with a browser user-agent.
+- **Method:** τ = non-school revenue ÷ local-government AV + school revenue ÷ school AV, because from 2025 residential AV differs for school levies. Rate = 0.27 × τ (nonresidential ratio, HB24B-1001). The ratio falls to 26%/25% in 2026 and 25% from 2027; recheck each year.
+- **Gotchas:** the DPT average-levy table double-counts Broomfield's levy, so use the revenue table. Dolores's school revenue conflicts across three tables. The published "Total Average County Levy" overstates the nonresidential levy by about 2%.
+- **State flag** (highest median, z ≈ 2.3) is real: classified state.
+
+### LA: Tier B (parish local taxes ÷ taxable value × blended ratio)
+- **Source:** Louisiana Tax Commission Annual Report 2024 (`stax.latax.la.gov/API/v1/UploadDocuments/<id>`). Tables 41, 42, and 47–48 and Part II tax items. Orleans runs a year ahead.
+- **Method:** τ = Table 42 total taxes ÷ Table 48 taxable value (net of homestead), which reproduces Table 47 parishwide millage. Real AR = 0.1 × 10% + 0.9 × 15% = 14.5%; personal AR = 15% (Const. art. VII § 18). Rate = 0.149 × τ.
+- **Gotcha:** the LTC report covers only taxes on the parish roll, so many city taxes are missing. They were added from the Census 2022 Census of Governments unit file (city property tax), the Lafayette Parish Assessor report, and estimates for Baton Rouge fire and transit (about 2.8% of taxes). The LTC-only rate is kept as `ltc_only_avg_eff_rate`. The Census zip is gitignored; the extracted LA rows CSV is saved.
+
+### MT: Tier B (commercial average mills × class 17 ratio)
+- **Source:** MT DOR Biennial Report (July 2022 – June 2024), Appendix: County Summaries, TY 2024. Commercial taxes ÷ commercial taxable value = average commercial mills (all jurisdictions, including the 95 state school and 6 university mills). The user's stub said "no state property tax"; that was wrong and has been corrected.
+- **Method (user decision, Dec. 2026):** a qualified data center is class 17 (MCA 15-6-162), taxed at 0.9% of market value on all property, so rate = 0.009 × τ (case 1). The standard-class rate (1.89% class 4 commercial, 3% class 8 equipment above $7M) is kept as `std_class_eff_rate`.
+- **Check:** the one class 17 facility in TY 2024 (Silver Bow) paid 0.55%; our Silver Bow rate is 0.54%.
+
+### NM: Tier B (value-weighted nonresidential rates ÷ 3)
+- **Source:** NM DFA Local Government Division "Certificates of Property Tax Rates," TY 2026 (33 county xlsx files, posted each September; some are revised later). "Property Tax Facts" is used only for comparison.
+- **Method:** the county rate is the nonresidential rate of each tax district weighted by its net taxable value, ÷ 3 (1/3 assessment, case 1).
+- **Decided Dec. 2026 (user): leave out other taxing entities.** "other taxing entities" (conservancy, flood control, soil and water) are listed on whole tax districts but cover only parts of them, which implies $316M against DFA's roughly $102M. The main rate uses the core levies, and the Grand Total is kept as `nonres_grand_rate_mills` (an upper bound; up to 27% higher).
+
+### OH: Tier A (published county Class II effective rate × 35% × 0.2)
+- **Source:** ODT Annual Report (FY 2025), Data Appendix Table 45: TY 2024 Class II effective rates by county, after HB 920 reduction factors and before credits. The older PR-6 series stopped at TY 2017.
+- **Method:** case 3. General business TPP has been taxed at 0% since TY 2009 (R.C. 5711.22(G)(5)). Rate = 0.2 × 0.35 × Class II mills / 1000.
+- **Check:** the Class II value-weighted average equals ODT's printed 66.69 mills.
 
 ### CA: Tier A (published average tax rate)
 - **Source:** CA Board of Equalization, "Property Tax Allocations (Table 14, 15)", `PropTaxGenPropTaxLevies.csv`.
@@ -95,10 +132,7 @@ How each state already in the repo was handled. Each state's `data/XX/README.md`
 
 ## Partial work: build on it and read the README first
 
-| State | What exists | What's missing / notes |
-|---|---|---|
-| **MT** | README stub only (no state levy for local purposes). | Everything. |
-| **LA** | README stub only (64 parishes). | Everything. Use parish names without the "Parish" suffix. |
+None as of Dec. 2026.
 
 FL, ME, NC, and UT were finished in Dec. 2026; see the table at the top. FL is Tier C (total millage ÷ 1000; the script fixes "Dade" → Miami-Dade, "Saint Johns/Lucie" → St., and footnote digits such as "Orange1"). ME is Tier A (full value mill rates; it reads the extracted CSV because `xlrd` isn't installed). NC and UT are Tier D (equal-weighted averages, method unchanged).
 

@@ -33,7 +33,7 @@ Implementation:
 - Don't weight the classes by the county's existing property base (for example, total commercial tax ÷ total commercial value). That base is mostly buildings in cities and often oil and gas equipment in rural counties, so it doesn't look like a data center. You may keep such a rate as a comparison column.
 - In the README, state the 20/80 assumption and note that equipment depreciates quickly, so the personal share of *taxable* value falls over a data center's life unless servers are refreshed.
 
-**Finished states.** In Dec. 2026 every finished state (CA, FL, GA, ID, ME, NC, NV, NY, OK, OR, TX, UT, WA) was redone under this rule, with the population column and Statewide row below. See [references/state-precedents.md](references/state-precedents.md) for each state's case.
+**Finished states.** In Dec. 2026 every finished state (CA, FL, GA, ID, ME, NC, NV, NY, OK, OR, TX, UT, WA) was redone under this rule, and AZ, CO, LA, MT, NM, and OH were added under it, with the population column and Statewide row below. See [references/state-precedents.md](references/state-precedents.md) for each state's case.
 
 Each state needs five deliverables:
 
@@ -96,6 +96,7 @@ Rules that come from the precedents:
 - **Make residential bias explicit.** Effective rates computed over all property usually *understate* the commercial rate (homestead exemptions, caps, slow reassessment). Prefer measures that strip out residential relief, and state the direction of bias in the README.
 - **Apply the 20/80 rule to every state.** Each tier produces class rates $\tau^{real}_{eff,i}$ and $\tau^{pers}_{eff,i}$, which you combine as 20% real and 80% personal (see the rule at the top). When a source gives only one all-property rate, check whether business TPP is taxed at the same ratio and rate. If so, use that rate for both classes (case 1). If not, find the TPP ratio or rate separately.
 - **Don't adjust for data-center-specific incentives.** The web tool has an exemption slider for that. Document the incentives instead.
+  - *Exception: statutory data center tax classes.* If state law automatically puts qualifying data centers in their own property class or ratio, with no local approval or negotiation, ask the user whether to build it into the rate. In Dec. 2026 the user chose to build in Montana's class 17 (0.9% of market value, MCA 15-6-162) and keep the standard-class rate as a comparison column. Negotiated or discretionary abatements, PILOTs, IRBs, TIFs, and exemptions that need an application and approval stay out of the rate.
 
 If no tier fits cleanly, or two tiers give materially different answers (more than about 20% apart for many counties), **stop and ask the user** which to use. Show a few sample counties under each method.
 
@@ -169,7 +170,7 @@ Write and run these checks (in the script or ad hoc):
   - a county is flagged if its log rate lies outside the other states' pooled [Q1 − 2·IQR, Q3 + 2·IQR] fence on log rates (about 0.34%–4.1% as of Dec. 2026; log scale because rates are positive and right-skewed) or outside 0.2–3.5%;
   - a state is flagged if its median county rate is more than 2 SD from the other states' medians.
 
-  Flagged counties go to `data/all/cnty_prop_tax_rate_outliers.csv`. Report the state's row and any flags to the user. A flag isn't automatically an error (case 3 states, which exempt business TPP, will sit low), but each one needs an explanation in the README or a fix.
+  Flagged counties go to `data/all/cnty_prop_tax_rate_outliers.csv`. The fence and z-scores move every time a state is added, so in the README give the date and the number of other states compared, and link to the two `data/all/` files for current results. When a new state changes another state's flags, update that state's README sentence or check that it's dated. Report the state's row and any flags to the user. A flag isn't automatically an error (case 3 states, which exempt business TPP, will sit low), but each one needs an explanation in the README or a fix.
 
 ## Step 7: Write `data/XX/README.md`
 
