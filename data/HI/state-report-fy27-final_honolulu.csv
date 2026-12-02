@@ -1,0 +1,17 @@
+county,land_use_class,tier,gross_val,exemptions,net_val,half_appeal_val,n_appeals,val_for_tax_rate,tax_rate_per_1000,amount_raised
+Honolulu,Residential,,238557893,37907275,200650618,359310,644,200291308,3.5,701020
+Honolulu,Residential A,,49901422,1618326,48283096,177188,578,48105908,,326985
+Honolulu,Residential A,Tier 1,,,,,,29921924,4,119688
+Honolulu,Residential A,Tier 2,,,,,,18183984,11.4,207297
+Honolulu,Bed/Breakfast Home,,69315,5013,64302,0,0,64302,6.5,418
+Honolulu,Commercial,,29975941,4850216,25125724,554634,171,24571091,12.4,304682
+Honolulu,Industrial,,16428017,1273835,15154182,138910,38,15015272,12.4,186189
+Honolulu,Agricultural,,1727048,154588,1572460,10906,70,1561554,5.7,8901
+Honolulu,Vacant Agricultural,,47112,0,47112,0,0,47112,8.5,400
+Honolulu,Preservation,,597639,69702,527937,0,1,527937,5.7,3009
+Honolulu,Hotel/Resort,,18287732,72438,18215294,560948,64,17654346,13.9,245395
+Honolulu,Public Service,,1139745,1139745,0,0,1,0,0,0
+Honolulu,Transient Vacation,,2007461,11625,1995837,4687,33,1991150,,19489
+Honolulu,Transient Vacation,Tier 1,,,,,,1363479,9,12271
+Honolulu,Transient Vacation,Tier 2,,,,,,627671,11.5,7218
+Honolulu,TOTAL,,358739325,47102762,311636562,1806584,1600,309829979,,1796488

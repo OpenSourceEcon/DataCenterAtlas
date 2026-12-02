@@ -175,8 +175,13 @@ def add_pop_and_statewide(df, state_fips, year, name_fixes=None):
     return pd.concat([out, pd.DataFrame([sw])], ignore_index=True)
 
 
-def validate_cnty_df(df, n_counties):
-    """Standard checks on a finished DataFrame (with the Statewide row)."""
+def validate_cnty_df(df, n_counties, allow_zero=()):
+    """Standard checks on a finished DataFrame (with the Statewide row).
+
+    allow_zero: county_fips codes whose rate may legitimately be 0 (areas
+    with no property tax at all, e.g., Alaska census areas with no taxing
+    city). Every other county must have a positive rate.
+    """
     cnty = df[df["county_name"] != STATEWIDE]
     assert df["county_name"].iloc[-1] == STATEWIDE, "Statewide must be last"
     assert (df["county_name"] == STATEWIDE).sum() == 1
@@ -187,7 +192,11 @@ def validate_cnty_df(df, n_counties):
     for c in CLASS_COLS + RATE_COLS + ["pop_county"]:
         assert c in df.columns, f"Missing column {c}"
         assert df[c].notna().all(), f"NaN in {c}"
-    assert (cnty["avg_eff_prop_tax_rate"] > 0).all(), "Non-positive rates"
+    zero_ok = cnty["county_fips"].astype(str).isin([str(f) for f in allow_zero])
+    assert (cnty.loc[~zero_ok, "avg_eff_prop_tax_rate"] > 0).all(), (
+        "Non-positive rates"
+    )
+    assert (cnty["avg_eff_prop_tax_rate"] >= 0).all(), "Negative rates"
     assert np.allclose(df["avg_eff_prop_tax_pct"],
                        df["avg_eff_prop_tax_rate"] * 100)
     assert np.allclose(

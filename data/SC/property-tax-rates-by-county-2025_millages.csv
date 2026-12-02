@@ -1,0 +1,950 @@
+county,section,desc,mills_per_dollar,note,pdf_line
+Abbeville,county,County Operations | Countywide,0.1077,,83
+Abbeville,county,County Library | Countywide,0.0043,,84
+Abbeville,county,Piedmont Technical College | Countywide,0.0021,,85
+Abbeville,county,County Building Project Bond | Countywide,0.0,,86
+Abbeville,county,Solid Waste | Countywide,0.006,,87
+Abbeville,county,Fire | Countywide,0.0086,,88
+Abbeville,county,Infrastructure | Countywide,0.0015,,89
+Abbeville,county,County GOB 21 | Countywide,0.0,,90
+Abbeville,county_total,Total,0.1302,,91
+Abbeville,muni,Abbeville | Municipality,0.1297,,93
+Abbeville,muni,Calhoun Falls | Municipality,0.145,,94
+Abbeville,muni,Donalds | Municipality,0.2,,95
+Abbeville,muni,Honea Path | Municipality,0.1484,,96
+Abbeville,muni,Ware Shoals | Municipality,0.106,,97
+Abbeville,school,Abbeville | Operating and Upgrading,0.2145,,99
+Abbeville,school,Abbeville | School Bond 2019,0.039,,100
+Abbeville,school,Greenwood 51 | Vocational Facility,0.0094,,101
+Abbeville,school,Greenwood 51 | School Bond,0.0117,,102
+Abbeville,school,Greenwood 51 | Countywide School,0.039,,103
+Abbeville,school,Greenwood 51 | School Operations,0.1828,,104
+Aiken,county,County Operations | Countywide,0.05999,,121
+Aiken,county,Aiken Technical College | Countywide,0.0025,,122
+Aiken,county,Debt | Countywide,0.0017,,123
+Aiken,county,Solid Waste | Countywide,0.0061,,124
+Aiken,county,USC - Aiken | Countywide,0.0001,,125
+Aiken,county_total,Total,0.07034,,126
+Aiken,muni,Aiken | Municipality,0.06,,128
+Aiken,muni,Jackson | Municipality,0.064,,129
+Aiken,muni,Monetta | Municipality,0.017,,130
+Aiken,muni,New Ellenton | Municipality,0.0874,,131
+Aiken,muni,North Augusta | Municipality,0.008,,132
+Aiken,muni,Perry | Municipality,0.04,,133
+Aiken,muni,Salley | Municipality,0.05,,134
+Aiken,muni,Wagener | Municipality,0.0739,,135
+Aiken,school,Aiken | Relief,-0.0039,,143
+Aiken,school,Aiken | Debt Service,0.0337,,144
+Aiken,school,Aiken | School Operations,0.1542,,145
+Aiken,other,College Acres Public Works | Water/Sewer | College Acres Area,0.044,,147
+Allendale,county,County Operations | Countywide,0.21677,,160
+Allendale,county,Fire Services | Countywide,0.03419,,161
+Allendale,county,Hospital Operations | Countywide,0.016,,162
+Allendale,county_total,Total,0.26696,,163
+Allendale,muni,Allendale | Municipality,0.189,,165
+Allendale,muni,Fairfax | Municipality,0.1214,,166
+Allendale,school,Allendale | Operations,0.263,,168
+Allendale,school,Allendale | School Note,0.032,,169
+Anderson,county,County Ordinary | Countywide,0.0712,,182
+Anderson,county,Capital Projects Fund | Countywide,0.0041,,183
+Anderson,county,GO Bond 2020 Series | Countywide,0.0006,,184
+Anderson,county,GO Bond 2024 Series | Countywide,0.0006,,185
+Anderson,county,Infrastructure Reserve Fund | Countywide,0.0017,,186
+Anderson,county,Library | Countywide,0.0055,,187
+Anderson,county_total,Total,0.0837,,188
+Anderson,muni,Anderson | Municipality,0.109,,190
+Anderson,muni,Belton | Municipality,0.136,,191
+Anderson,muni,Clemson | Municipality,0.0929,,192
+Anderson,muni,Easley | Municipality,0.074,,193
+Anderson,muni,Honea Path | Municipality,0.1484,,194
+Anderson,muni,Iva | Municipality,0.1821,,195
+Anderson,muni,Pendleton | Municipality,0.127,,196
+Anderson,muni,West Pelzer | Municipality,0.1067,,197
+Anderson,muni,Williamston | Municipality,0.1225,,198
+Anderson,school,Anderson 1 | Career and Technology,0.0229,,205
+Anderson,school,Anderson 1 | County Schools,0.0177,,206
+Anderson,school,Anderson 1 | School Bond Sinking Fund,0.046,,207
+Anderson,school,Anderson 1 | School Operations,0.1741,,208
+Anderson,school,Anderson 1 | Tri-County Tech,0.003,,209
+Anderson,school,Anderson 2 | Career and Technology,0.0229,,210
+Anderson,school,Anderson 2 | County Schools,0.0177,,211
+Anderson,school,Anderson 2 | School Bond Sinking Fund,0.021,,212
+Anderson,school,Anderson 2 | School Operations,0.2021,,213
+Anderson,school,Anderson 2 | Tri-County Tech,0.003,,214
+Anderson,school,Anderson 3 | County Schools,0.0177,,215
+Anderson,school,Anderson 3 | School Bond Sinking Fund,0.038,,216
+Anderson,school,Anderson 3 | School Operations,0.1905,,217
+Anderson,school,Anderson 3 | Tri-County Tech,0.003,,218
+Anderson,school,Anderson 4 | County Schools,0.0177,,219
+Anderson,school,Anderson 4 | School Bond Sinking Fund,0.052,,220
+Anderson,school,Anderson 4 | School Operations,0.1643,,221
+Anderson,school,Anderson 4 | Tri-County Tech,0.003,,222
+Anderson,school,Anderson 5 | County Schools,0.0177,,223
+Anderson,school,Anderson 5 | School Bond Sinking Fund,0.012,,224
+Anderson,school,Anderson 5 | School Operations,0.191,,225
+Anderson,school,Anderson 5 | Tri-County Tech,0.003,,226
+Anderson,school,Pickens | School Operations,0.1568,,227
+Anderson,other,Anderson County Sewer | Sewer | Homeland & Piedmont,0.003,,231
+Anderson,other,Big Creek | Watershed | School District 1,0.0016,,232
+Anderson,other,Broadmouth | Watershed | School District 1,0.0012,,233
+Anderson,other,Brushy Creek | Watershed | School District 1,0.0002,,234
+Anderson,other,Cobbs Glen Public Service | Lights | School District 5,0.0038,,235
+Anderson,other,"County Fire | Fire | Pelzer, Clemson, Pendleton",0.0087,"Unincorp, Starr, Iva, W",237
+Anderson,other,Homeland Park | Water/Sewer | Homeland Park,0.016,,238
+Anderson,other,Piedmont Public Service | Water/Sewer | Piedmont,0.0718,,239
+Anderson,other,Sedgewood Public Service | Water/Sewer | Sedgewood,0.0065,,240
+Anderson,other,Three & Twenty | Watershed | School District 1,0.0005,,241
+Anderson,other,Village Hills | TIF | Town of Pendleton,0.3293,,242
+Bamberg,county,County Operations | Countywide,0.1327,,257
+Bamberg,county,Unfunded state mandate | Countywide,0.0329,,258
+Bamberg,county,Capital Reserve | Countywide,0.0345,,259
+Bamberg,county,Road Maint. Prior Yr Deficit | Countywide,0.0095,,260
+Bamberg,county,Denmark Tech | Countywide,0.001,,261
+Bamberg,county,EMS/Rescue | Countywide,0.0212,,266
+Bamberg,county,IPRB Bonds | Countywide,0.0135,,267
+Bamberg,county_total,Total,0.2453,,268
+Bamberg,muni,Bamberg | Municipality,0.1185,,270
+Bamberg,muni,Denmark | Municipality,0.1087,,271
+Bamberg,muni,Ehrhardt | Municipality,0.095,,272
+Bamberg,muni,Olar | Municipality,0.0995,,273
+Bamberg,school,Bamberg 1 | School Bond,0.0098,,275
+Bamberg,school,Bamberg 1 | School Operating,0.284,,276
+Bamberg,school,Bamberg 2 | School Bond,0.0098,,277
+Bamberg,school,Bamberg 2 | School Operating,0.284,,278
+Bamberg,other,Rural Fire | Fire | Unincorporated,0.024,,280
+Barnwell,county,County Operations,0.15934,,297
+Barnwell,county,County Debt,0.0113,,298
+Barnwell,county_total,Total,0.17064,,299
+Barnwell,muni,Barnwell | Municipality,0.0841,,301
+Barnwell,muni,Blackville | Municipality,0.0813,,302
+Barnwell,muni,Snelling | Municipality,0.02,,303
+Barnwell,muni,Williston | Municipality,0.075,,304
+Barnwell,school,Barnwell 45 | School Debt Service,0.032,,306
+Barnwell,school,Barnwell 45 | School Operations,0.2611,,307
+Barnwell,school,Blackville 19 | School Debt Service,0.032,,308
+Barnwell,school,Blackville 19 | School Operations,0.2611,,309
+Barnwell,school,Williston 29 | School Debt Service,0.032,,310
+Barnwell,school,Williston 29 | School Operations,0.2611,,311
+Barnwell,other,Public Safety | Public Safety | Unincorporated Areas,0.00377,,313
+Barnwell,other,Rural Fire | Fire | Unincorporated Areas,0.01037,,314
+Beaufort,county,County Operations | Countywide,0.0472,,331
+Beaufort,county,County Debt | Countywide,0.0033,,332
+Beaufort,county,County Purchase Prop | Countywide,0.0025,,333
+Beaufort,county,Capital Improvements | Countywide,0.0032,,334
+Beaufort,county,Solid Waste and Recycling | Countywide,0.0,,335
+Beaufort,county,Higher Education USCB | Countywide,0.0011,,336
+Beaufort,county,Medical Indigent Care BMH | Countywide,0.0004,,337
+Beaufort,county,Technical College | Countywide,0.0011,,338
+Beaufort,county,Medical Indigent Care BJCH | Countywide,0.0004,,339
+Beaufort,county,Economic Development | Countywide,0.0003,,340
+Beaufort,county_total,Total,0.0595,,341
+Beaufort,muni,Beaufort (Debt) | Muncipality,0.0126,,343
+Beaufort,muni,Beaufort (Operations) | Muncipality,0.0613,,344
+Beaufort,muni,Bluffton (Debt) | Muncipality,0.0017,,345
+Beaufort,muni,Bluffton (Operations) | Muncipality,0.0343,,346
+Beaufort,muni,Hardeeville | Muncipality,0.1009,,347
+Beaufort,muni,Hilton Head (Debt) | Muncipality,0.0051,,348
+Beaufort,muni,Hilton Head Island | Muncipality,0.0143,,349
+Beaufort,muni,Port Royal | Muncipality,0.072,,350
+Beaufort,muni,Ridgeland (Operations) | Muncipality,0.162,,351
+Beaufort,muni,Yemassee | Muncipality,0.0716,,352
+Beaufort,school,Beaufort | School Operations,0.1261,,354
+Beaufort,school,Beaufort | School Debt,0.0363,,355
+Beaufort,other,Bluffton Fire Debt | Fire Debt | Bluffton Fire District,0.0012,,357
+Beaufort,other,Bluffton Fire Op | Fire Operations | Bluffton Fire District,0.0247,,358
+Beaufort,other,Broad Creek PSD | Water/Sewer | Broad Creek,0.01,,359
+Beaufort,other,Burton Fire Debt | Fire Debt | Burton Fire District,0.0039,,360
+Beaufort,other,Burton Fire Op | Fire Operations | Burton Fire District,0.0691,,361
+Beaufort,other,Daufuskie Fire Debt | Fire Debt | Daufuskie Fire District,0.0039,,362
+Beaufort,other,Daufuskie Fire Op | Fire Operations | Daufuskie Fire District,0.0603,,363
+Beaufort,other,Fripp Island PSD | Water/Sewer Op | Fripp Island,0.0135,,364
+Beaufort,other,Fripp Island PSD | Water/Sewer Debt | Fripp Island,0.0243,,365
+Beaufort,other,"Fripp Island PSD Resvr | Fire, Erosion, and Bridge | Fripp Island",0.007,,366
+Beaufort,other,Hilton Head PSD | Water/Sewer Operations | Hilton Head Island,0.003,,367
+Beaufort,other,Hilton Head PSD | Water/Sewer Debt | Hilton Head Island,0.0048,,368
+Beaufort,other,LI/SH Fire Debt | Fire Debt | Island,0.0027,Lady's Island & St. Helena's,370
+Beaufort,other,LI/SH Fire Op | Fire Operations | Island,0.04,Lady's Island & St. Helena's,372
+Beaufort,other,Sheldon Fire Debt | Fire Debt | Sheldon Fire District,0.0026,,373
+Beaufort,other,Sheldon Fire Op | Fire Operations | Sheldon Fire District,0.0383,,374
+Berkeley,county,County Operations | Countywide,0.041,,390
+Berkeley,county,Bond | Countywide,0.0045,,391
+Berkeley,county,Cypress Gardens | Countywide,0.001,,392
+Berkeley,county_total,Total,0.0465,,393
+Berkeley,muni,Bonneau | Bonneau,0.0218,,395
+Berkeley,muni,Charleston | Charleston,0.0819,,396
+Berkeley,muni,Goose Creek | Goose Creek,0.06,,397
+Berkeley,muni,Hanahan | Hanahan,0.0774,,398
+Berkeley,muni,Jamestown | Jamestown,0.036,,399
+Berkeley,muni,Moncks Corner | Moncks Corner,0.0738,,400
+Berkeley,muni,North Charleston | North Charleston,0.0915,,401
+Berkeley,muni,St. Stephen | St. Stephen,0.099,,402
+Berkeley,muni,Summerville | Summerville,0.066,,403
+Berkeley,school,Berkeley | School Operations,0.1419,,405
+Berkeley,school,Berkeley | School Debt,0.055,,406
+Berkeley,school,Berkeley | Tech,0.0031,,407
+Berkeley,other,Devon Forest | Maintenance | Residential Subdividion,0.0105,,409
+Berkeley,other,Goose Creek Park & Playgrou Recreation | Goose Creek,0.0105,,410
+Berkeley,other,Sangaree | Road Maintenance | Residential Subdivision,0.0485,,411
+Calhoun,county,County Operations | Countywide,0.1284,,467
+Calhoun,county,County Debt | Countywide,0.0069,,468
+Calhoun,county,Capital Improvement Fund | Countywide,0.004,,469
+Calhoun,county,Fire District Operation | Countywide,0.018,,470
+Calhoun,county_total,Total,0.1573,,471
+Calhoun,muni,Cameron | Municipality,0.0685,,473
+Calhoun,muni,St. Matthews | Municipality,0.1067,,474
+Calhoun,school,Calhoun | School Debt Service,0.015,,476
+Calhoun,school,Calhoun | School Operating,0.1344,,477
+Calhoun,school,Calhoun | Tec/Gress.,0.003,,478
+Charleston,county,County Operations | Countywide,0.0378,,489
+Charleston,county,County Bonds | Countywide,0.0057,,490
+Charleston,county,Bonds | Countywide,0.0017,Park & Recreation Commission,492
+Charleston,county,Operating | Countywide,0.0037,Park & Recreation Commission,494
+Charleston,county,Trident Technical College | Countywide,0.0017,,495
+Charleston,county_total,Total,0.0506,,496
+Charleston,muni,Awendaw | Municipality,0.024,,498
+Charleston,muni,Charleston | Municipality,0.082,,499
+Charleston,muni,Folly Beach | Municipality,0.0325,,500
+Charleston,muni,Isle of Palms | Municipality,0.0201,,501
+Charleston,muni,James Island | Municipality,0.016,,502
+Charleston,muni,Lincolnville | Municipality,0.1017,,503
+Charleston,muni,McClellanville | Municipality,0.0111,,504
+Charleston,muni,Mount Pleasant | Municipality,0.0443,,505
+Charleston,muni,North Charleston | Municipality,0.0915,,506
+Charleston,muni,Sullivans Island | Municipality,0.0562,,507
+Charleston,muni,Summerville | Municipality,0.066,,513
+Charleston,school,Charleston | School Board Bond Issues,0.023,,515
+Charleston,school,Charleston | School Board Operating,0.1425,,516
+Charleston,other,Awendaw Consolidated Fire D Fire | 6 Districts,0.0036,,518
+Charleston,other,Awendaw-McClellanville Cons Fire | 6 Districts,0.0331,,519
+Charleston,other,Cooper River PPC | Recreation,0.0133,,520
+Charleston,other,East Cooper Fire District | Fire,0.0148,,521
+Charleston,other,James Island PSD Bonds | Water/Sewer Bonds,0.0047,,522
+Charleston,other,James Island PSD Operating Water/Sewer,0.0554,,523
+Charleston,other,N. Charleston Fire District | Fire Protection | 3 Districts,0.0153,,524
+Charleston,other,N. Charleston PSD Operating Water/Sewer & Recreation,0.0815,,525
+Charleston,other,St. Andrews PPC Operating Recreation,0.0221,,526
+Charleston,other,St. Andrews PSD Operating Water/Sewer & Recreation,0.073,,527
+Charleston,other,St. Johns Fire District and BonFire | 4 Districts,0.03,,528
+Charleston,other,St. Paul's Fire Bond | Fire | 5 Districts,0.006,,529
+Charleston,other,St. Pauls Fire District | Fire | 5 Districts,0.0564,,530
+Charleston,other,W St. Andrews Fire District | Fire,0.002,,531
+Cherokee,county,Operations & Road Tax | Countywide,0.0873,,553
+Cherokee,county,Bonds County | Countywide,0.0047,,554
+Cherokee,county,Capital Project Fund | Countywide,0.0082,,555
+Cherokee,county,Community College | Countywide,0.0025,,556
+Cherokee,county,Library | Countywide,0.004,,557
+Cherokee,county,Recreation | Countywide,0.004,,558
+Cherokee,county_total,Total,0.1107,,559
+Cherokee,muni,Blacksburg | Blacksburg,0.173,,561
+Cherokee,muni,Chesnee | Chesnee,0.148,,562
+Cherokee,muni,Gaffney | Gaffney,0.1229,,563
+Cherokee,muni,Gaffney Fire Bond | Fire Bond | Gaffney,0.005,,564
+Cherokee,school,Cherokee School District | General School | Cherokee School District,0.2018,,566
+Cherokee,school,Cherokee School District | School Bond | Cherokee School District,0.033,,567
+Cherokee,school,Spartanburg District 2 | General School | Spartanburg District 2,0.1931,,568
+Cherokee,school,Spartanburg District 2 | School Bond | Spartanburg District 2,0.055,,569
+Cherokee,other,Antioch Fire District | Fire | District 8,0.008,,575
+Cherokee,other,"Blacksburg Fire District | Fire | District 4, 9",0.015,,576
+Cherokee,other,Buffalo Fire District | Fire | District 6,0.018,,577
+Cherokee,other,"Cherokee Creek Fire District Fire | Districts 12, 13, 15",0.015,,578
+Cherokee,other,CKC Fire District | Fire | District 5,0.015,,579
+Cherokee,other,Corinth Fire District | Fire | District 29,0.015,,580
+Cherokee,other,DMW Fire District | Fire | District 25,0.015,,581
+Cherokee,other,Goucher/White Plains Fire DisFire | District 27,0.015,,582
+Cherokee,other,Grassy Pond Fire District | Fire | District 18,0.008,,583
+Cherokee,other,Greater Gaffney Fire District Fire | District 11,0.016,,584
+Cherokee,other,"Macedonia Fire District | Fire | Districts 23, 92",0.008,,585
+Chester,county,County Operations | Countywide,0.1359,,596
+Chester,county,Bonds | Countywide,0.0157,,597
+Chester,county,Library | Countywide,0.0061,,598
+Chester,county,Solid Waste Millage Fund | Countywide,0.007,,599
+Chester,county,York Technical | Countywide,0.0018,,600
+Chester,county_total,Total,0.1665,,601
+Chester,muni,Chester | Chester,0.1906,,603
+Chester,muni,Fort Lawn | Fort Lawn,0.047,,604
+Chester,muni,Great Falls | Great Falls,0.121,,605
+Chester,school,Chester | Maintenance and Operations,0.2166,,607
+Chester,school,Chester | School Bonds,0.0445,,608
+Chester,other,Chester Fire District | Fire | District 2,0.0502,,610
+Chester,other,Fort Lawn Fire District | Fire and Bond | District 5,0.0144,,611
+Chester,other,Lando Fire District | Fire | District 3,0.0169,,612
+Chester,other,Lewis Fire District | Fire | District 6,0.0145,,613
+Chester,other,Richburg Fire District | Fire | District 4,0.0129,,614
+Chesterfield,county,County Operations | Countywide,0.12388,,631
+Chesterfield,county,County-Wide Debt Service | Countywide,0.007,,632
+Chesterfield,county,Rescue Squads | Countywide,0.001,,633
+Chesterfield,county_total,Total,0.1319,,634
+Chesterfield,muni,Cheraw | Cheraw,0.155,,636
+Chesterfield,muni,Chesterfield | Chesterfield,0.153,,637
+Chesterfield,muni,Jefferson | Jefferson,0.0958,,638
+Chesterfield,muni,McBee | McBee,0.052,,639
+Chesterfield,muni,Pageland | Pageland,0.1188,,640
+Chesterfield,muni,Patrick | Patrick,0.055,,641
+Chesterfield,school,Chesterfield | School Debt Service,0.0348,,643
+Chesterfield,school,Chesterfield | School Operations,0.1834,,644
+Chesterfield,school,Alligator Fire | Fire,0.015,,645
+Chesterfield,school,Cash,0.0165,,646
+Chesterfield,school,Cheraw - 02,0.016,,647
+Chesterfield,school,Harris Creek,0.015,,648
+Clarendon,county,County Operations | Countywide,0.1602,,666
+Clarendon,county,Debt (C DEBT) | Countywide,0.0147,,667
+Clarendon,county,Vocational School (V SCH) | Countywide,0.0039,,668
+Clarendon,county_total,Total,0.1788,,669
+Clarendon,muni,Manning | Manning,0.2345,,671
+Clarendon,muni,Summerton | Summerton,0.133,,672
+Clarendon,muni,Turbeville | Turbeville,0.1235,,673
+Clarendon,school,Clarendon 00 | School Ordinary,0.1759,,675
+Clarendon,other,Emergency Services District | County EMS and Fire & Rescue Summerton,0.0157,,679
+Clarendon,other,Library Special Tax District | Library | Summerton,0.0045,"Unincorp.,Manning, Turbeville,Paxville,",682
+Clarendon,other,Rural Fire | Fire | Paxville & Summerton,0.0423,"Unincorp. Areas, Turbeville,",684
+Clarendon,other,Rural Fire | Fire Debt | Paxville & Summerton,0.0019,"Unincorp. Areas, Turbeville,",691
+Colleton,county,County Operations | Countywide,0.1223,,707
+Colleton,county,Debt | Countywide,0.0155,,708
+Colleton,county_total,Total,0.1378,,709
+Colleton,muni,Edisto Beach | Edisto Beach,0.0302,,711
+Colleton,muni,Walterboro | Walterboro,0.0999,,712
+Colleton,school,Colleton | School Ordinary,0.1194,,714
+Colleton,other,County Fire | Fire | Unincorporated Areas,0.0426,,716
+Colleton,other,County Fire | Fire Debt | Unincorporated Areas,0.0227,,717
+Darlington,county,County Operations | Countywide,0.0764,,731
+Darlington,county,Bonds | Countywide,0.0033,,732
+Darlington,county,Environmental Services | Countywide,0.0021,,733
+Darlington,county,Library | Countywide,0.006,,734
+Darlington,county_total,Total,0.0878,,735
+Darlington,muni,Darlington | Darlington,0.1426,,737
+Darlington,muni,Hartsville | Hartsville,0.1419,,738
+Darlington,muni,Lamar | Lamar,0.081,,739
+Darlington,muni,Society Hill | Society Hill,0.0662,,740
+Darlington,school,Darlington | Florence-Darlington Tech.,0.0097,,742
+Darlington,school,Darlington | School Bonds,0.0303,,743
+Darlington,school,Darlington | School Operations,0.2148,,744
+Darlington,other,Countywide Fire | Fire Protection | Unincorporated Areas,0.016,,746
+Darlington,other,Countywide Fire Debt | Fire | Countywide,0.003,,752
+Darlington,other,Darlington Fire | Fire Protection | Darlington Fire District,0.016,,753
+Darlington,other,Hartsville Community Center | Community Center | Town of Hartsville,0.002,,754
+Darlington,other,Hartsville Fire | Fire Protection | Hartsville Fire District,0.016,,755
+Darlington,other,Palmetto Fire | Fire Protection | Palmetto Fire District,0.0117,,756
+Darlington,other,Palmetto Fire Debt | Bond | Palmetto Fire District,0.0065,,757
+Dillon,county,County Operations | Countywide,0.1345,,774
+Dillon,county,County Debt Service | Countywide,0.0225,,775
+Dillon,county_total,Total,0.157,,776
+Dillon,muni,Dillon | Dillon,0.103,,778
+Dillon,muni,Lake View | Lake View,0.154,,779
+Dillon,muni,Latta | Latta,0.141,,780
+Dillon,school,Dillon School District | Operations of Schools,0.1668,,782
+Dillon,school,Dillon School District | Debt Service,0.0075,,783
+Dillon,school,Dillon School District | Dillon County Vocational,0.0185,,784
+Dillon,school,Dillon School District | Dillon Northeastern Tech,0.001,,785
+Dillon,school,Dillon School District | Alternative School,0.0038,,786
+Dillon,school,Dillon School District | New School Facility,0.002,,787
+Dillon,school,Dillon School District | Sick Leave,0.003,,788
+Dillon,school,Dillon School District | Local Supplement for Teachers,0.008,,789
+Dorchester,county,County Operations | Countywide,0.0537,,809
+Dorchester,county,Debt | Countywide,0.0086,,810
+Dorchester,county,Trident Technical College | Countywide,0.0031,,811
+Dorchester,county,Senior Center Operations | Countywide,0.0018,,812
+Dorchester,county,Capital Improvements | Countywide,0.0061,,813
+Dorchester,county,Library | Countywide,0.0051,,814
+Dorchester,county,Children in Crisis | Countywide,0.001,,815
+Dorchester,county_total,Total,0.0794,,816
+Dorchester,muni,Harleyville | Harleyville,0.108,,818
+Dorchester,muni,North Charleston | North Charleston,0.0915,,819
+Dorchester,muni,Ridgeville | Ridgeville,0.0567,,820
+Dorchester,muni,St. George | St. George,0.0738,,821
+Dorchester,muni,Summerville | Summerville,0.066,,822
+Dorchester,school,Dorchester 2 | School Operations,0.1862,,824
+Dorchester,school,Dorchester 2 | School Debt,0.065,,825
+Dorchester,school,Dorchester 2 | Vocational School,0.009,,826
+Dorchester,school,Dorchester 4 | School Operations,0.2116,,827
+Dorchester,school,Dorchester 4 | School Debt,0.051,,828
+Dorchester,school,Dorchester 4 | Vocational School,0.009,,829
+Dorchester,other,Fire Operating | Fire | Unincorporated Area,0.0212,,831
+Edgefield,county,County Operations | Countywide,0.0829,,851
+Edgefield,county,County Debt Service | Countywide,0.0048,,852
+Edgefield,county,EMS Operations | Countywide,0.0252,,853
+Edgefield,county,Industrial Development | Countywide,0.0008,,854
+Edgefield,county_total,Total,0.1137,,855
+Edgefield,muni,Johnston | Johnston,0.0849,,857
+Edgefield,muni,Trenton | Trenton,0.069,,858
+Edgefield,school,Edgefield | School Bond,0.037,,860
+Edgefield,school,Edgefield | School Operations,0.2133,,861
+Edgefield,other,County Fire | Fire | Unincorporated,0.011,,868
+Fairfield,county,County Operations | Countywide,0.1787,,883
+Fairfield,county,County Bond | Countywide,0.0075,,884
+Fairfield,county,Library | Countywide,0.0041,,885
+Fairfield,county,Capital Projects | Countywide,0.008,,886
+Fairfield,county,Watershed Maintenance | Countywide,0.0016,,887
+Fairfield,county_total,Total,0.1999,,888
+Fairfield,muni,Ridgeway | Ridgeway,0.0554,,890
+Fairfield,muni,Winnsboro | Winnsboro,0.051,,891
+Fairfield,school,Fairfield | School Debt,0.0206,,893
+Fairfield,school,Fairfield | School Operations,0.209,,894
+Florence,county,County Operations | Countywide,0.024,,905
+Florence,county,County Bonds | Countywide,0.0092,,906
+Florence,county,Public Safety | Countywide,0.0478,,907
+Florence,county,Florence Darlington Tech | Countywide,0.0056,,908
+Florence,county,Library | Countywide,0.007,,909
+Florence,county,Senior Citizens Center | Countywide,0.0008,,910
+Florence,county,Unfunded State Mandates | Countywide,0.0079,,911
+Florence,county_total,Total,0.1023,,912
+Florence,muni,Florence | Florence,0.0756,,914
+Florence,muni,Johnsonville | Johnsonville,0.059,,915
+Florence,muni,Lake City | Lake City,0.2158,,916
+Florence,muni,Olanta | Olanta,0.0534,,917
+Florence,muni,Pamplico | Pamplico,0.1096,,918
+Florence,muni,Timmonsville | Timmonsville,0.1398,,919
+Florence,school,Florence 1 | School Bonds,0.045,,921
+Florence,school,Florence 1 | School Operations,0.2137,,922
+Florence,school,Florence 2 | School Bonds,0.0279,,923
+Florence,school,Florence 2 | School Operations,0.2461,,924
+Florence,school,Florence 3 | School Bonds,0.0261,,930
+Florence,school,Florence 3 | School Operations,0.2539,,931
+Florence,school,Florence 4 | School Bonds,0.045,,932
+Florence,school,Florence 4 | School Operations,0.2137,,933
+Florence,school,Florence 5 | School Bonds,0.0232,,934
+Florence,school,Florence 5 | School Operations,0.283,,935
+Florence,other,Fire Districts | Fire | Average for 2 Districts,0.0215,,937
+Florence,other,Lynches Lake | Watershed | Coward Area,0.0198,,938
+Florence,other,Salem Pole Cat | Watershed | Scranton Area,0.0155,,939
+Georgetown,county,County Operations | Countywide,0.0324,,961
+Georgetown,county,Debt | Countywide,0.0105,,962
+Georgetown,county,Debt Service for Capital Leases Countywide,0.0026,,964
+Georgetown,county,Economic Development | Countywide,0.0004,,965
+Georgetown,county,Environmental Services | Countywide,0.0024,,966
+Georgetown,county,Higher Education | Countywide,0.001,,967
+Georgetown,county,Law Enforcement | Countywide,0.0223,,968
+Georgetown,county_total,Total,0.0716,,969
+Georgetown,muni,Andrews | Andrews,0.1411,,971
+Georgetown,muni,Georgetown | Georgetown,0.1258,,972
+Georgetown,school,Georgetown | School Debt,0.026,,974
+Georgetown,school,Georgetown | School Operating,0.12,,975
+Georgetown,school,Fire District #1 (County) | Fire,0.0325,,976
+Georgetown,school,Fire District #2 (Midway) | Fire,0.0131,,977
+Georgetown,school,Fire District #3 (MI/GC) | Fire,0.028,,978
+Georgetown,school,"Recycling/Green boxes | Recycling | District 1, 2, 3, 4, 41, 42",0.0032,,979
+Greenville,county,County General Fund | Countywide,0.0402,,997
+Greenville,county,Debt | Countywide,0.0004,,998
+Greenville,county,Art Museum | Countywide,0.0013,,999
+Greenville,county,Greenville Tech | Countywide,0.0044,,1000
+Greenville,county,Library | Countywide,0.0067,,1001
+Greenville,county_total,Total,0.053,,1002
+Greenville,muni,Fountain Inn | Fountain Inn,0.0687,,1004
+Greenville,muni,Greenville | Greenville,0.0814,,1005
+Greenville,muni,Greer | Greer,0.111,,1006
+Greenville,muni,Mauldin | Mauldin,0.0537,,1007
+Greenville,muni,Simpsonville | Simpsonville,0.0534,,1008
+Greenville,muni,Travelers Rest | Travelers Rest,0.0829,,1009
+Greenville,school,Anderson 2 | School Debt Service,0.021,,1011
+Greenville,school,Anderson 2 | School Operations,0.2426,,1012
+Greenville,school,Greenville | School Debt Service,0.0485,,1013
+Greenville,school,Greenville | School Operations,0.1412,,1014
+Greenville,school,Spartanburg 1 | School Debt Service,0.074,,1015
+Greenville,school,Spartanburg 1 | School Operations,0.2112,,1016
+Greenville,school,Community Light Districts | Lights | Average of 18 Districts,0.0067,,1017
+Greenville,other,Fire Districts | Fire | Average for 31 Districts,0.043,,1019
+Greenville,other,Greenville Memorial AuditoriumRecreation | Portions of County,0.0003,,1020
+Greenville,other,Marietta Water | Water | Table Rock Area,0.0058,,1021
+Greenville,other,"Piedmont Sewer & Light | Sewer, Light, Fire, Water",0.007,,1022
+Greenville,other,Sanitation | Solid Waste | Unincorporated Areas,0.016,,1023
+Greenwood,county,County Operations | Countywide,0.0612,,1032
+Greenwood,county,Capital Budget | Countywide,0.0035,,1033
+Greenwood,county,Special Funds | Countywide,0.0089,,1034
+Greenwood,county_total,Total,0.0736,,1035
+Greenwood,muni,Greenwood | Greenwood,0.1279,,1037
+Greenwood,muni,Hodges | Hodges,0.513,,1038
+Greenwood,muni,Ninety Six | Ninety Six,0.1311,,1039
+Greenwood,muni,Troy | Troy,0.231,,1040
+Greenwood,muni,Ware Shoals | Ware Shoals,0.106,,1041
+Greenwood,school,Greenwood 50 | School Operations,0.1303,,1043
+Greenwood,school,Greenwood 50 | School Bond,0.058,,1044
+Greenwood,school,Greenwood 50 | Countywide School,0.039,,1045
+Greenwood,school,Greenwood 50 | Vocational Facility,0.0094,,1046
+Greenwood,school,Greenwood 50 | Library,0.0067,,1047
+Greenwood,school,Greenwood 50 | Special Education,0.0054,,1053
+Greenwood,school,Greenwood 51 | School Operations,0.1828,,1054
+Greenwood,school,Greenwood 51 | Countywide School,0.039,,1055
+Greenwood,school,Greenwood 51 | School Bond,0.0117,,1056
+Greenwood,school,Greenwood 51 | Vocational Facility,0.0094,,1057
+Greenwood,school,Greenwood 51 | Library,0.0067,,1058
+Greenwood,school,Greenwood 51 | Special Education,0.0054,,1059
+Greenwood,school,Greenwood 52 | School Operations,0.1291,,1060
+Greenwood,school,Greenwood 52 | School Bonds,0.046,,1061
+Greenwood,school,Greenwood 52 | Vocational Facility,0.0094,,1062
+Greenwood,school,Greenwood 52 | Library,0.0067,,1063
+Greenwood,school,Greenwood 52 | Special Education,0.0054,,1064
+Greenwood,school,Greenwood 52 | Countywide School,0.0039,,1065
+Greenwood,other,"Metro Sewer Service | Sewer Debt | Shoals, Ninety Six, & Troy",0.0086,,1068
+Hampton,county,County Operations | Countywide,0.2235,,1094
+Hampton,county,Financial Recovery Capital | Countywide,0.004,,1095
+Hampton,county,County Debt Service | Countywide,0.008,,1096
+Hampton,county_total,Total,0.2355,,1097
+Hampton,muni,Brunson | Brunson,0.0808,,1099
+Hampton,muni,Estill | Estill,0.1757,,1100
+Hampton,muni,Fairfax | Fairfax,0.1214,,1101
+Hampton,muni,Gifford | Gifford,0.0587,,1102
+Hampton,muni,Hampton | Hampton,0.0995,,1103
+Hampton,muni,Varnville | Varnville,0.084,,1104
+Hampton,muni,Yemassee (NF) | Yemassee (NF),0.076,,1105
+Hampton,school,Hampton County District | School Bond,0.044,,1107
+Hampton,school,Hampton County District | School Operation,0.2505,,1108
+Hampton,other,Fire Capital Reserve | Capital Reserve | Unincorporated,0.0005,,1115
+Hampton,other,Rural Fire | Fire | Unincorporated,0.0244,,1116
+Hampton,other,Rural Fire Bond | Fire Bond | Unincorporated,0.0005,,1117
+Horry,county,County Operations | Countywide,0.0439,,1135
+Horry,county,Capital Planning Fund | Countywide,0.0037,,1136
+Horry,county,County Recreation | Countywide,0.0019,,1137
+Horry,county,Higher Education Commission | Countywide,0.0006,,1138
+Horry,county,Horry/Georgetown Tech | Countywide,0.0016,,1139
+Horry,county,Senior Citizens Fund | Countywide,0.0004,,1140
+Horry,county_total,Total,0.0521,,1141
+Horry,muni,Atlantic Beach | Atlantic Beach,0.082,,1143
+Horry,muni,Aynor | Aynor,0.0658,,1144
+Horry,muni,Briarcliffe Acres | Briarcliffe Acres,0.045,,1145
+Horry,muni,Conway | Conway,0.0981,,1146
+Horry,muni,Loris | Loris,0.108,,1147
+Horry,muni,Myrtle Beach | Myrtle Beach,0.0834,,1148
+Horry,muni,North Myrtle Beach | North Myrtle Beach,0.045,,1149
+Horry,muni,Surfside Beach | Surfside Beach,0.043,,1150
+Horry,school,Horry | Service Fund,0.01,,1153
+Horry,school,Horry | School Operation Fund,0.1091,,1154
+Horry,other,Arcadian Shores Watershed | Watershed | Acradian Shores,0.0277,,1156
+Horry,other,Buck Creek Watershed | Watershed | District 9,0.0028,,1157
+Horry,other,Cartwheel Watershed | Watershed,0.0028,,1158
+Horry,other,Replacement | Fire equipment | Murrells Inlet,0.0015,County Fire Apparatus | Unincorporated Areas except,1160
+Horry,other,Crab Tree Watershed | Watershed | District 12,0.0027,,1161
+Horry,other,Eagle Trace | Eagle Trace Tax District | Myrtle Beach,0.3,,1162
+Horry,other,Fire District | Fire | Murrells Inlet,0.0202,Unincorporated Areas except,1164
+Horry,other,Gapway Swamp Watershed | Watershed | District 15,0.0026,,1165
+Horry,other,Legends Drive | Legends Drive Tax District | Myrtle Beach,0.0115,,1166
+Horry,other,"Mt. Gilead Road Maintenance Road Maintenance | Mt. Gilead, Unincorporated",0.0272,,1168
+Horry,other,Murrells Inlet Fire District Fire | Murrells Inlet,0.028,,1169
+Horry,other,Myrtle Beach MID | Municipal Improvement Districts Myrtle Beach,0.01,,1171
+Horry,other,Simpson Creek Watershed | Watershed | District 30,0.0024,,1176
+Horry,other,Solid Waste Program | Solid Waste | Unincorporated Areas,0.0081,,1177
+Jasper,county,County Operations | Countywide,0.145,,1188
+Jasper,county,County Debt | Countywide,0.005,,1189
+Jasper,county_total,Total,0.15,,1190
+Jasper,muni,Hardeeville | Hardeeville,0.095,,1192
+Jasper,muni,Ridgeland | Ridgeland,0.1621,,1193
+Jasper,school,Jasper | Debt,0.025,,1195
+Jasper,school,Jasper | Operations,0.164,,1196
+Jasper,other,Cherry Point Fire | Fire | Cherry Point,0.031,,1198
+Kershaw,county,County Operations | Countywide,0.0797,,1208
+Kershaw,county,General Fund Operations | Countywide,0.0035,,1209
+Kershaw,county,Debt | Countywide,0.0041,,1210
+Kershaw,county,EMS | Countywide,0.0102,,1211
+Kershaw,county_total,Total,0.0975,,1212
+Kershaw,muni,Camden | Camden,0.0124,,1213
+Kershaw,school,Kershaw | School Operations,0.1629,,1215
+Kershaw,school,Kershaw | School Debt,0.0642,,1216
+Kershaw,school,Kershaw | Central Carolina Tech | Countywide,0.002,,1217
+Kershaw,other,County Fire | Fire | Unincorporated Areas,0.0147,,1219
+Lancaster,county,County Operations | Countywide,0.0765,,1238
+Lancaster,county,Capital Improvement | Countywide,0.005,,1239
+Lancaster,county,Courthouse Fire Security | Countywide,0.0039,,1240
+Lancaster,county,Debt | Countywide,0.0072,,1241
+Lancaster,county_total,Total,0.0926,,1242
+Lancaster,muni,Kershaw | City of Kershaw,0.093,,1244
+Lancaster,muni,Lancaster | City of Lancaster,0.2098,,1245
+Lancaster,school,Lancaster | Debt Service,0.065,,1247
+Lancaster,school,Lancaster | School Operating,0.176,,1248
+Lancaster,school,Lancaster | USC-Lancaster,0.0046,,1249
+Lancaster,other,Reid Point | Special Purpose District | Reid Point,0.035,,1251
+Laurens,county,Improvements | Countywide,0.0722,,1271
+Laurens,county,Bonds | Countywide,0.011,,1272
+Laurens,county,EMS | Countywide,0.01231,,1273
+Laurens,county,Reserve Fund | Countywide,0.0075,,1274
+Laurens,county_total,Total,0.10305,,1275
+Laurens,muni,Clinton | Clinton,0.1313,,1277
+Laurens,muni,Fountain Inn | Fountain Inn,0.0687,,1278
+Laurens,muni,Gray Court | Gray Court,0.0796,,1279
+Laurens,muni,Laurens | Laurens,0.1235,,1280
+Laurens,school,Greenville 52 | School Bonds,0.049,,1282
+Laurens,school,Greenville 52 | Special School,0.1582,,1283
+Laurens,school,Laurens 55 | School Bonds,0.055,,1284
+Laurens,school,Laurens 55 | Special School,0.1675,,1285
+Laurens,school,Laurens 56 | School Bonds,0.075,,1286
+Laurens,school,Laurens 56 | Special School,0.1675,,1287
+Laurens,school,Ware Shoals 51 | School Bonds,0.0117,,1288
+Laurens,school,Ware Shoals 51 | Special School,0.2312,,1289
+Laurens,other,"County Fire | Fire | Clinton, Fountain Inn",0.0272,,1292
+Laurens,other,Education Colleges | Piedmont Tech & USC | Countywide,0.002,,1293
+Laurens,other,Water & Sewer Bond | Water & Sewer | Cross Hill,0.003,Unincorporated Areas and,1295
+Lee,county,County Operations | Countywide,0.168,,1320
+Lee,county,County Debt Service | Countywide,0.017,,1321
+Lee,county_total,Total,0.185,,1322
+Lee,muni,Bishopville | Bishopville,0.156,,1324
+Lee,muni,Lynchburg | Lynchburg,0.177,,1325
+Lee,school,Lee | School Debt Service,0.049,,1327
+Lee,school,Lee | School Operations,0.1542,,1328
+Lee,school,Lee | Teacher's Supplement,0.002,,1329
+Lexington,county,County Operations | Countywide,0.0236,,1344
+Lexington,county,County Notes and Bonds | Countywide,0.0017,,1345
+Lexington,county,Indigent Care | Countywide,0.003,,1346
+Lexington,county,Law Enforcement | Countywide,0.0323,,1347
+Lexington,county,Library Operations | Countywide,0.0053,,1348
+Lexington,county,Midlands Tech Capital | Countywide,0.0011,,1349
+Lexington,county,Midlands Tech Operations | Countywide,0.0025,,1350
+Lexington,county,Riverbanks Park Bonds | Countywide,0.012,,1351
+Lexington,county,Solid Waste | Countywide,0.0068,,1352
+Lexington,county_total,Total,0.0883,,1353
+Lexington,muni,Batesburg-Leesville | Batesburg-Leesville,0.0934,,1355
+Lexington,muni,Cayce | Cayce,0.0621,,1356
+Lexington,muni,Chapin | Chapin,0.0167,,1362
+Lexington,muni,Columbia | Columbia,0.0896,,1363
+Lexington,muni,Gilbert | Gilbert,0.005,,1364
+Lexington,muni,Lexington | Lexington,0.236,,1365
+Lexington,muni,Pelion | Pelion,0.0183,,1366
+Lexington,muni,Springdale | Springdale,0.0577,,1367
+Lexington,muni,Summit | Summit,0.0061,,1368
+Lexington,muni,Swansea | Swansea,0.1179,,1369
+Lexington,muni,West Columbia | West Columbia,0.0662,,1370
+Lexington,muni,West Columbia Bond | West Columbia,0.0066,,1371
+Lexington,school,Lexington 1 | School Bonds,0.09,,1373
+Lexington,school,Lexington 1 | School Operations,0.3032,,1374
+Lexington,school,Lexington 2 | School Bonds,0.0795,,1375
+Lexington,school,Lexington 2 | School Operations,0.1713,,1376
+Lexington,school,Lexington 3 | School Bonds,0.0948,,1377
+Lexington,school,Lexington 3 | School Operations,0.2521,,1378
+Lexington,school,Lexington 4 | School Bonds,0.112,,1379
+Lexington,school,Lexington 4 | School Operations,0.3197,,1380
+Lexington,school,Lexington 5 | School Bonds,0.0695,,1381
+Lexington,school,Lexington 5 | School Operations,0.261,,1382
+Lexington,other,Hollow Creek | Watershed | Hollow Creek District,0.0013,,1384
+Lexington,other,ICRC | Recreation | District Five,0.0116,,1385
+Lexington,other,ICRC | Recreation Bonds | District Five,0.0073,,1386
+Lexington,other,Irmo Fire District | Bonds | District Five Fire I,0.0023,,1387
+Lexington,other,Irmo Fire District | Operations | District Five Fire I,0.0213,,1388
+Lexington,other,LCRAC | Recreation | Countywide less District Five,0.0012,,1390
+Lexington,other,LCRAC | Recreation Bonds | Countywide less District Five,0.0033,,1392
+Lexington,other,Rural Fire | Fire | West Columbia,0.0213,"Countywide less Cayce,",1394
+Marion,county,County Operations | Countywide,0.133,,1405
+Marion,county,Capital Improvement | Countywide,0.004,,1406
+Marion,county,Debt Retirement | Countywide,0.003,,1407
+Marion,county,General Obligation Bonds | Countywide,0.015,,1408
+Marion,county_total,Total,0.155,,1409
+Marion,muni,Marion | Marion,0.1447,,1411
+Marion,muni,Mullins | Mullins,0.184,,1412
+Marion,muni,Nichols | Nichols,0.12,,1413
+Marion,muni,Sellers | Sellers,0.155,,1414
+Marion,school,Marion County School District Operations,0.183,,1418
+Marion,school,Marion County School District G.O. Bond,0.01,,1426
+Marlboro,county,County Operations | Countywide,0.098,,1448
+Marlboro,county,Emergency Medical Services | Countywide,0.02,,1449
+Marlboro,county,GO Bonds | Countywide,0.0053,,1450
+Marlboro,county,College | Countywide,0.005,North Eastern Technical,1452
+Marlboro,county_total,Total,0.1283,,1453
+Marlboro,muni,Bennettsville | Bennettsville,0.125,,1455
+Marlboro,muni,Blenheim | Blenheim,0.053,,1456
+Marlboro,muni,Clio | Clio,0.145,,1457
+Marlboro,muni,McColl | McColl,0.108,,1458
+Marlboro,muni,Tatum | Tatum,0.018,,1459
+Marlboro,school,Marlboro | School Operating,0.1853,,1461
+Marlboro,school,Marlboro | School Debt,0.0033,,1462
+Marlboro,other,Rural Fire | Fire | Bennettsville & Clio,0.0184,,1465
+McCormick,county,County Operations | Countywide,0.1332,,1489
+McCormick,county,County Bond 2020 | Countywide,0.0067,,1490
+McCormick,county,County Bond 2008 B | Countywide,0.0032,,1491
+McCormick,county_total,Total,0.1431,,1492
+McCormick,muni,McCormick | Municipality,0.102,,1494
+McCormick,school,McCormick | School Bond,0.0243,,1496
+McCormick,school,McCormick | School District,0.1546,,1497
+McCormick,school,Savannah Lakes Village | Public Safety | Savannah Lakes Village,0.0095,,1498
+Newberry,county,County Operations | Countywide,0.1226,,1510
+Newberry,county,Debt Service | Countywide,0.0014,,1511
+Newberry,county,Community Services | Countywide,0.006,,1512
+Newberry,county_total,Total,0.13,,1513
+Newberry,muni,Little Mountain | Little Mountain,0.0483,,1515
+Newberry,muni,Newberry | Newberry,0.0761,,1516
+Newberry,muni,Pomaria | Pomaria,0.0034,,1517
+Newberry,muni,Prosperity | Prosperity,0.041,,1518
+Newberry,muni,Whitmire | Whitmire,0.01,,1519
+Newberry,school,Newberry | Ordinary School,0.18,,1521
+Newberry,school,Newberry | School Debt,0.053,,1522
+Oconee,county,County Operations | Countywide,0.0482,,1533
+Oconee,county,Bonds | Countywide,0.0027,,1534
+Oconee,county,Bridges/Culverts | Countywide,0.001,,1535
+Oconee,county,Capital Request | Countywide,0.002,,1536
+Oconee,county,Capital Vehicle & Equipment | Countywide,0.0023,,1537
+Oconee,county,Services | Countywide,0.0071,Community Health and Human,1539
+Oconee,county,Tri County Tech Operation | Countywide,0.003,,1540
+Oconee,county,Economic Development | Countywide,0.001,,1541
+Oconee,county,Equipment | Countywide,0.002,EMS Fire Capital Vehicle &,1543
+Oconee,county,Parks Recreation & Tourism | Countywide,0.001,,1548
+Oconee,county,Road Maintenance | Countywide,0.0031,,1549
+Oconee,county_total,Total,0.0734,,1550
+Oconee,muni,Salem | Salem,0.037,,1552
+Oconee,muni,Seneca | Seneca,0.0697,,1553
+Oconee,muni,Walhalla | Walhalla,0.091,,1554
+Oconee,muni,West Union | West Union,0.06,,1555
+Oconee,muni,Westminster | Westminster,0.0948,,1556
+Oconee,school,Oconee | School Bonds,0.0286,,1558
+Oconee,school,Oconee | School Operations,0.11,,1559
+Oconee,other,Keowee Fire District | Fire Department | District 17 Only,0.0175,,1561
+Oconee,other,Municipal Fire | Municipal Fire Service | Unincorporated Areas,0.0029,,1562
+Orangeburg,county,County Operations | Countywide,0.1033,,1569
+Orangeburg,county,Debt Service | Countywide,0.012,,1570
+Orangeburg,county,Special Education Fund | Countywide,0.009,,1571
+Orangeburg,county,Solid Waste | Countywide,0.0118,,1572
+Orangeburg,county,Capital Improvement | Countywide,0.003,,1573
+Orangeburg,county,Countywide Fire | Countywide,0.0175,,1574
+Orangeburg,county_total,Total,0.1566,,1575
+Orangeburg,muni,Bowman | Bowman,0.095,,1577
+Orangeburg,muni,Branchville | Branchville,0.0754,,1578
+Orangeburg,muni,Cope | Cope,0.033,,1579
+Orangeburg,muni,Cordova | Cordova,0.016,,1580
+Orangeburg,muni,Elloree | Elloree,0.08,,1581
+Orangeburg,muni,Eutawville | Eutawville,0.0841,,1582
+Orangeburg,muni,Holly Hill | Holly Hill,0.076,,1583
+Orangeburg,muni,Livingston | Livingston,0.02,,1584
+Orangeburg,muni,Neeses | Neeses,0.033,,1585
+Orangeburg,muni,North | North,0.0992,,1586
+Orangeburg,muni,Norway | Norway,0.057,,1587
+Orangeburg,muni,Orangeburg | Orangeburg,0.109,,1588
+Orangeburg,muni,Rowesville | Rowesville,0.045,,1589
+Orangeburg,muni,Santee | Santee,0.1358,,1590
+Orangeburg,muni,Springfield | Springfield,0.059,,1591
+Orangeburg,muni,Vance | Vance,0.05,,1592
+Orangeburg,muni,Woodford | Woodford,0.01,,1593
+Orangeburg,school,Orangeburg 3 | School Operation,0.219,,1595
+Orangeburg,school,Orangeburg 3 | School Debt,0.042,,1596
+Orangeburg,school,Orangeburg 4 | School Debt,0.042,,1597
+Orangeburg,school,Orangeburg 4 | School Operation,0.219,,1598
+Orangeburg,school,Orangeburg 5 | School Operation,0.219,,1599
+Orangeburg,school,Orangeburg 5 | School Debt,0.042,,1600
+Orangeburg,other,Brookdale Lights | Street Lights | Brookdale Subdivision,0.01,,1602
+Orangeburg,other,Creekmore Lights | Street Lights | Creekmore Subdivision,0.003,,1603
+Orangeburg,other,Empire Estates | Street Lights | Empire Estates Subdivision,0.008,,1604
+Orangeburg,other,Fox Run | Street Lights | Fox Run Plantation Subdivisio,0.009,,1609
+Orangeburg,other,Health Drainage | Drainage | Holly Hill,0.003,,1610
+Orangeburg,other,New Brooklyn Lights | Street Lights | New Brooklyn Subdivision,0.011,,1611
+Orangeburg,other,Oburg/New Brookdale LD | Street Lights | Oburg/New Brooklyn LD,0.011,,1612
+Orangeburg,other,Oburg/Whittaker Lights | Street Lights | Oburg/Whittaker Lights,0.002,,1613
+Orangeburg,other,Northwood Estates | Street Lights | Northwood Estates 5Q,0.004,,1614
+Orangeburg,other,Santee Fire | Fire | Santee,0.0175,,1615
+Orangeburg,other,Whitaker Heights | Street Lights | Whitaker Heights Subdivision,0.002,,1616
+Pickens,county,County Operations | Countywide,0.0606,,1623
+Pickens,county,Bonds | Countywide,0.0024,,1624
+Pickens,county,Tri-County Tech | Countywide,0.0022,,1625
+Pickens,county_total,Total,0.0652,,1626
+Pickens,muni,Central | Central,0.0796,,1628
+Pickens,muni,Clemson | Clemson,0.0929,,1629
+Pickens,muni,Easley | Easley,0.074,,1630
+Pickens,muni,Liberty | Liberty,0.0931,,1631
+Pickens,muni,Norris | Norris,0.0708,,1632
+Pickens,muni,Pickens | Pickens,0.0863,,1633
+Pickens,muni,Six Mile | Six Mile,0.0305,,1634
+Pickens,school,Pickens | School Bonds,0.052,,1636
+Pickens,school,Pickens | School Operations,0.1048,,1637
+Pickens,other,"County Fire | Fire Protection | Liberty, Six Mile",0.0207,,1640
+Pickens,other,County Sewer | Sewer | Unincorporated Areas,0.0006,,1641
+Pickens,other,Georges Creek | Improvement | Georges Creek,0.0004,Dam & Surface Water,1643
+Pickens,other,Oolenoy Watershed | Watershed | Oolenoy,0.0016,,1644
+Pickens,other,Sedgewood | Street Lights | Sedgewood Subdivision,0.0065,,1645
+Richland,county,County Operations | Countywide,0.0665,,1663
+Richland,county,Bonds | Countywide,0.01,,1664
+Richland,county,Conservation Commission | Countywide,0.0005,,1665
+Richland,county,Capital Replacement | Countywide,0.0035,,1671
+Richland,county,Countywide Fire | Countywide,0.0219,,1672
+Richland,county,Countywide Fire Bond | Countywide,0.0005,,1673
+Richland,county,Landfill | Countywide,0.0038,,1674
+Richland,county,Library | Countywide,0.016,,1675
+Richland,county,Mental Health | Countywide,0.0013,,1676
+Richland,county,Midlands Tech | Countywide,0.0057,,1677
+Richland,county,Neighborhood Redevelopment | Countywide,0.0005,,1678
+Richland,county,Riverbanks Zoo Bonds | Countywide,0.0012,,1679
+Richland,county,Riverbanks Zoo Operating | Countywide,0.0006,,1680
+Richland,county_total,Total,0.132,,1681
+Richland,muni,Cayce | Municipality,0.0621,,1683
+Richland,muni,Columbia | Municipality,0.0896,,1684
+Richland,muni,Eastover | Municipality,0.125,,1685
+Richland,muni,Forest Acres | Municipality,0.0536,,1686
+Richland,muni,Lexington 5 | School Bonds,0.0695,,1687
+Richland,school,Lexington 5 | School Operations,0.261,,1689
+Richland,school,Richland 1 | School Bonds,0.055,,1690
+Richland,school,Richland 1 | School Operations,0.2543,,1691
+Richland,school,Richland 2 | School Bonds,0.096,,1692
+Richland,school,Richland 2 | School Operations,0.3171,,1693
+Richland,other,East Richland PSD | Water/Sewer Bonds | Acres,0.003,,1696
+Richland,other,Recreation Bonds | Recreation | Countywide less Columbia,0.002,,1697
+Richland,other,Recreation Commission | Recreation | Countywide less Columbia,0.0125,,1698
+Richland,other,Stormwater Management | Stormwater,0.0032,,1699
+Richland,other,Windsor Lake | Rebuild Dam | East Richland,0.0185,,1700
+Saluda,county,County Operations,0.1456,,1723
+Saluda,county,Bonds,0.0067,,1724
+Saluda,county,Law Enforcement,0.012,,1725
+Saluda,county,Development,0.006,Planning and Economic,1727
+Saluda,county,Public Building Maintenance,0.004,,1732
+Saluda,county,Piedmont Technical,0.0035,,1733
+Saluda,county,Fire Board,0.005,,1734
+Saluda,county_total,Total,0.1828,,1735
+Saluda,muni,Batesburg-Leesville | Muncipality,0.0934,,1737
+Saluda,muni,Monetta | Muncipality,0.0179,,1738
+Saluda,muni,Ridge Spring | Muncipality,0.095,,1739
+Saluda,muni,Saluda | Muncipality,0.0969,,1740
+Saluda,school,Aiken 2 | School Operating,0.1542,,1742
+Saluda,school,Aiken 2 | School Bonds,0.0337,,1743
+Saluda,school,Lexington 55 | School Operating,0.2521,,1744
+Saluda,school,Lexington 55 | School Bonds,0.0948,,1745
+Saluda,school,Saluda 77 | School Operating,0.1669,,1746
+Saluda,school,Saluda 77 | School Bonds,0.05,,1747
+Spartanburg,county,County Operations | Countywide,0.0458,,1760
+Spartanburg,county,Animal Control | Countywide,0.002,,1761
+Spartanburg,county,Recreation | Countywide,0.0044,,1762
+Spartanburg,county,Charles Lea Center | Countywide,0.0012,,1763
+Spartanburg,county,Library | Countywide,0.0097,,1764
+Spartanburg,county,Tech School | Countywide,0.0058,,1765
+Spartanburg,county,Development Standards | Countywide,0.009,,1766
+Spartanburg,county,Debt Service | Countywide,0.0063,,1767
+Spartanburg,county,Countywide Fire | Countywide,0.0005,,1768
+Spartanburg,county,Federal Mandate-Stormwater | Countywide,0.0009,,1769
+Spartanburg,county_total,Total,0.0856,,1770
+Spartanburg,muni,Campobello | Muncipality,0.08,,1772
+Spartanburg,muni,Chesnee | Muncipality,0.148,,1773
+Spartanburg,muni,Cowpens | Muncipality,0.1085,,1774
+Spartanburg,muni,Duncan | Muncipality,0.0865,,1775
+Spartanburg,muni,Greer | Muncipality,0.111,,1776
+Spartanburg,muni,Inman | Muncipality,0.093,,1777
+Spartanburg,muni,Landrum | Muncipality,0.0848,,1778
+Spartanburg,muni,Lyman | Muncipality,0.0606,,1779
+Spartanburg,muni,Pacolet | Muncipality,0.0842,,1780
+Spartanburg,muni,Reidville | Muncipality,0.0215,,1781
+Spartanburg,muni,Spartanburg | Muncipality,0.1032,,1782
+Spartanburg,muni,Wellford | Muncipality,0.0765,,1783
+Spartanburg,muni,Woodruff | Muncipality,0.0889,,1784
+Spartanburg,school,Greenville | Current School,0.1412,,1786
+Spartanburg,school,Greenville | School Bonds,0.0485,,1787
+Spartanburg,school,Spartanburg 1 | Current School,0.1758,,1788
+Spartanburg,school,Spartanburg 1 | School Bonds,0.074,,1793
+Spartanburg,school,Spartanburg 1 | Swofford Vocational School,0.0078,,1794
+Spartanburg,school,Spartanburg 1 | General School,0.013,,1795
+Spartanburg,school,Spartanburg 1 | McCarthy/Teszler,0.0109,,1796
+Spartanburg,school,Spartanburg 1 | University School,0.0037,,1797
+Spartanburg,school,Spartanburg 1 | Teacher Equalization Fund,0.005,,1798
+Spartanburg,school,Spartanburg 2 | Current School,0.1527,,1799
+Spartanburg,school,Spartanburg 2 | School Bonds,0.055,,1800
+Spartanburg,school,Spartanburg 2 | Swofford Vocational School,0.0078,,1801
+Spartanburg,school,Spartanburg 2 | General School,0.013,,1802
+Spartanburg,school,Spartanburg 2 | McCarthy/Teszler,0.0109,,1803
+Spartanburg,school,Spartanburg 2 | University School,0.0037,,1804
+Spartanburg,school,Spartanburg 2 | Teacher Equalization Fund,0.005,,1805
+Spartanburg,school,Spartanburg 3 | Current School,0.21,,1806
+Spartanburg,school,Spartanburg 3 | School Bonds,0.0568,,1807
+Spartanburg,school,Spartanburg 3 | Daniel Morgan Vocational,0.0102,,1808
+Spartanburg,school,Spartanburg 3 | General School,0.013,,1809
+Spartanburg,school,Spartanburg 3 | McCarthy/Teszler,0.0109,,1810
+Spartanburg,school,Spartanburg 3 | University School,0.0037,,1811
+Spartanburg,school,Spartanburg 3 | Teacher Equalization Fund,0.005,,1812
+Spartanburg,school,Spartanburg 4 | Current School,0.1741,,1813
+Spartanburg,school,Spartanburg 4 | General School,0.013,,1814
+Spartanburg,school,Spartanburg 4 | McCarthy/Teszler,0.0109,,1815
+Spartanburg,school,Spartanburg 4 | RD Anderson Vocational,0.0062,,1816
+Spartanburg,school,Spartanburg 4 | University School,0.0037,,1817
+Spartanburg,school,Spartanburg 4 | School Bonds,0.0425,,1818
+Spartanburg,school,Spartanburg 4 | Teacher Equalization Fund,0.005,,1819
+Spartanburg,school,Spartanburg 5 | Current School,0.1623,,1820
+Spartanburg,school,Spartanburg 5 | School Bonds,0.0326,,1821
+Spartanburg,school,Spartanburg 5 | RD Anderson Vocational,0.0062,,1822
+Spartanburg,school,Spartanburg 5 | General School,0.013,,1823
+Spartanburg,school,Spartanburg 5 | McCarthy/Teszler,0.0109,,1824
+Spartanburg,school,Spartanburg 5 | University School,0.0037,,1825
+Spartanburg,school,Spartanburg 5 | Teacher Equalization Fund,0.005,,1826
+Spartanburg,school,Spartanburg 6 | Current School,0.1493,,1827
+Spartanburg,school,Spartanburg 6 | School Bonds,0.0472,,1828
+Spartanburg,school,Spartanburg 6 | General School,0.013,,1829
+Spartanburg,school,Spartanburg 6 | McCarthy/Teszler,0.0109,,1830
+Spartanburg,school,Spartanburg 6 | University School,0.0037,,1831
+Spartanburg,school,Spartanburg 6 | RD Anderson Vocational,0.0062,,1832
+Spartanburg,school,Spartanburg 6 | Teacher Equalization Fund,0.005,,1833
+Spartanburg,school,Spartanburg 7 | Current School,0.1769,,1834
+Spartanburg,school,Spartanburg 7 | Daniel Morgan Vocational,0.0102,,1835
+Spartanburg,school,Spartanburg 7 | General School,0.013,,1836
+Spartanburg,school,Spartanburg 7 | McCarthy/Teszler,0.0109,,1837
+Spartanburg,school,Spartanburg 7 | School Bonds,0.083,,1838
+Spartanburg,school,Spartanburg 7 | University School,0.0037,,1839
+Spartanburg,school,Spartanburg 7 | Teacher Equalization Fund,0.005,,1840
+Spartanburg,other,Lakewood Hills | Street Lights | Lakewood Hills Subdivision,0.0069,,1842
+Spartanburg,other,Metro Sub District B | Water,0.0659,,1843
+Spartanburg,other,Spartanburg Sanitary Sewer | Sewer | Sewer District S3,0.0086,,1844
+Spartanburg,other,District | Water,0.0112,Startex Wellford Water,1846
+Spartanburg,other,Twin Lakes | Dam Maintenance | Twin Lakes Subdivision,0.0143,,1847
+Spartanburg,other,District | Water,0.01,Woodruff Roebuck Water,1855
+Sumter,county,County Operations | Countywide,0.0859,,1874
+Sumter,county,General Obligation Bonds | Countywide,0.015,,1875
+Sumter,county,USC-Sumter | Countywide,0.0019,,1876
+Sumter,county,College | Countywide,0.0042,Central Carolina Technical,1878
+Sumter,county,Capital Improvement Fund | Countywide,0.0009,,1879
+Sumter,county,Fund | Countywide,0.0015,Tax Reform Mandate - General,1881
+Sumter,county,Waste | Countywide,0.0007,Tax Reform Mandate - Solid,1883
+Sumter,county,Solid Waste | Countywide,0.0038,,1884
+Sumter,county_total,Total,0.1139,,1885
+Sumter,muni,Mayesville | Mayesville,0.05,,1887
+Sumter,muni,Pinewood | Pinewood,0.0555,,1888
+Sumter,muni,Sumter | Sumter,0.112,,1889
+Sumter,school,Sumter | School Operations,0.1624,,1891
+Sumter,school,Sumter | School Bonds,0.06,,1892
+Sumter,other,Fire Districts | Fire | Average for 2 Districts,0.0254,,1894
+Union,county,County Operations | Countywide,0.1182,,1916
+Union,county,2016 Series A Bond Issue | Countywide,0.0025,,1917
+Union,county,2016 Series B Bond Issue | Countywide,0.0027,,1918
+Union,county,2021 Bond | Countywide,0.0028,,1919
+Union,county,2023-24 Capital Lease | Countywide,0.0036,,1920
+Union,county,Economic Development Fund | Countywide,0.0029,,1921
+Union,county,Emergency Medical Services | Countywide,0.015,,1922
+Union,county,Higher Education | Countywide,0.0026,,1923
+Union,county,Library | Countywide,0.004,,1924
+Union,county,SCC - Union Campus | Countywide,0.003,,1925
+Union,county,Veterans Park | Countywide,0.0005,,1926
+Union,county_total,Total,0.1578,,1927
+Union,muni,Carlisle | Municipality,0.117,,1929
+Union,muni,Jonesville | Municipality,0.101,,1930
+Union,muni,Union | Municipality,0.1022,,1931
+Union,school,Union | School Bond,0.048,,1933
+Union,school,Union | School Operations,0.1335,,1934
+Union,other,Fire Districts | Fire | Average for 11 Districts,0.0185,,1936
+Williamsburg,county,County Operations | Countywide,0.1368,,1948
+Williamsburg,county,Debt Retirement | Countywide,0.0297,,1949
+Williamsburg,county,Technical College | Countywide,0.011,,1950
+Williamsburg,county_total,Total,0.1775,,1951
+Williamsburg,muni,Andrews | Municipality,0.151,,1953
+Williamsburg,muni,Greeleyville | Municipality,0.1703,,1954
+Williamsburg,muni,Hemingway | Municipality,0.1531,,1955
+Williamsburg,muni,Kingstree | Municipality,0.2016,,1956
+Williamsburg,muni,Lane | Municipality,0.2007,,1957
+Williamsburg,school,Williamsburg | School Bond/Debt Service,0.044,,1959
+Williamsburg,school,Williamsburg | School Operations,0.1567,,1960
+Williamsburg,other,Fire Districts | Fire | Average for 2 Districts,0.0233,,1962
+York,county,3 General Fund - All Other | Countywide,0.0246,,1986
+York,county,4 General Fund - Solicitor | Countywide,0.0035,,1987
+York,county,5 General Fund - Sheriff | Countywide,0.0263,,1988
+York,county,6 Cultural and Heritage Comm. | Countywide,0.0026,,1989
+York,county,7 Capital Projects Reserve Fund | Countywide,0.0029,,1990
+York,county,8 Library Operations | Countywide,0.0046,,1991
+York,county,York Technical Operations | Countywide,0.0037,,1992
+York,county_total,Total,0.0682,,1993
+York,muni,Clover | Municipality,0.1345,,1995
+York,muni,Fort Mill | Municipality,0.083,,1996
+York,muni,Hickory Grove | Municipality,0.0413,,1997
+York,muni,Rock Hill | Municipality,0.0947,,1998
+York,muni,Sharon | Municipality,0.047,,1999
+York,muni,Tega Cay | Municipality,0.086,,2000
+York,muni,York | Municipality,0.1107,,2001
+York,school,Clover 2 | County Wide,0.03,,2003
+York,school,Clover 2 | School Bonds,0.046,,2004
+York,school,Clover 2 | Special School,0.2454,,2005
+York,school,Fort Mill 4 | County Wide,0.03,,2006
+York,school,Fort Mill 4 | School Bonds,0.086,,2007
+York,school,Fort Mill 4 | Special School,0.3066,,2008
+York,school,Rock Hill 3 | County Wide,0.03,,2009
+York,school,Rock Hill 3 | School Bonds,0.052,,2010
+York,school,Rock Hill 3 | Special School,0.1851,,2011
+York,school,York 1 | County Wide,0.03,,2012
+York,school,York 1 | School Bonds,0.093,,2013
+York,school,York 1 | Special School,0.2318,,2014
+York,other,Fire Districts | Fire | Average for 7 Districts,0.006,,2016
+York,other,Fishing Creek Watershed | Watershed | Fishing Creek Area,0.0021,,2017
+York,other,Lake Wylie Preservation Distri Land Preservation | Lake Wylie Area,0.0025,,2018
+York,other,Recreation | Recreation | Lake Wylie Area,0.0038,,2019
+York,other,Rockhill Landscape | Landscape Maintenance | City of Rock Hill,0.0058,,2020
+York,other,Rural Fire Program | Rural Fire | Unincorporated Areas,0.0066,,2021
+York,other,Solid Waste Program | Solid Waste | Unincorporated Areas,0.0048,,2022

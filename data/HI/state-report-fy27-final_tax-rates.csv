@@ -1,0 +1,62 @@
+county,land_use_class,tax_rate_per_1000_net_taxable
+Honolulu,Agricultural,5.70
+Honolulu,Vacant Agricultural,8.50
+Honolulu,Bed and Breakfast Home,6.50
+Honolulu,Commercial,12.40
+Honolulu,Hotel and Resort,13.90
+Honolulu,Industrial,12.40
+Honolulu,Preservation,5.70
+Honolulu,Public Service,
+Honolulu,Residential,3.50
+Honolulu,"Residential A Tier 1: First $1,000,000",4.00
+Honolulu,"Residential A Tier 2: in excess of $1,000,000",11.40
+Honolulu,"Transient Vacation Tier 1: First $800,000",9.00
+Honolulu,"Transient Vacation Tier 2: in excess of $800,000",11.50
+Maui,Agricultural,5.74
+Maui,Apartment,3.50
+Maui,Commercial,6.05
+Maui,Conservation,6.43
+Maui,Hotel and Resort,11.80
+Maui,Industrial,7.05
+Maui,"NonOwner-Occupied Tier 1: up to and including $1,000,000",6.25
+Maui,"NonOwner-Occupied Tier 2: $1,000,001 to $2,500,000",9.00
+Maui,"NonOwner-Occupied Tier 3: in excess of $2,500,000",17.00
+Maui,"Owner-Occupied Tier 1: up to and including $1,500,000",1.65
+Maui,"Owner-Occupied Tier 2: $1,500,001 to $4,500,000",1.80
+Maui,"Owner-Occupied Tier 3: in excess of $4,500,000",5.00
+Maui,"TVR-STRH Tier 1: up to and including $900,000",13.00
+Maui,"TVR-STRH Tier 2: $900,001 to $3,000,000",15.00
+Maui,"TVR-STRH Tier 3: in excess of $3,000,000",17.00
+Maui,"Long-Term Rental Tier 1: up to and including $1,500,000",2.90
+Maui,"Long-Term Rental Tier 2: $1,500,001 to $3,000,000",5.00
+Maui,"Long-Term Rental Tier 3: in excess of $3,000,000",8.50
+Maui,Time Share,14.90
+Maui,"Commercialized Res Tier 1: up to and including $1,500,000",2.25
+Maui,"Commercialized Res Tier 2: $1,500,001 to $3,000,000",3.50
+Maui,"Commercialized Res Tier 3: in excess of $3,000,000",10.00
+Kauai,Owner-Occupied,2.59
+Kauai,"Non-Owner Occupied Tier 1: up to and including $1,300,000",5.45
+Kauai,"Non-Owner Occupied Tier 2: in excess of $1,300,000 and up to/including $2,000,000",6.05
+Kauai,"Non-Owner Occupied Residential Tier 3: in excess of $2,000,000",9.40
+Kauai,"Vacation Rental Tier 1: up to and including $1,000,000",11.30
+Kauai,"Vacation Rental Tier 2: in excess of $1,000,000 and up to/including $2,500,000",11.75
+Kauai,"Vacation Rental Tier 3: in excess of $2,500,000",12.20
+Kauai,Hotel and Resort,11.75
+Kauai,Commercial,8.10
+Kauai,Industrial,8.10
+Kauai,Agricultural,6.75
+Kauai,Conservation,6.75
+Kauai,Owner-Occupied Mixed-Use,5.05
+Kauai,Long-Term Affordable Rental,2.59
+Hawaii,Affordable Rental Housing,5.75
+Hawaii,Agricultural,9.35
+Hawaii,Apartment,11.70
+Hawaii,Commercial,10.70
+Hawaii,Conservation,11.55
+Hawaii,Homeowner,5.75
+Hawaii,Hotel/Resort,11.55
+Hawaii,Long-Term Rental,7.75
+Hawaii,Industrial,10.70
+Hawaii,"Residential Tier 1: up to and including $2,000,000",11.10
+Hawaii,"Residential Tier 2: in excess of $2,000,000 and up to/including $4,000,000",14.50
+Hawaii,"Residential Tier 3: in excess of $4,000,000",17.00
