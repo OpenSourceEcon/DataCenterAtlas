@@ -56,3 +56,6 @@ envs/
 *.ipynb_checkpoints*
 */__pycache__/*
 ~$*
+
+# Too large for GitHub (76 MB); download from the source URL in data/MN/README.md
+data/MN/data-portal-excel.xlsx
